@@ -42,7 +42,7 @@ COMPANY = {"vissimo": ("https://www.vissimo.com.br/", "vissimo.png"), "saude-id"
 PLATFORMS = {"vissimo": ["web", "ai"], "saude-id": ["web", "mobile", "desktop", "chat"], "ticket": ["web", "mobile"],
              "duosystem": ["web", "desktop", "video"], "compra-certa": ["web", "mobile", "desktop"], "sp4ce": ["web"]}
 PLAT_LBL = {"pt": {"web": "Web", "mobile": "Mobile", "desktop": "Desktop", "chat": "Atendimento", "video": "Teleconsulta", "ai": "IA"},
-            "en": {"web": "Web", "mobile": "Mobile", "desktop": "Desktop", "chat": "Support", "video": "Video calls", "ai": "AI"}}
+            "en": {"web": "Web", "mobile": "Mobile", "desktop": "Desktop", "chat": "Support", "video": "Video", "ai": "AI"}}
 _I = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{}</svg>'
 ICONS = {"web": _I.format('<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/>'),
          "mobile": _I.format('<rect x="7" y="2.5" width="10" height="19" rx="2.2"/><path d="M11 18.5h2"/>'),
@@ -296,7 +296,7 @@ def case_page(lang, k):
     name = k["company"]
     mark = f'<img src="{c.root}img/logos/{logo}" alt="" width="20" height="20">' if logo else f'<span class="mono">{e(name[0])}</span>'
     comp = f'<a class="badge co" href="{url}" target="_blank" rel="noopener">{mark}{e(name)}<span aria-hidden="true">↗</span></a>' if url else f'<span class="badge co">{mark}{e(name)}</span>'
-    plat = "".join(f'<span class="badge ic" title="{PLAT_LBL[lang][i]}" aria-label="{PLAT_LBL[lang][i]}" role="img">{ICONS[i]}</span>' for i in PLATFORMS.get(k["slug"], []))
+    plat = "".join(f'<span class="badge plat">{ICONS[i]}{PLAT_LBL[lang][i]}</span>' for i in PLATFORMS.get(k["slug"], []))
     lbl = s["meta"]
     meta_html = f'<div><dt>{lbl[0]}</dt><dd>{comp}</dd></div><div><dt>{lbl[2]}</dt><dd><span class="badge">{e(k["period"])}</span></dd></div><div><dt>{lbl[4]}</dt><dd class="badges">{plat}</dd></div>'
     stats = "".join(f'<div class="stat"><strong>{e(n)}</strong><span>{e(t)}</span></div>' for n, t in k["results"])
@@ -334,7 +334,7 @@ def case_page(lang, k):
   </div>
 </header>
 <dl class="meta">{meta_html}</dl>
-<section class="cs" aria-label="{s['results']}"><h2>{s['results']}</h2><div class="stats">{stats}</div></section>
+<section class="cs res" aria-label="{s['results']}"><h2>{s['results']}</h2><div class="stats">{stats}</div></section>
 {"".join(secs)}
 {proto}
 <nav class="next"><span class="label">{s['next']}</span><a href="{nxt['slug']}.html">{e(nxt['title'])} →</a></nav>
