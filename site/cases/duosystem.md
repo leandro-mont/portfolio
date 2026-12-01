@@ -2,10 +2,10 @@
 
 > Fluxos de atendimento para médicos, enfermeiros e gestores, e o design system Quíron: consultas por médico de 23 para 32 por dia.
 
-- Autor: Leandro Monteiro, UX Designer Specialist
+- Autor: Leandro Monteiro, Product Designer Specialist | UX Designer
 - Empresa: Duosystem
-- Papel: UX/UI Designer
-- Período: 2020 a 2021
+- Papel: Product Designer Sênior (UX/UI)
+- Período: out/2020 a out/2021
 - Time: 
 - Plataforma: Plataformas web de telemedicina (TeleMed24h, TO Saúde, Alô Médico)
 - Temas: Telemedicina, Design System, Saúde pública

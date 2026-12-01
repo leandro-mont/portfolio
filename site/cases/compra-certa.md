@@ -2,9 +2,9 @@
 
 > Nova central de ajuda integrada ao e-commerce, contextual ao momento do cliente e com respostas a até 3 cliques.
 
-- Autor: Leandro Monteiro, UX Designer Specialist
-- Empresa: Compra Certa (Whirlpool), via OSBR
-- Papel: UX Designer
+- Autor: Leandro Monteiro, Product Designer Specialist | UX Designer
+- Empresa: Compra Certa (Whirlpool), via Jussi
+- Papel: Product Designer Sênior (UX/UI)
 - Período: nov/2018 a 2019
 - Time: UX e desenvolvimento
 - Plataforma: Central de ajuda do e-commerce (mobile e desktop)

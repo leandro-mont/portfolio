@@ -2,9 +2,9 @@
 
 > Nova arquitetura baseada no perfil do visitante: acessos orgânicos e aquisição de clientes em alta, e nota do produto de 3,1 para 4,4.
 
-- Autor: Leandro Monteiro, UX Designer Specialist
+- Autor: Leandro Monteiro, Product Designer Specialist | UX Designer
 - Empresa: Ticket (Edenred), via OSBR
-- Papel: UX Designer
+- Papel: Product Designer Sênior (UX/UI)
 - Período: 2020
 - Time: 
 - Plataforma: Site institucional e de vendas (mobile first)

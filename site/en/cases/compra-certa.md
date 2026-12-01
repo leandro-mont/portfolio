@@ -2,9 +2,9 @@
 
 > A new help center inside the e-commerce, aware of the customer's moment, with every answer within 3 clicks.
 
-- Author: Leandro Monteiro, UX Designer Specialist
-- Company: Compra Certa (Whirlpool), through OSBR
-- Role: UX Designer
+- Author: Leandro Monteiro, Product Designer Specialist | UX Designer
+- Company: Compra Certa (Whirlpool), through Jussi
+- Role: Senior Product Designer (UX/UI)
 - Period: Nov 2018 to 2019
 - Team: UX and engineering
 - Platform: E-commerce help center (mobile and desktop)

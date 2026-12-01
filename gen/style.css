@@ -204,5 +204,5 @@ a.badge:hover{border-color:var(--accent);color:var(--accent-strong)}
 @media (max-width:760px){.case>.meta{grid-template-columns:1fr}}
 :lang(pt) .c-for{font-size:5.1cqw}
 .anchors a.cv::before{content:"↗ ";font-weight:700}
-:root[data-theme="dark"] .h1-mark,:root[data-theme="dark"] .c-mark{opacity:.3}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .h1-mark,:root:not([data-theme="light"]) .c-mark{opacity:.3}}
+:root[data-theme="dark"] .h1-mark,:root[data-theme="dark"] .c-mark{filter:brightness(0) invert(.82) sepia(.5) hue-rotate(210deg) saturate(2.2) drop-shadow(0 0 0 rgba(255,255,255,.6))}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .h1-mark,:root:not([data-theme="light"]) .c-mark{filter:brightness(0) invert(.82) sepia(.5) hue-rotate(210deg) saturate(2.2) drop-shadow(0 0 0 rgba(255,255,255,.6))}}

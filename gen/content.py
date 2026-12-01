@@ -5,14 +5,14 @@ SITE = "https://leandro-monteiro.com"
 
 PERSON = {
     "name": "Leandro Monteiro",
-    "title": "UX Designer Specialist",
+    "title": "Product Designer Specialist | UX Designer",
     "location": "São Paulo, Brasil",
     "work_mode": "100% remoto (Brasil e exterior)",
     "languages": "Português (nativo), Inglês avançado (fluente em leitura e compreensão; fala e escrita em nível avançado)",
     "email": "contato@leandro-monteiro.com",
     "linkedin": "https://www.linkedin.com/in/leandro-monteiro/",
     "summary": (
-        "UX Designer Specialist com 12 anos de experiência em design, com foco em produtos digitais, "
+        "Product Designer Specialist e UX Designer com 12 anos de experiência em design, com foco em produtos digitais, "
         "design systems e pesquisa com usuários. Trabalhou com web, mobile, SaaS e e-commerce, em produtos "
         "de saúde, benefícios, varejo e games. Desde 2025 aplica IA no processo de design: skills de IA "
         "para automatizar tarefas, análise de usabilidade com IA, design system AI first e design to code."
@@ -44,7 +44,7 @@ PERSON = {
         "Formação em UX Design, Mergo (2017)",
         "Técnico em Design e Comunicação Visual, ETEC (2011–2012)",
     ],
-    "open_to": "Vagas de UX Designer Specialist, Senior Product Designer ou UX Lead, remotas, CLT ou PJ, Brasil ou exterior.",
+    "open_to": "Vagas de Product Designer Specialist, Senior Product Designer ou UX Lead, remotas, CLT ou PJ, Brasil ou exterior.",
 }
 
 CASES = [
@@ -64,7 +64,7 @@ CASES = [
   "results": [
     ("1 design system", "para 3 marcas (Víssimo, Grand Cru e Evino) com temas claro e escuro e acessibilidade (WCAG AA) desde a base"),
     ("9 plugins", "de IA que criei para o marketplace interno de skills: design system, análise de produto, benchmark e base de produto"),
-    ("10 análises", "de uso e heurísticas feitas com IA em um mês, nos sites e apps da Evino e da Grand Cru"),
+    ("10 análises", "de uso e heurísticas feitas com IA em um mês, cada uma de ~2 dias para ~3 horas (~60 horas economizadas)"),
     ("46 componentes", "React prontos para produção, gerados direto do Figma, cobrindo 3 marcas"),
   ],
   "sections": [
@@ -89,7 +89,7 @@ CASES = [
     ("Resultados", [
       "Um design system para 3 marcas e 2 temas, com 46 componentes React prontos para produção, gerados direto do Figma.",
       "9 plugins de IA criados para o marketplace interno de skills.",
-      "10 análises de uso e heurísticas em novembro de 2026, cobrindo os sites, os apps e os clubes da Evino e da Grand Cru.",
+      "10 análises de uso e heurísticas em novembro de 2026, cobrindo os sites, os apps e os clubes da Evino e da Grand Cru. Com IA, cada análise caiu de ~2 dias para ~3 horas, cerca de 60 horas economizadas no mês.",
     ]),
     ("O que levo para o próximo time", [
       "Um processo de design que combina pesquisa com usuários e automação com IA, pronto para ser adaptado a outro produto.",
@@ -101,8 +101,8 @@ CASES = [
   "img": "saude.png",
   "company": "Saúde iD",
   "year": "2023",
-  "period": "2022 a nov/2023",
-  "role": "Product Designer (UX/UI)",
+  "period": "jun/2022 a nov/2023",
+  "role": "Product Designer Sênior (UX/UI)",
   "team": "Produto, vendas, atendimento e desenvolvimento [CONFIRMAR]",
   "platform": "Marketplace web (mobile e desktop) e atendimento",
   "tags": ["Marketplace", "UX Research", "Conversão", "Chatbot"],
@@ -160,7 +160,7 @@ CASES = [
   "img": "sp4ce.png",
   "company": "Sp4ce Games (Boom Boogers)",
   "year": "2022",
-  "period": "2022",
+  "period": "out/2021 a set/2022",
   "role": "UX Lead",
   "team": "Time de produto e desenvolvimento do jogo",
   "platform": "Jogo blockchain play-to-earn (web)",
@@ -201,7 +201,7 @@ CASES = [
   "company": "Ticket (Edenred), via OSBR",
   "year": "2020",
   "period": "2020",
-  "role": "UX Designer",
+  "role": "Product Designer Sênior (UX/UI)",
   "team": "[CONFIRMAR]",
   "platform": "Site institucional e de vendas (mobile first)",
   "tags": ["Benefícios", "Arquitetura de informação", "Conversão orgânica", "Stakeholders"],
@@ -246,8 +246,8 @@ CASES = [
   "img": "duo.png",
   "company": "Duosystem",
   "year": "2021",
-  "period": "2020 a 2021",
-  "role": "UX/UI Designer",
+  "period": "out/2020 a out/2021",
+  "role": "Product Designer Sênior (UX/UI)",
   "team": "[CONFIRMAR]",
   "platform": "Plataformas web de telemedicina (TeleMed24h, TO Saúde, Alô Médico)",
   "tags": ["Telemedicina", "Design System", "Saúde pública"],
@@ -288,10 +288,10 @@ CASES = [
  {
   "slug": "compra-certa",
   "img": "compra.png",
-  "company": "Compra Certa (Whirlpool), via OSBR",
+  "company": "Compra Certa (Whirlpool), via Jussi",
   "year": "2019",
   "period": "nov/2018 a 2019 [CONFIRMAR]",
-  "role": "UX Designer",
+  "role": "Product Designer Sênior (UX/UI)",
   "team": "UX e desenvolvimento",
   "platform": "Central de ajuda do e-commerce (mobile e desktop)",
   "tags": ["E-commerce", "Self-service", "Arquitetura de informação", "Card sorting"],

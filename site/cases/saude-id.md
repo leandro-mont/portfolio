@@ -2,10 +2,10 @@
 
 > Pesquisa, nova página de produto, chatbot e novos meios de pagamento: +32% em vendas e resposta de 2 dias úteis para 3 horas.
 
-- Autor: Leandro Monteiro, UX Designer Specialist
+- Autor: Leandro Monteiro, Product Designer Specialist | UX Designer
 - Empresa: Saúde iD
-- Papel: Product Designer (UX/UI)
-- Período: 2022 a nov/2023
+- Papel: Product Designer Sênior (UX/UI)
+- Período: jun/2022 a nov/2023
 - Time: Produto, vendas, atendimento e desenvolvimento
 - Plataforma: Marketplace web (mobile e desktop) e atendimento
 - Temas: Marketplace, UX Research, Conversão, Chatbot

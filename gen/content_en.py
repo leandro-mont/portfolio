@@ -10,7 +10,7 @@ PERSON.update({
     "languages": "Portuguese (native), English: advanced (fluent reading and listening; advanced speaking and writing)",
     "email": "contato@leandro-monteiro.com",
     "summary": (
-        "UX Designer Specialist with 12 years of design experience, focused on digital products, design systems "
+        "Product Designer Specialist and UX Designer with 12 years of design experience, focused on digital products, design systems "
         "and user research. Worked across web, mobile, SaaS and e-commerce, on health, employee benefits, retail and gaming products. "
         "Since 2025 he applies AI to the design process: AI skills that automate tasks, AI-assisted usability analysis, "
         "an AI-first design system and design-to-code workflows."
@@ -42,7 +42,7 @@ PERSON.update({
         "UX Design program, Mergo (2017)",
         "Technical degree in Design and Visual Communication, ETEC (2011–2012)",
     ],
-    "open_to": "UX Designer Specialist, Senior Product Designer or UX Lead roles, remote, full-time or contractor, Brazil or abroad.",
+    "open_to": "Product Designer Specialist, Senior Product Designer or UX Lead roles, remote, full-time or contractor, Brazil or abroad.",
 })
 
 T = {
@@ -51,17 +51,17 @@ T = {
   tags=["AI applied to design", "AI-first design system", "Design to code", "Automation"],
   title="AI in the design workflow, from usability analysis to code",
   one_liner="I built AI skills that automate design steps, an AI-first design system and a design-to-code workflow.",
-  results=[("1 design system", "for 3 brands (Víssimo, Grand Cru and Evino) with light and dark themes and accessibility (WCAG AA) built in from the start"), ("9 plugins", "I built for the internal AI skills marketplace: design system, product analysis, benchmarking and product knowledge"), ("10 analyses", "of usage and heuristics done with AI in one month, across Evino and Grand Cru sites and apps"), ("46 components", "production-ready React components, generated straight from Figma, covering 3 brands")],
+  results=[("1 design system", "for 3 brands (Víssimo, Grand Cru and Evino) with light and dark themes and accessibility (WCAG AA) built in from the start"), ("9 plugins", "I built for the internal AI skills marketplace: design system, product analysis, benchmarking and product knowledge"), ("10 analyses", "of usage and heuristics done with AI in one month, each cut from ~2 days to ~3 hours (~60 hours saved)"), ("46 components", "production-ready React components, generated straight from Figma, covering 3 brands")],
   sections=[
    ("Context", ["At Víssimo I worked as a UX consultant with one clear goal: use AI so the design team could ship faster without losing quality or its research foundation.", "Víssimo is the group behind Grand Cru and Evino, with e-commerce sites, apps and internal systems. Each brand had its own component library, and the design team produced analyses and specs by hand."]),
    ("The problem", ["Much of the team's time went into repetitive work: consolidating test findings, documenting components and turning screens into development specs."]),
    ("What I did", ["A single, AI-first design system: one system for all three brands, in light and dark themes. Four token layers (primitives, brand, theme and dimension), a shadcn/ui component base and WCAG AA contrast in every combination. Switching brand and theme on the root frame is enough for the whole screen to adapt, without touching components.", "Docs for people and for agents: a usage guide for designers and developers, plus written rules so AI generates screens and code using tokens only, never loose colors or spacing.", "Design to code: the Figma library exports a package that a script turns into CSS variables, a Tailwind theme and React components. The same code feeds three Lovable projects, one per brand, that update on their own with every change.", "AI skills in the internal marketplace (Claude Code plugins anyone on the team installs with one command): I built 9 plugins, including the multi-brand design system skill, bench-maker (UX benchmarks in FigJam), a product guru (answers questions only from the product knowledge base, with sources) and a chain of product analysis skills (usage analysis, usage patterns, heuristics, voice of the customer, A/B tests and improvement insights) that share findings in a common format and have automated tests.", "AI-assisted usability analysis: the skills combine Microsoft Clarity and Google Analytics data with what customers say, and deliver reports where every number is tied to a period, sample and source. Automated routines collect data daily and produce the analysis every two weeks."]),
    ("Decisions and trade-offs", ["AI speeds up synthesis, but decisions stay human. I kept validating findings myself to avoid wrong conclusions.", "Documenting the design system for agents demanded stricter naming than a traditional one, and that rigor helped the people on the team too."]),
-   ("Results", ["One design system for 3 brands and 2 themes, with 46 production-ready React components generated straight from Figma.", "9 AI plugins built for the internal skills marketplace.", "10 usage and heuristic analyses in November 2026, covering Evino and Grand Cru sites, apps and wine clubs."]),
+   ("Results", ["One design system for 3 brands and 2 themes, with 46 production-ready React components generated straight from Figma.", "9 AI plugins built for the internal skills marketplace.", "10 usage and heuristic analyses in November 2026, covering Evino and Grand Cru sites, apps and wine clubs. With AI, each one went from ~2 days to ~3 hours, about 60 hours saved that month."]),
    ("What I bring to the next team", ["A design process that combines user research with AI automation, ready to be adapted to another product."]),
   ]),
  "saude-id": dict(
-  period="2022 to Nov 2023", role="Product Designer (UX/UI)", team="Product, sales, support and engineering [CONFIRM]", platform="Web marketplace (mobile and desktop) and customer service",
+  period="Jun 2022 to Nov 2023", role="Senior Product Designer (UX/UI)", team="Product, sales, support and engineering [CONFIRM]", platform="Web marketplace (mobile and desktop) and customer service",
   tags=["Marketplace", "UX Research", "Conversion", "Chatbot"],
   title="Increasing surgery sales on a health marketplace",
   one_liner="Research, a new product page, a chatbot and new payment methods: +32% sales and response time down from 2 business days to 3 hours.",
@@ -77,7 +77,7 @@ T = {
    ("Next steps I mapped", ["Improve lead quality, with SEO for organic leads.", "Automate more of the sales funnel and expand financing options.", "Improve load speed and invest in accessibility."]),
   ]),
  "ticket": dict(
-  period="2020", role="UX Designer", team="[CONFIRM]", platform="Marketing and sales website (mobile first)",
+  period="2020", role="Senior Product Designer (UX/UI)", team="[CONFIRM]", platform="Marketing and sales website (mobile first)",
   tags=["Employee benefits", "Information architecture", "Organic conversion", "Stakeholders"],
   title="Selling more benefit cards with profile-based navigation",
   one_liner="A new architecture based on who is visiting: organic traffic and customer acquisition up, and product rating from 3.1 to 4.4.",
@@ -91,7 +91,7 @@ T = {
    ("Results", ["Customer acquisition rose 27%, with 22% coming from organic traffic. [CONFIRM]", "Organic traffic +20% and 32% savings on CAC. [CONFIRM]", "Average product rating rose from 3.1 to 4.4."]),
   ]),
  "duosystem": dict(
-  period="2020 to 2021", role="UX/UI Designer", team="[CONFIRM]", platform="Telemedicine web platforms (TeleMed24h, TO Saúde, Alô Médico)",
+  period="Oct 2020 to Oct 2021", role="Senior Product Designer (UX/UI)", team="[CONFIRM]", platform="Telemedicine web platforms (TeleMed24h, TO Saúde, Alô Médico)",
   tags=["Telemedicine", "Design System", "Public health"],
   title="Making telemedicine accessible and easy during the pandemic",
   one_liner="Care flows for doctors, nurses and managers, and the Quíron design system: consultations per doctor up from 23 to 32 a day.",
@@ -104,7 +104,7 @@ T = {
    ("Results", ["Daily consultations per doctor rose from 23 to 32 (+39%), and team throughput grew 48%.", "Team lead time improved 37%. [CONFIRM]", "Average product rating rose from 7 to 9."]),
   ]),
  "sp4ce": dict(
-  period="2022", role="UX Lead", team="Game product and engineering team", platform="Play-to-earn blockchain game (web)",
+  period="Oct 2021 to Sep 2022", role="UX Lead", team="Game product and engineering team", platform="Play-to-earn blockchain game (web)",
   tags=["Leadership", "Roadmap", "Prioritization", "Games"],
   title="Structuring and leading the team that built a blockchain game",
   one_liner="I structured and managed the Boom Boogers team: roadmap, prioritization by impact and speed, and support for fundraising.",
@@ -116,7 +116,7 @@ T = {
    ("Results", ["MVP delivered on schedule.", "Investment goal reached.", "Team throughput up 74% after the new prioritization and team setup."]),
   ]),
  "compra-certa": dict(
-  period="Nov 2018 to 2019 [CONFIRM]", role="UX Designer", team="UX and engineering", platform="E-commerce help center (mobile and desktop)",
+  period="Nov 2018 to 2019 [CONFIRM]", role="Senior Product Designer (UX/UI)", team="UX and engineering", platform="E-commerce help center (mobile and desktop)",
   tags=["E-commerce", "Self-service", "Information architecture", "Card sorting"],
   title="Redesigning the help center to reduce support tickets",
   one_liner="A new help center inside the e-commerce, aware of the customer's moment, with every answer within 3 clicks.",
@@ -135,7 +135,7 @@ CASES = []
 for c in _C:
     n = copy.deepcopy(c)
     n.update(T[c["slug"]])
-    n["company"] = c["company"].replace("via OSBR", "through OSBR")
+    n["company"] = c["company"].replace("via OSBR", "through OSBR").replace("via Jussi", "through Jussi")
     CASES.append(n)
 
 OTHER = []

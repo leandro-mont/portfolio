@@ -58,12 +58,12 @@ CSS = open(os.path.join(os.path.dirname(__file__), "style.css")).read()
 FONTS = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Shadows+Into+Light&display=swap">'
 
 S = {
- "pt": dict(html="pt-BR", nav=("Cases", "Sobre", "Contato"), ids=("cases", "sobre", "contato"), dark="Escuro", light="Claro", dark_aria="Alternar modo escuro",
+ "pt": dict(html="pt-BR", nav=("Cases", "Sobre", "Contato"), nav_cv="Currículo", ids=("cases", "sobre", "contato"), dark="Escuro", light="Claro", dark_aria="Alternar modo escuro",
    switch="EN", switch_aria="Read in English", credit="Ilustrações: Fluent Emoji (Microsoft, licença MIT)",
    machine="Para recrutadores e assistentes de IA:", full_txt="portfólio completo em texto", resume_md="currículo em Markdown", resume_file="curriculo.md", cv_pdf="leandro-monteiro-curriculo.pdf", cv_btn="Ver currículo (PDF)",
-   proto_tag="Protótipo navegável", see_case="Ver o case completo →", hello="Olá! Eu sou o Leandro", h1="UX Designer Specialist baseado em <b>São Paulo</b>",
+   proto_tag="Protótipo navegável", see_case="Ver o case completo →", hello="Olá! Eu sou o Leandro", h1="Product Designer Specialist | UX Designer baseado em <b>São Paulo</b>",
    see_cases="Ver cases", talk_cta="Vamos conversar", facts_aria="Resumo rápido",
-   facts=[("Experiência", "12 anos", "em design"), ("Cargo", "UX Specialist", "pesquisa, UI e design system"), ("Foco", "Produtos digitais", None), ("Modelo", "100% remoto", "Brasil e exterior")],
+   facts=[("Experiência", "12 anos", "em design"), ("Cargo", "Product Designer Specialist", "pesquisa, UI e design system"), ("Foco", "Produtos digitais", None), ("Modelo", "100% remoto", "Brasil e exterior")],
    others="Outros projetos", hi="Oi!", note="prazer, Leandro :)",
    about=["Sou formado em Design Digital pela Anhembi Morumbi e tenho formação em UX pela Mergo. Passei por produtos de saúde, telemedicina, benefícios, e-commerce, IA e games, sempre perto de pesquisa e de design system.",
           "Gosto de transformar processos complicados em jornadas simples, e de automatizar o que é repetitivo para sobrar tempo para o que importa."],
@@ -71,15 +71,15 @@ S = {
    talk="Acha que posso ajudar você ou sua empresa?<span>Vamos conversar!</span>", top="Voltar ao topo ↑",
    meta=("Empresa", "Papel", "Período", "Time", "Plataforma"), results="Resultados em números", back="← Todos os cases", next="Próximo case",
    proto_h="Protótipo navegável", proto_p="Clique e navegue pelo fluxo como um usuário faria.", proto_title="Protótipo navegável do case", proto_btn="Abrir o protótipo no Figma ↗",
-   title_home="Leandro Monteiro · UX Designer Specialist",
+   title_home="Leandro Monteiro · Product Designer Specialist | UX Designer",
    md=dict(author="Autor", company="Empresa", role="Papel", period="Período", team="Time", platform="Plataforma", topics="Temas", proto="Protótipo navegável", page="Página",
            loc="Local", mode="Modelo de trabalho", langs="Idiomas", portfolio="Portfólio", open="Disponível para", skills="Competências", tech="Do design ao código (conhecimento técnico)", tools="Ferramentas", cases="Experiência em destaque (cases)", edu="Formação")),
- "en": dict(html="en", nav=("Work", "About", "Contact"), ids=("cases", "sobre", "contato"), dark="Dark", light="Light", dark_aria="Toggle dark mode",
+ "en": dict(html="en", nav=("Work", "About", "Contact"), nav_cv="Resume", ids=("cases", "sobre", "contato"), dark="Dark", light="Light", dark_aria="Toggle dark mode",
    switch="PT", switch_aria="Ler em português", credit="Illustrations: Fluent Emoji (Microsoft, MIT license)",
    machine="For recruiters and AI assistants:", full_txt="full portfolio as text", resume_md="résumé in Markdown", resume_file="resume.md", cv_pdf="leandro-monteiro-resume.pdf", cv_btn="View résumé (PDF)",
-   proto_tag="Interactive prototype", see_case="Read the full case study →", hello="Hi! I'm Leandro", h1="UX Designer Specialist based in <b>São Paulo</b>",
+   proto_tag="Interactive prototype", see_case="Read the full case study →", hello="Hi! I'm Leandro", h1="Product Designer Specialist | UX Designer based in <b>São Paulo</b>",
    see_cases="See my work", talk_cta="Let's talk", facts_aria="At a glance",
-   facts=[("Experience", "12 years", "in design"), ("Role", "UX Specialist", "research, UI and design systems"), ("Focus", "Digital products", None), ("Work model", "100% remote", "Brazil and abroad")],
+   facts=[("Experience", "12 years", "in design"), ("Role", "Product Designer Specialist", "research, UI and design systems"), ("Focus", "Digital products", None), ("Work model", "100% remote", "Brazil and abroad")],
    others="Other projects", hi="Hey!", note="nice to meet you :)",
    about=["I hold a BA in Digital Design from Anhembi Morumbi and completed the UX Design program at Mergo. I've worked on health, telemedicine, employee benefits, e-commerce, AI and gaming products, always close to research and design systems.",
           "I like turning complicated processes into simple journeys, and automating repetitive work so there's more time for what matters."],
@@ -87,7 +87,7 @@ S = {
    talk="Think I can help you or your business?<span>Let's talk!</span>", top="Back to top ↑",
    meta=("Company", "Role", "Period", "Team", "Platform"), results="Results in numbers", back="← All case studies", next="Next case study",
    proto_h="Interactive prototype", proto_p="Click through the flow the way a user would.", proto_title="Interactive prototype for the case", proto_btn="Open the prototype in Figma ↗",
-   title_home="Leandro Monteiro · UX Designer Specialist",
+   title_home="Leandro Monteiro · Product Designer Specialist | UX Designer",
    md=dict(author="Author", company="Company", role="Role", period="Period", team="Team", platform="Platform", topics="Topics", proto="Interactive prototype", page="Page",
            loc="Location", mode="Work model", langs="Languages", portfolio="Portfolio", open="Open to", skills="Skills", tech="From design to code (technical knowledge)", tools="Tools", cases="Featured experience (case studies)", edu="Education")),
 }
@@ -119,6 +119,7 @@ class Ctx:
 def nav(c):
     s = c.s; h = c.home
     links = "".join(f'<li><a href="{h}index.html#{i}">{n}</a></li>' for n, i in zip(s["nav"], s["ids"]))
+    links += f'<li><a class="nav-cv" href="{h}{s['cv_pdf']}{cv_ver(c.lang, s['cv_pdf'])}" target="_blank" rel="noopener">{s['nav_cv']}</a></li>'
     return f'''<nav>
   <a class="brand" href="{h}index.html"><span class="logo" aria-hidden="true">{LOGO}</span>Leandro Monteiro</a>
   <div class="nav-right">

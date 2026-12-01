@@ -2,10 +2,10 @@
 
 > Research, a new product page, a chatbot and new payment methods: +32% sales and response time down from 2 business days to 3 hours.
 
-- Author: Leandro Monteiro, UX Designer Specialist
+- Author: Leandro Monteiro, Product Designer Specialist | UX Designer
 - Company: Saúde iD
-- Role: Product Designer (UX/UI)
-- Period: 2022 to Nov 2023
+- Role: Senior Product Designer (UX/UI)
+- Period: Jun 2022 to Nov 2023
 - Team: Product, sales, support and engineering
 - Platform: Web marketplace (mobile and desktop) and customer service
 - Topics: Marketplace, UX Research, Conversion, Chatbot

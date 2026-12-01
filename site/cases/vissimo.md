@@ -2,7 +2,7 @@
 
 > Criei skills de IA que automatizam etapas do design, um design system AI first e um fluxo design to code.
 
-- Autor: Leandro Monteiro, UX Designer Specialist
+- Autor: Leandro Monteiro, Product Designer Specialist | UX Designer
 - Empresa: Víssimo
 - Papel: UX Designer Specialist (consultor)
 - Período: mai/2026 a nov/2026
@@ -14,7 +14,7 @@
 
 - **1 design system**: para 3 marcas (Víssimo, Grand Cru e Evino) com temas claro e escuro e acessibilidade (WCAG AA) desde a base
 - **9 plugins**: de IA que criei para o marketplace interno de skills: design system, análise de produto, benchmark e base de produto
-- **10 análises**: de uso e heurísticas feitas com IA em um mês, nos sites e apps da Evino e da Grand Cru
+- **10 análises**: de uso e heurísticas feitas com IA em um mês, cada uma de ~2 dias para ~3 horas (~60 horas economizadas)
 - **46 componentes**: React prontos para produção, gerados direto do Figma, cobrindo 3 marcas
 
 ## Contexto
@@ -43,7 +43,7 @@ Boa parte do tempo do time ia para tarefas repetitivas: consolidar achados de te
 
 - Um design system para 3 marcas e 2 temas, com 46 componentes React prontos para produção, gerados direto do Figma.
 - 9 plugins de IA criados para o marketplace interno de skills.
-- 10 análises de uso e heurísticas em novembro de 2026, cobrindo os sites, os apps e os clubes da Evino e da Grand Cru.
+- 10 análises de uso e heurísticas em novembro de 2026, cobrindo os sites, os apps e os clubes da Evino e da Grand Cru. Com IA, cada análise caiu de ~2 dias para ~3 horas, cerca de 60 horas economizadas no mês.
 
 ## O que levo para o próximo time
 

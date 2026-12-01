@@ -26,29 +26,29 @@ aside section{margin-bottom:22px;break-inside:avoid} aside section:last-child{ma
 .name{font-size:20px;line-height:34px;margin:0!important}
 .spec{display:flex;align-items:center;gap:14px;background:#ececee;border-radius:14px;padding:2px 14px;margin-bottom:8px;font-size:20px;color:#494949;break-inside:avoid}
 .spec svg{width:38px;height:38px;flex:none;color:#494949}
-.ct{display:flex;gap:14px;align-items:center} .ct-rows{flex:1;min-width:0} .ct-r{display:flex;align-items:center;gap:10px;color:#494949;text-decoration:none;font-size:18px;line-height:36px;white-space:nowrap} .ct-r img{width:30px;height:30px;flex:none}
-.qr{flex:none;width:96px;text-align:center;color:#6a3fa0;text-decoration:none;font-size:13px;line-height:16px} .qr img{width:96px;height:96px;display:block;margin-bottom:4px;image-rendering:pixelated}
+.ct{display:flex;gap:14px;align-items:center} .ct-rows{flex:1;min-width:0} .ct-r{display:flex;align-items:center;gap:10px;color:#494949;text-decoration:none;font-size:18px;line-height:32px;white-space:nowrap} .ct-r img{width:30px;height:30px;flex:none}
+.qr{flex:none;width:96px;text-align:center;color:#6a3fa0;text-decoration:none;font-size:13px;line-height:16px} .qr img{width:96px;height:96px;display:block;image-rendering:pixelated}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{background:#ececee;border-radius:100px;padding:6px 14px;font-size:17px;line-height:22px}
 .chip.more{background:#e2dfe6}
 .lang{font-size:20px;line-height:34px} .lang b{font-weight:500;color:#2c2c2c}
 .title{display:flex;align-items:center;gap:16px;margin:0 0 18px} .title svg{width:44px;height:44px;color:#494949} .title h2{margin:0;font-size:40px;line-height:50px}
 .tl{margin-left:19px;padding-left:42px}
-.job:after{content:"";position:absolute;left:-42px;top:30px;bottom:-26px;width:2px;background:#ececee}
+.job:after{content:"";position:absolute;left:-42px;top:30px;bottom:-20px;width:2px;background:#ececee}
 .job:last-child:after{display:none}
-.job{position:relative;margin-bottom:26px;break-inside:avoid-page}
+.job{position:relative;margin-bottom:20px;break-inside:avoid-page}
 .job:before{content:"";position:absolute;left:-54px;top:4px;width:26px;height:26px;border-radius:50%;background:#e3dcec}
-.job h3{font-size:20px;line-height:34px;margin:0 0 6px;font-weight:500;color:#2c2c2c}
-.job h3 span{font-weight:400;color:#6b6b6b} .job h3 a.case{font-weight:500;color:#6a3fa0;text-decoration:none;font-size:18px;margin-left:6px}
-.job p{font-size:20px;line-height:34px;margin:0 0 4px}
-.job ul{margin:0;padding-left:28px} .job li{font-size:20px;line-height:34px;margin:0} .job li::marker{color:#494949}
+.job h3{font-size:20px;line-height:32px;margin:0 0 6px;font-weight:500;color:#2c2c2c}
+.job h3 span{font-weight:400;color:#6b6b6b} .job h3 a.case{font-weight:500;color:transparent;text-decoration:none;font-size:18px;margin-left:6px}
+.job p{font-size:20px;line-height:32px;margin:0 0 4px}
+.job ul{margin:0;padding-left:28px} .job li{font-size:20px;line-height:32px;margin:0} .job li::marker{color:#494949}
 .edu{margin-bottom:14px;break-inside:avoid} .edu b{display:block;font-weight:500;color:#2c2c2c;font-size:20px;line-height:32px} .edu span{font-size:20px;line-height:30px;color:#6b6b6b}
 .top{margin-bottom:28px} .top h1{font-family:Quicksand,sans-serif;font-weight:500;font-size:44px;line-height:52px;color:#490e6c;margin:0} .top div{font-family:Quicksand,sans-serif;font-size:24px;line-height:34px;color:#5b5b5b;margin-top:4px}
 """
 def cv_html(d, private=False):
     h = d["h"]
     PH = PHONE_PRIVATE['pt' if d['lang'].startswith('pt') else 'en']
-    phone_row = (f'<span class="ct-r"><img src="data:image/webp;base64,{b64("emo/phone.webp")}" alt="">' + (f'<span style="color:#e5322d">{E(PH)}</span>' if PH.startswith("{") else E(PH)) + '</span>') if private else ""
+    phone_row = (f'<span class="ct-r">' + (f'<span style="color:#e5322d">{E(PH)}</span>' if PH.startswith("{") else E(PH)) + '</span>') if private else ""
     spec = "".join(f'<div class="spec">{icon(k)}<span>{E(t)}</span></div>' for k, t in d["spec"])
     chips = "".join(f'<span class="chip">{E(c)}</span>' for c in d["know"]) + f'<span class="chip more">{E(d["more"])}</span>'
     langs = "".join(f'<div class="lang"><b>{E(a)}</b> - {E(b)}</div>' for a, b in d["langs"])
@@ -65,11 +65,11 @@ def cv_html(d, private=False):
  <div class="who"><h1>{E(d["name"])}</h1><p>{E(d["title"])}</p></div>
  <img class="photo" src="data:image/webp;base64,{b64('photo.webp')}" alt="">
  <section><h2>{h["info"]}</h2><p class="name">{E(d["fullname"])}</p><p class="name">{E(d["location"])}</p></section>
- <section><h2>{h["contact"]}</h2><div class="ct"><div class="ct-rows">
-   <a class="ct-r" href="https://{SITE}"><img src="data:image/webp;base64,{b64('emo/globe.webp')}" alt="">{SITE}</a>
-   <a class="ct-r" href="mailto:{EMAIL}"><img src="data:image/webp;base64,{b64('emo/mail.webp')}" alt="">{EMAIL}</a>
-   {phone_row}<a class="ct-r" href="https://www.{LINKEDIN}/"><img src="data:image/webp;base64,{b64('emo/work.webp')}" alt="">{LINKEDIN.replace("linkedin.com/in/","in/")}</a>
-  </div><a class="qr" href="{d["contact_url"]}"><img src="data:image/svg+xml;base64,{b64('qr-' + d["lang"][:2] + '.svg')}" alt="QR code"><span>{E(d["qr_lbl"])}</span></a></div></section>
+ <section><h2>{h["contact"]}</h2><div class="ct"><a class="qr" href="{d["contact_url"]}"><img src="data:image/svg+xml;base64,{b64('qr-' + d["lang"][:2] + '.svg')}" alt="QR code"></a><div class="ct-rows">
+   <a class="ct-r" href="https://{SITE}">{SITE}</a>
+   <a class="ct-r" href="mailto:{EMAIL}">{EMAIL}</a>
+   {phone_row}<a class="ct-r" href="https://www.{LINKEDIN}/">{LINKEDIN.replace("linkedin.com/in/","in/")}</a>
+  </div></div></section>
  <section><h2>{h["about"]}</h2>{"".join(f"<p>{E(p)}</p>" for p in d["about"])}</section>
  <section><h2>{h["spec"]}</h2>{spec}</section>
  <section><h2>{h["know"]}</h2><div class="chips">{chips}</div></section>
@@ -129,10 +129,57 @@ def cl_html(d, fill=None):
 def pdf(doc, out):
     os.makedirs(os.path.dirname(out), exist_ok=True)
     tmp = os.path.join(tempfile.gettempdir(), "cvdoc.html"); open(tmp, "w", encoding="utf-8").write(doc)
-    js = f"""const {{chromium}}=require('playwright');(async()=>{{const b=await chromium.launch();const p=await b.newPage({{viewport:{{width:1440,height:2000}}}});
+    lbl = os.path.join(tempfile.gettempdir(), "cvcase.png")
+    js = f"""const {{chromium}}=require('playwright');(async()=>{{const b=await chromium.launch();const p=await b.newPage({{viewport:{{width:1440,height:2000}},deviceScaleFactor:4}});
 await p.goto('file://{tmp}',{{waitUntil:'networkidle'}});await p.evaluate(()=>document.fonts.ready);
-await p.pdf({{path:{json.dumps(out)},format:'A4',scale:{794/1440:.4f},printBackground:true,preferCSSPageSize:false,margin:{{top:'12mm',bottom:'12mm',left:0,right:0}}}});await b.close();}})();"""
-    subprocess.run(["node", "-e", js], check=True); print("ok", os.path.relpath(out, ROOT), os.path.getsize(out))
+await p.pdf({{path:{json.dumps(out)},format:'A4',scale:{794/1440:.4f},printBackground:true,preferCSSPageSize:false,margin:{{top:'12mm',bottom:'12mm',left:0,right:0}}}});
+const a=await p.$('a.case');if(a){{await p.addStyleTag({{content:'a.case{{color:#6a3fa0!important}}'}});await a.screenshot({{path:{json.dumps(lbl)},omitBackground:true}});}}
+await b.close();}})();"""
+    if os.path.exists(lbl): os.remove(lbl)
+    subprocess.run(["node", "-e", js], check=True)
+    if os.path.exists(lbl): screen_links(out, lbl)
+    print("ok", os.path.relpath(out, ROOT), os.path.getsize(out))
+
+def screen_links(path, png):
+    """Troca os links "ver case" por botões que aparecem na tela e não saem na impressão
+    (flag Print desligada). O texto no HTML fica transparente: o espaço e o texto para ATS continuam."""
+    import io, zlib
+    from PIL import Image
+    from pypdf import PdfReader, PdfWriter
+    from pypdf.generic import (NameObject as N, NumberObject as Num, ArrayObject as A, DictionaryObject as D,
+                               StreamObject, TextStringObject as T, FloatObject as F)
+    im = Image.open(png).convert("RGBA"); w, h = im.size
+    r = PdfReader(path); wr = PdfWriter(clone_from=r)
+    def img_obj():
+        rgb = StreamObject(); rgb._data = zlib.compress(im.convert("RGB").tobytes())
+        mask = StreamObject(); mask._data = zlib.compress(im.getchannel("A").tobytes())
+        for so, cs in ((rgb, "/DeviceRGB"), (mask, "/DeviceGray")):
+            so.update({N("/Type"): N("/XObject"), N("/Subtype"): N("/Image"), N("/Width"): Num(w), N("/Height"): Num(h),
+                       N("/ColorSpace"): N(cs), N("/BitsPerComponent"): Num(8), N("/Filter"): N("/FlateDecode")})
+        rgb[N("/SMask")] = wr._add_object(mask)
+        return wr._add_object(rgb)
+    xo = img_obj(); fields = A(); n = 0
+    for page in wr.pages:
+        annots = page.get("/Annots")
+        if not annots: continue
+        keep = A()
+        for ref in annots:
+            an = ref.get_object(); uri = an.get("/A", {}).get("/URI", "")
+            if an.get("/Subtype") != "/Link" or "/cases/" not in str(uri): keep.append(ref); continue
+            x0, y0, x1, y1 = [float(v) for v in an["/Rect"]]; bw, bh = x1 - x0, y1 - y0
+            ap = StreamObject(); ap._data = f"q {bw:.3f} 0 0 {bh:.3f} 0 0 cm /Im0 Do Q".encode()
+            ap.update({N("/Type"): N("/XObject"), N("/Subtype"): N("/Form"), N("/BBox"): A([F(0), F(0), F(bw), F(bh)]),
+                       N("/Resources"): D({N("/XObject"): D({N("/Im0"): xo})})})
+            n += 1
+            wd = D({N("/Type"): N("/Annot"), N("/Subtype"): N("/Widget"), N("/FT"): N("/Btn"), N("/Ff"): Num(65536),
+                    N("/T"): T(f"case{n}"), N("/Rect"): an["/Rect"], N("/F"): Num(0),  # 0 = visível na tela, não imprime
+                    N("/AP"): D({N("/N"): wr._add_object(ap)}), N("/MK"): D(), N("/H"): N("/P"),
+                    N("/A"): D({N("/S"): N("/URI"), N("/URI"): T(str(uri))}), N("/P"): page.indirect_reference})
+            wref = wr._add_object(wd); keep.append(wref); fields.append(wref)
+        page[N("/Annots")] = keep
+    if n:
+        wr._root_object[N("/AcroForm")] = D({N("/Fields"): fields, N("/NeedAppearances"): __import__("pypdf").generic.BooleanObject(False)})
+    with open(path, "wb") as f: wr.write(f)
 
 if __name__ == "__main__":
     if len(sys.argv) > 1 and sys.argv[1] == "carta":

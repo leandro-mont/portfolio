@@ -2,9 +2,9 @@
 
 > A new architecture based on who is visiting: organic traffic and customer acquisition up, and product rating from 3.1 to 4.4.
 
-- Author: Leandro Monteiro, UX Designer Specialist
+- Author: Leandro Monteiro, Product Designer Specialist | UX Designer
 - Company: Ticket (Edenred), through OSBR
-- Role: UX Designer
+- Role: Senior Product Designer (UX/UI)
 - Period: 2020
 - Team: 
 - Platform: Marketing and sales website (mobile first)

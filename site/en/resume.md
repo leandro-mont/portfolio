@@ -1,6 +1,6 @@
-# Leandro Monteiro: UX Designer Specialist
+# Leandro Monteiro: Product Designer Specialist | UX Designer
 
-> UX Designer Specialist with 12 years of design experience, focused on digital products, design systems and user research. Worked across web, mobile, SaaS and e-commerce, on health, employee benefits, retail and gaming products. Since 2025 he applies AI to the design process: AI skills that automate tasks, AI-assisted usability analysis, an AI-first design system and design-to-code workflows.
+> Product Designer Specialist and UX Designer with 12 years of design experience, focused on digital products, design systems and user research. Worked across web, mobile, SaaS and e-commerce, on health, employee benefits, retail and gaming products. Since 2025 he applies AI to the design process: AI skills that automate tasks, AI-assisted usability analysis, an AI-first design system and design-to-code workflows.
 
 - Location: São Paulo, Brazil
 - Work model: 100% remote (Brazil and abroad)
@@ -8,7 +8,7 @@
 - E-mail: contato@leandro-monteiro.com
 - LinkedIn: https://www.linkedin.com/in/leandro-monteiro/
 - Portfolio: https://leandro-monteiro.com/en/
-- Open to: UX Designer Specialist, Senior Product Designer or UX Lead roles, remote, full-time or contractor, Brazil or abroad.
+- Open to: Product Designer Specialist, Senior Product Designer or UX Lead roles, remote, full-time or contractor, Brazil or abroad.
 
 ## Skills
 
@@ -40,11 +40,11 @@ Figma, Miro, Maze, Hotjar, Google Analytics, Notion, Loom, Claude and other AI t
 ## Featured experience (case studies)
 
 - **Víssimo** (May 2026 to Nov 2026), UX Designer Specialist (consultant): I built AI skills that automate design steps, an AI-first design system and a design-to-code workflow. [https://leandro-monteiro.com/en/cases/vissimo.html]
-- **Saúde iD** (2022 to Nov 2023), Product Designer (UX/UI): Research, a new product page, a chatbot and new payment methods: +32% sales and response time down from 2 business days to 3 hours. [https://leandro-monteiro.com/en/cases/saude-id.html]
-- **Sp4ce Games (Boom Boogers)** (2022), UX Lead: I structured and managed the Boom Boogers team: roadmap, prioritization by impact and speed, and support for fundraising. [https://leandro-monteiro.com/en/cases/sp4ce.html]
-- **Ticket (Edenred), through OSBR** (2020), UX Designer: A new architecture based on who is visiting: organic traffic and customer acquisition up, and product rating from 3.1 to 4.4. [https://leandro-monteiro.com/en/cases/ticket.html]
-- **Duosystem** (2020 to 2021), UX/UI Designer: Care flows for doctors, nurses and managers, and the Quíron design system: consultations per doctor up from 23 to 32 a day. [https://leandro-monteiro.com/en/cases/duosystem.html]
-- **Compra Certa (Whirlpool), through OSBR** (Nov 2018 to 2019), UX Designer: A new help center inside the e-commerce, aware of the customer's moment, with every answer within 3 clicks. [https://leandro-monteiro.com/en/cases/compra-certa.html]
+- **Saúde iD** (Jun 2022 to Nov 2023), Senior Product Designer (UX/UI): Research, a new product page, a chatbot and new payment methods: +32% sales and response time down from 2 business days to 3 hours. [https://leandro-monteiro.com/en/cases/saude-id.html]
+- **Sp4ce Games (Boom Boogers)** (Oct 2021 to Sep 2022), UX Lead: I structured and managed the Boom Boogers team: roadmap, prioritization by impact and speed, and support for fundraising. [https://leandro-monteiro.com/en/cases/sp4ce.html]
+- **Ticket (Edenred), through OSBR** (2020), Senior Product Designer (UX/UI): A new architecture based on who is visiting: organic traffic and customer acquisition up, and product rating from 3.1 to 4.4. [https://leandro-monteiro.com/en/cases/ticket.html]
+- **Duosystem** (Oct 2020 to Oct 2021), Senior Product Designer (UX/UI): Care flows for doctors, nurses and managers, and the Quíron design system: consultations per doctor up from 23 to 32 a day. [https://leandro-monteiro.com/en/cases/duosystem.html]
+- **Compra Certa (Whirlpool), through Jussi** (Nov 2018 to 2019), Senior Product Designer (UX/UI): A new help center inside the e-commerce, aware of the customer's moment, with every answer within 3 clicks. [https://leandro-monteiro.com/en/cases/compra-certa.html]
 
 ## Education
 

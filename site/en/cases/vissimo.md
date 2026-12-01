@@ -2,7 +2,7 @@
 
 > I built AI skills that automate design steps, an AI-first design system and a design-to-code workflow.
 
-- Author: Leandro Monteiro, UX Designer Specialist
+- Author: Leandro Monteiro, Product Designer Specialist | UX Designer
 - Company: Víssimo
 - Role: UX Designer Specialist (consultant)
 - Period: May 2026 to Nov 2026
@@ -14,7 +14,7 @@
 
 - **1 design system**: for 3 brands (Víssimo, Grand Cru and Evino) with light and dark themes and accessibility (WCAG AA) built in from the start
 - **9 plugins**: I built for the internal AI skills marketplace: design system, product analysis, benchmarking and product knowledge
-- **10 analyses**: of usage and heuristics done with AI in one month, across Evino and Grand Cru sites and apps
+- **10 analyses**: of usage and heuristics done with AI in one month, each cut from ~2 days to ~3 hours (~60 hours saved)
 - **46 components**: production-ready React components, generated straight from Figma, covering 3 brands
 
 ## Context
@@ -43,7 +43,7 @@ Much of the team's time went into repetitive work: consolidating test findings, 
 
 - One design system for 3 brands and 2 themes, with 46 production-ready React components generated straight from Figma.
 - 9 AI plugins built for the internal skills marketplace.
-- 10 usage and heuristic analyses in November 2026, covering Evino and Grand Cru sites, apps and wine clubs.
+- 10 usage and heuristic analyses in November 2026, covering Evino and Grand Cru sites, apps and wine clubs. With AI, each one went from ~2 days to ~3 hours, about 60 hours saved that month.
 
 ## What I bring to the next team
 

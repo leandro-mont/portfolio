@@ -2,10 +2,10 @@
 
 > I structured and managed the Boom Boogers team: roadmap, prioritization by impact and speed, and support for fundraising.
 
-- Author: Leandro Monteiro, UX Designer Specialist
+- Author: Leandro Monteiro, Product Designer Specialist | UX Designer
 - Company: Sp4ce Games (Boom Boogers)
 - Role: UX Lead
-- Period: 2022
+- Period: Oct 2021 to Sep 2022
 - Team: Game product and engineering team
 - Platform: Play-to-earn blockchain game (web)
 - Topics: Leadership, Roadmap, Prioritization, Games

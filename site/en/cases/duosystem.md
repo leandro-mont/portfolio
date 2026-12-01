@@ -2,10 +2,10 @@
 
 > Care flows for doctors, nurses and managers, and the Quíron design system: consultations per doctor up from 23 to 32 a day.
 
-- Author: Leandro Monteiro, UX Designer Specialist
+- Author: Leandro Monteiro, Product Designer Specialist | UX Designer
 - Company: Duosystem
-- Role: UX/UI Designer
-- Period: 2020 to 2021
+- Role: Senior Product Designer (UX/UI)
+- Period: Oct 2020 to Oct 2021
 - Team: 
 - Platform: Telemedicine web platforms (TeleMed24h, TO Saúde, Alô Médico)
 - Topics: Telemedicine, Design System, Public health
