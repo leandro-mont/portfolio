@@ -329,8 +329,18 @@ def llms_txt():
          f"- [Full portfolio in one file (EN)]({SITE}/en/llms-full.txt)", f"- [Portfólio completo (PT)]({SITE}/llms-full.txt)", f"- [LinkedIn]({P['linkedin']})"]
     return "\n".join(o) + "\n"
 
+import hashlib as _hl
+def _bust(m):
+    src = m.group(2); f = os.path.join(ROOT, src.lstrip("./").split("?")[0]) if "img/" in src else None
+    rel = src[src.index("img/"):] if "img/" in src else None
+    if rel and os.path.exists(os.path.join(ROOT, rel)):
+        v = _hl.md5(open(os.path.join(ROOT, rel), "rb").read()).hexdigest()[:8]
+        return f'{m.group(1)}="{src}?v={v}"'
+    return m.group(0)
 def w(path, text):
     os.makedirs(os.path.dirname(path), exist_ok=True)
+    if path.endswith(".html"):
+        text = _re.sub(r'(src|href)="((?:\.\./)*img/[^"?]+)"', _bust, text)
     open(path, "w").write(text)
 
 def build(dst, preview):
