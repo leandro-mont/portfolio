@@ -1,5 +1,4 @@
 # Conteúdo do currículo e da cover letter (PT e EN). Fonte: LinkedIn atualizado (dez/2026), cases do portfólio e modelo do Figma.
-PHONE = "+55 (11) 98486-1888"
 EMAIL = "contato@leandro-monteiro.com"
 SITE = "leandro-monteiro.com"
 LINKEDIN = "linkedin.com/in/leandro-monteiro"
@@ -15,7 +14,7 @@ CV = {
   spec=[("ux", "User Experience"), ("research", "User Research"), ("ui", "User Interface"), ("biz", "Business Planning")],
   know=["IA aplicada a design", "Design Systems", "Design to code", "Prototipação", "Testes A/B", "Jornadas de usuário", "Entrevistas com usuários", "Testes de usabilidade", "Otimização de conversão", "Design Thinking", "Design Ops", "Scrum e Agile", "Gestão de pessoas", "Figma", "HTML, CSS e React"],
   more="e mais...",
-  langs=[("Português", "Nativo"), ("Inglês", "Avançado"), ("Espanhol", "Básico")],
+  langs=[("Português", "Nativo"), ("Inglês", "Avançado")],
   exp=[
     ("Víssimo (Grand Cru e Evino)", "Product Designer Specialist, consultor", "mai 2026 - nov 2026",
      "Levei IA para o processo de design do grupo por trás da Grand Cru e da Evino, em e-commerces e apps de vinho (web, iOS e Android).",
@@ -299,3 +298,17 @@ CV["en"].update(
   ])
 CV["pt"]["know"] = [k for k in CV["pt"]["know"] if k not in ("Testes A/B", "Testes de usabilidade", "Entrevistas com usuários")]
 CV["en"]["know"] = [k for k in CV["en"]["know"] if k not in ("A/B testing", "Usability testing", "User interviews")]
+
+CV["pt"].update(contact_url="https://leandro-monteiro.com/#contato", qr_lbl="todos os contatos")
+CV["en"].update(contact_url="https://leandro-monteiro.com/en/#contato", qr_lbl="all contacts")
+
+CV["pt"]["spec"] = [("ux", "User Experience"), ("research", "User Research"), ("ui", "User Interface"), ("code", "Design to code"), ("biz", "Business Planning")]
+CV["en"]["spec"] = [("ux", "User Experience"), ("research", "User Research"), ("ui", "User Interface"), ("code", "Design to code"), ("biz", "Business Planning")]
+CV["pt"]["know"] = [k for k in CV["pt"]["know"] if k != "Design to code"]
+CV["en"]["know"] = [k for k in CV["en"]["know"] if k != "Design to code"]
+CV["pt"]["private_file"] = "curriculo-leandro-monteiro-privado.pdf"
+CV["en"]["private_file"] = "resume-leandro-monteiro-private.pdf"
+import os as _os
+_TEL = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "cartas", "telefone.txt")  # fora do repo público
+_tel = open(_TEL).read().split("\n") if _os.path.exists(_TEL) else ["{telefone}", "{phone}"]
+PHONE_PRIVATE = {"pt": _tel[0], "en": _tel[1] if len(_tel) > 1 and _tel[1] else _tel[0]}

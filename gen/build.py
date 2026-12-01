@@ -281,7 +281,7 @@ def home(lang, full=True):
 <section class="talk" id="contato">
   <h2>{s['talk']}</h2>
   <p class="open">{e(P['open_to'])}</p>
-  <div class="contacts"><div>E-mail: <a href="mailto:{e(P['email'])}">{e(P['email'])}</a></div><div>LinkedIn: <a href="{P['linkedin']}">linkedin.com/in/leandro-monteiro</a></div></div>
+  <div class="contacts"><div>E-mail: <a href="mailto:{e(P['email'])}">{e(P['email'])}</a></div><div>LinkedIn: <a href="{P['linkedin']}">linkedin.com/in/leandro-monteiro</a></div><div>{'Portfólio' if lang == 'pt' else 'Portfolio'}: <a href="{SITE}/{'' if lang == 'pt' else 'en/'}">leandro-monteiro.com</a></div><div>{s['cv_btn'].replace(' (PDF)', '')}: <a href="{s['cv_pdf']}{cv_ver(lang, s['cv_pdf'])}" target="_blank" rel="noopener">PDF</a></div></div>
   <a class="top" href="#inicio">{s['top']}</a>
 </section>'''
     ld = {"@context": "https://schema.org", "@type": "ProfilePage", "inLanguage": s["html"], "mainEntity": person_ld(c),
