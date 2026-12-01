@@ -8,7 +8,7 @@ PERSON = {
     "title": "UX Designer Specialist",
     "location": "São Paulo, Brasil",
     "work_mode": "100% remoto (Brasil e exterior)",
-    "languages": "Português (nativo), Inglês [CONFIRMAR nível]",
+    "languages": "Português (nativo), Inglês avançado (fluente em leitura e compreensão; fala e escrita em nível avançado)",
     "email": "contato@leandro-monteiro.com",
     "linkedin": "https://www.linkedin.com/in/leandro-monteiro/",
     "summary": (

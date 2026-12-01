@@ -4,7 +4,7 @@
 
 - Location: São Paulo, Brazil
 - Work model: 100% remote (Brazil and abroad)
-- Languages: Portuguese (native), English
+- Languages: Portuguese (native), English: advanced (fluent reading and listening; advanced speaking and writing)
 - E-mail: contato@leandro-monteiro.com
 - LinkedIn: https://www.linkedin.com/in/leandro-monteiro/
 - Portfolio: https://leandro-monteiro.com/en/

@@ -4,7 +4,7 @@
 
 - Local: São Paulo, Brasil
 - Modelo de trabalho: 100% remoto (Brasil e exterior)
-- Idiomas: Português (nativo), Inglês
+- Idiomas: Português (nativo), Inglês avançado (fluente em leitura e compreensão; fala e escrita em nível avançado)
 - E-mail: contato@leandro-monteiro.com
 - LinkedIn: https://www.linkedin.com/in/leandro-monteiro/
 - Portfólio: https://leandro-monteiro.com/

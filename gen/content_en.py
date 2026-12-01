@@ -7,7 +7,7 @@ PERSON = copy.deepcopy(_P)
 PERSON.update({
     "location": "São Paulo, Brazil",
     "work_mode": "100% remote (Brazil and abroad)",
-    "languages": "Portuguese (native), English [CONFIRM level]",
+    "languages": "Portuguese (native), English: advanced (fluent reading and listening; advanced speaking and writing)",
     "email": "contato@leandro-monteiro.com",
     "summary": (
         "UX Designer Specialist with 7+ years in digital product, focused on healthtech, design systems "
