@@ -146,6 +146,9 @@ def page(c, title, desc, body, jsonld, md_alt, full=True):
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{c.url}">
+<meta property="og:image" content="{SITE}/img/og-leandro.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:locale" content="{'pt_BR' if c.lang == 'pt' else 'en_US'}">
 <link rel="canonical" href="{c.url}">
 <link rel="alternate" hreflang="pt-BR" href="{c.pt_url}">
@@ -182,7 +185,7 @@ def page(c, title, desc, body, jsonld, md_alt, full=True):
 
 def person_ld(c):
     P = c.mod.PERSON
-    return {"@type": "Person", "name": P["name"], "jobTitle": P["title"], "url": SITE, "sameAs": [P["linkedin"]],
+    return {"@type": "Person", "name": P["name"], "jobTitle": P["title"], "url": SITE, "image": SITE + "/img/leandro.webp", "sameAs": [P["linkedin"]],
             "address": {"@type": "PostalAddress", "addressLocality": "São Paulo", "addressCountry": "BR"},
             "knowsAbout": P["skills"] + P["domains"], "knowsLanguage": ["pt-BR", "en"],
             "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Universidade Anhembi Morumbi"}], "description": P["summary"]}
@@ -257,7 +260,7 @@ def home(lang, full=True):
     <h3>{s['edu']}</h3>
     <ul class="list">{"".join(f"<li>{e(x)}</li>" for x in P["education"])}</ul>
   </div>
-  <div class="portrait"><div class="ph">{s['photo']}</div><span class="doodle">{s['doodle']}</span></div>
+  <div class="portrait"><img class="photo" src="{c.root}img/leandro.webp" alt="Leandro Monteiro" width="300" height="300" loading="lazy"><span class="doodle">{s['doodle']}</span></div>
 </section>
 
 <section class="talk" id="contato">
