@@ -17,26 +17,27 @@ h2{font-family:Quicksand,sans-serif;font-weight:400;color:#490e6c;font-size:32px
 CSS_CV = BASE + """
 @page{size:A4;margin:12mm 0}
 .wrap{display:flex;gap:80px;padding:0 80px}
-aside{width:420px;flex:none;background:#f7f7f8;border-radius:16px;padding:48px 32px;box-decoration-break:clone;-webkit-box-decoration-break:clone;align-self:stretch}
+aside{width:420px;flex:none;background:rgba(246,246,247,.92);border-radius:16px;padding:48px 32px;box-decoration-break:clone;-webkit-box-decoration-break:clone;align-self:stretch}
 main{width:780px;flex:none}
 .photo{width:356px;display:block;margin:0 0 40px}
-aside section{margin-bottom:56px} aside p{font-size:20px;line-height:36px;margin:0 0 20px}
-.name{font-size:20px;line-height:36px;margin:0}
-.spec{display:flex;align-items:center;gap:14px;background:#efeef1;border-radius:16px;padding:8px 16px;margin-bottom:16px;font-size:20px;color:#494949;break-inside:avoid}
+.who{margin:0 0 28px} .who h1{font-family:Quicksand,sans-serif;font-weight:500;font-size:38px;line-height:46px;color:#490e6c;margin:0} .who p{font-size:20px;line-height:30px;margin:6px 0 0!important;color:#494949}
+aside section{margin-bottom:52px;break-inside:avoid} aside p{font-size:20px;line-height:42px;margin:0 0 18px}
+.name{font-size:20px;line-height:42px;margin:0!important}
+.spec{display:flex;align-items:center;gap:14px;background:#ececee;border-radius:16px;padding:8px 16px;margin-bottom:16px;font-size:20px;color:#494949;break-inside:avoid}
 .spec svg{width:56px;height:56px;flex:none;color:#494949}
 .chips{display:flex;flex-wrap:wrap;gap:12px}
-.chip{background:#efeef1;border-radius:100px;padding:10px 16px;font-size:18px;line-height:24px}
+.chip{background:#ececee;border-radius:100px;padding:10px 16px;font-size:18px;line-height:24px}
 .chip.more{background:#e2dfe6}
-.lang{font-size:20px;line-height:36px} .lang b{font-weight:500;color:#2c2c2c}
-.title{display:flex;align-items:center;gap:16px;margin:0 0 28px} .title svg{width:44px;height:44px;color:#494949} .title h2{margin:0;font-size:40px;line-height:48px}
-.tl{border-left:2px solid #ece9f0;margin-left:19px;padding-left:40px}
-.job{position:relative;margin-bottom:40px;break-inside:avoid-page}
-.job:before{content:"";position:absolute;left:-54px;top:6px;width:24px;height:24px;border-radius:50%;background:#e4dcef}
-.job h3{font-size:20px;line-height:32px;margin:0 0 8px;font-weight:500;color:#2c2c2c}
+.lang{font-size:20px;line-height:42px} .lang b{font-weight:500;color:#2c2c2c}
+.title{display:flex;align-items:center;gap:16px;margin:0 0 28px} .title svg{width:44px;height:44px;color:#494949} .title h2{margin:0;font-size:40px;line-height:50px}
+.tl{border-left:2px solid #ececee;margin-left:19px;padding-left:40px;padding-bottom:8px}
+.job{position:relative;margin-bottom:44px;break-inside:avoid-page}
+.job:before{content:"";position:absolute;left:-54px;top:4px;width:26px;height:26px;border-radius:50%;background:#e3dcec}
+.job h3{font-size:20px;line-height:34px;margin:0 0 6px;font-weight:500;color:#2c2c2c}
 .job h3 span{font-weight:400;color:#6b6b6b}
-.job p{font-size:19px;line-height:34px;margin:0 0 12px}
-.job ul{margin:0;padding-left:28px} .job li{font-size:19px;line-height:34px;margin-bottom:6px} .job li::marker{color:#9a8fb0}
-.edu{margin-bottom:28px;break-inside:avoid} .edu b{display:block;font-weight:500;color:#2c2c2c;font-size:20px;line-height:32px} .edu span{font-size:19px;line-height:30px;color:#6b6b6b}
+.job p{font-size:20px;line-height:40px;margin:0 0 14px}
+.job ul{margin:0;padding-left:28px} .job li{font-size:20px;line-height:40px;margin:0} .job li::marker{color:#494949}
+.edu{margin-bottom:28px;break-inside:avoid} .edu b{display:block;font-weight:500;color:#2c2c2c;font-size:20px;line-height:40px} .edu span{font-size:20px;line-height:36px;color:#6b6b6b}
 .top{margin-bottom:28px} .top h1{font-family:Quicksand,sans-serif;font-weight:500;font-size:44px;line-height:52px;color:#490e6c;margin:0} .top div{font-family:Quicksand,sans-serif;font-size:24px;line-height:34px;color:#5b5b5b;margin-top:4px}
 """
 def cv_html(d):
@@ -46,19 +47,19 @@ def cv_html(d):
     langs = "".join(f'<div class="lang"><b>{E(a)}</b> - {E(b)}</div>' for a, b in d["langs"])
     jobs = "".join(f'''<div class="job"><h3>{E(co)} - {E(role)} <span>({E(per)})</span></h3><p>{E(intro)}</p>{"<ul>" + "".join(f"<li>{E(x)}</li>" for x in bl) + "</ul>" if bl else ""}</div>''' for co, role, per, intro, bl in d["exp"])
     edu = "".join(f'<div class="edu"><b>{E(a)}</b><span>{E(b)}</span></div>' for a, b in d["edu"])
-    return f'''<!doctype html><html lang="{d["lang"]}"><head><meta charset="utf-8"><title>{E(d["name"])}</title>{FONTS}<style>{CSS_CV}</style></head>
+    return f'''<!doctype html><html lang="{d["lang"]}"><head><meta charset="utf-8"><title>{E(d["name"])} - {E(d["title"])}</title><meta name="author" content="Leandro Monteiro"><meta name="keywords" content="{E(", ".join(d["know"]))}">{FONTS}<style>{CSS_CV}</style></head>
 <body class="dots"><div class="wrap">
 <aside>
+ <div class="who"><h1>{E(d["name"])}</h1><p>{E(d["title"])}</p></div>
  <img class="photo" src="data:image/webp;base64,{b64('photo.webp')}" alt="">
  <section><h2>{h["info"]}</h2><p class="name">{E(d["fullname"])}</p><p class="name">{E(d["location"])}</p></section>
- <section><h2>{h["contact"]}</h2><p class="name">{SITE}</p><p class="name">{PHONE}</p><p class="name">{EMAIL}</p><p class="name">{LINKEDIN}</p></section>
+ <section><h2>{h["contact"]}</h2><p class="name">{SITE}</p><p class="name">{EMAIL}</p><p class="name">{LINKEDIN}</p></section>
  <section><h2>{h["about"]}</h2>{"".join(f"<p>{E(p)}</p>" for p in d["about"])}</section>
  <section><h2>{h["spec"]}</h2>{spec}</section>
  <section><h2>{h["know"]}</h2><div class="chips">{chips}</div></section>
  <section><h2>{h["langs"]}</h2>{langs}</section>
 </aside>
 <main>
- <div class="top"><h1>{E(d["name"])}</h1><div>{E(d["title"])}</div></div>
  <div class="title">{icon("hour")}<h2>{h["exp"]}</h2></div>
  <div class="tl">{jobs}</div>
  <div class="title" style="margin-top:24px">{icon("edu")}<h2>{h["edu"]}</h2></div>
@@ -97,7 +98,7 @@ def cl_html(d, fill=None):
     return f'''<!doctype html><html lang="{d["lang"]}"><head><meta charset="utf-8"><title>Leandro Monteiro</title>{FONTS}<link href="https://fonts.googleapis.com/css2?family=Shadows+Into+Light&display=swap" rel="stylesheet"><style>{CSS_CL}</style></head>
 <body class="dots"><div class="page">
 <div class="head"><h1>Leandro de Oliveira Alves Monteiro</h1><div class="sub">{E(d["title"])}</div>
-<div class="contacts"><span>{ICO_PHONE}{PHONE}</span><span>{ICO_MAIL}{EMAIL}</span><span>{ICO_WEB}{SITE}</span></div></div>
+<div class="contacts"><span>{ICO_PHONE}{LINKEDIN}</span><span>{ICO_MAIL}{EMAIL}</span><span>{ICO_WEB}{SITE}</span></div></div>
 <div class="body"><div class="date" style="{'color:#494949' if fill and d['date'].strip('{}') in fill else ''}">{md(d["date"], fill)}</div>
 <p>{md(d["greet"], fill)}</p>{paras}{bl}{paras2}
 <p style="margin-bottom:0">{E(d["close"])}</p><div class="sig">Leandro Monteiro</div><p>Leandro Monteiro</p></div>

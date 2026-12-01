@@ -8,11 +8,11 @@ CV = {
 "pt": dict(
   lang="pt-BR", file="curriculo-leandro-monteiro.pdf",
   name="Leandro Monteiro", fullname="Leandro de Oliveira Alves Monteiro",
-  title="Product Designer Specialist | UX Designer", location="São Paulo, Brasil · 100% remoto",
+  title="Product Designer Specialist | UX Designer", location="São Paulo - Brasil (100% remoto)",
   h=dict(info="Informação pessoal", contact="Contato", about="Sobre mim", spec="Especialidades", know="Conhecimento", langs="Idiomas", exp="Experiência", edu="Formação"),
   about=["Product Designer e UX Designer com 12 anos de experiência em design de produtos digitais: web, mobile, SaaS e e-commerce. Uno pesquisa com usuários, dados e prototipação para tirar decisões de produto do achismo.",
          "Desde 2026 uso IA no processo de design: skills que automatizam etapas do trabalho, análise de usabilidade com IA, design system AI first e design to code."],
-  spec=[("ux", "User Experience"), ("research", "User Research"), ("ui", "User Interface e Design Systems"), ("biz", "Estratégia de produto")],
+  spec=[("ux", "User Experience"), ("research", "User Research"), ("ui", "User Interface"), ("biz", "Business Planning")],
   know=["IA aplicada a design", "Design Systems", "Design to code", "Prototipação", "Testes A/B", "Jornadas de usuário", "Entrevistas com usuários", "Testes de usabilidade", "Otimização de conversão", "Design Thinking", "Design Ops", "Scrum e Agile", "Gestão de pessoas", "Figma", "HTML, CSS e React"],
   more="e mais...",
   langs=[("Português", "Nativo"), ("Inglês", "Avançado"), ("Espanhol", "Básico")],
@@ -23,6 +23,11 @@ CV = {
       "Criei 9 plugins de IA para o marketplace interno de skills: design system, análises de produto, benchmark e base de conhecimento.",
       "Análises de usabilidade caíram de ~2 dias para ~3 horas: 10 análises em um mês e ~60 horas economizadas.",
       "Fluxo de design to code que gerou 46 componentes React a partir do Figma."]),
+    ("Autônomo", "Product Designer Specialist", "jul 2025 - atual",
+     "Atendo empresas como consultor de UX e produto, criando e evoluindo produtos digitais com base em pesquisa, dados e IA.",
+     ["Interfaces web e mobile, do fluxo ao protótipo de alta fidelidade.",
+      "Mapeamento de jornadas e testes de usabilidade.",
+      "Melhoria de processos e boas práticas de design nos times dos clientes."]),
     ("OSBR", "UX Specialist", "abr 2024 - nov 2025",
      "Conduzi o processo de UX de ponta a ponta para clientes de vários setores, do diagnóstico e definição de problemas à prototipação e validação.",
      ["Mapeei jornadas, fluxos e oportunidades com pesquisas qualitativas e quantitativas.",
@@ -64,13 +69,13 @@ CV = {
 "en": dict(
   lang="en", file="en/resume-leandro-monteiro.pdf",
   name="Leandro Monteiro", fullname="Leandro de Oliveira Alves Monteiro",
-  title="Product Designer Specialist | UX Designer", location="São Paulo, Brazil (UTC-3) · Fully remote",
-  h=dict(info="Personal info", contact="Contact", about="About me", spec="Specialties", know="Skills", langs="Languages", exp="Experience", edu="Education"),
+  title="Product Designer Specialist | UX Designer", location="São Paulo - Brazil (fully remote)",
+  h=dict(info="Personal information", contact="Contact", about="About me", spec="Expertise", know="Knowledge", langs="Languages", exp="Experience", edu="Education"),
   about=["Product Designer and UX Designer with 12 years of experience designing digital products: web, mobile, SaaS and e-commerce. I combine user research, data and prototyping to take product decisions out of guesswork.",
          "Since 2026 I use AI in my design process: skills that automate design work, AI-assisted usability analysis, an AI-first design system and design-to-code workflows."],
-  spec=[("ux", "User Experience"), ("research", "User Research"), ("ui", "User Interface and Design Systems"), ("biz", "Product strategy")],
+  spec=[("ux", "User Experience"), ("research", "User Research"), ("ui", "User Interface"), ("biz", "Business Planning")],
   know=["AI-augmented design", "Design Systems", "Design to code", "Prototyping", "A/B testing", "User journeys", "User interviews", "Usability testing", "Conversion optimization", "Design Thinking", "Design Ops", "Scrum and Agile", "People management", "Figma", "HTML, CSS and React"],
-  more="and more...",
+  more="And more...",
   langs=[("Portuguese", "Native"), ("English", "Advanced"), ("Spanish", "Basic")],
   exp=[
     ("Víssimo (Grand Cru and Evino)", "Product Designer Specialist, consultant", "May 2026 - Nov 2026",
@@ -79,6 +84,11 @@ CV = {
       "Created 9 AI plugins for the internal skills marketplace: design system, product analysis, benchmarking and knowledge base.",
       "Cut usability analyses from ~2 days to ~3 hours: 10 analyses in one month and ~60 hours saved.",
       "Design-to-code workflow that generated 46 React components from Figma."]),
+    ("Self-employed", "Product Designer Specialist", "Jul 2025 - Present",
+     "UX and product consultant for companies, creating and evolving digital products based on research, data and AI.",
+     ["Web and mobile interfaces, from flows to high-fidelity prototypes.",
+      "Journey mapping and usability testing.",
+      "Design process improvements within client teams."]),
     ("OSBR", "UX Specialist", "Apr 2024 - Nov 2025",
      "Led end-to-end UX for clients across industries, from discovery and problem definition to prototyping and validation.",
      ["Mapped journeys, flows and opportunities with qualitative and quantitative research.",
@@ -121,7 +131,7 @@ CV = {
 
 # Cover letter: {campos} entre chaves são trocados por vaga. Em vermelho no PDF modelo.
 CL = {
-"pt": dict(lang="pt-BR", title="Product Designer Specialist | UX Designer · São Paulo, Brasil",
+"pt": dict(lang="pt-BR", title="Product Designer Specialist | UX Designer  -  São Paulo, Brasil",
   date="{data}", greet="Olá, equipe de recrutamento da {empresa},",
   paras=[
    "Escrevo para demonstrar meu **interesse na vaga de {vaga}** na **{empresa}**.",
@@ -140,7 +150,7 @@ CL = {
    "Obrigado pela atenção. Meu portfólio com os cases está em leandro-monteiro.com, e fico à disposição para conversar.",
   ],
   close="Abraços,", file="cover-letter-pt.pdf"),
-"en": dict(lang="en", title="Product Designer Specialist | UX Designer · São Paulo, Brazil",
+"en": dict(lang="en", title="Product Designer Specialist | UX Designer  -  São Paulo, Brazil",
   date="{date}", greet="Dear Hiring Manager,",
   paras=[
    "I am writing to express my **interest in the {Name of position}** position at **{Company name}**.",
