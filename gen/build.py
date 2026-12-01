@@ -93,13 +93,16 @@ S = {
 }
 
 # Idioma: escolha manual salva (lm-lang) > idioma do navegador. Só redireciona quando há página equivalente.
+THEME_HEAD_JS = """(function(){try{var s=localStorage.getItem('lm-theme'),d=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';if((s==='dark'||s==='light')&&s!==d)document.documentElement.setAttribute('data-theme',s)}catch(e){}})();"""
 LANG_JS = """(function(){var cur=document.documentElement.getAttribute('data-lang'),alt=document.querySelector('meta[name="lm-alt"]');
 function pref(){try{var s=localStorage.getItem('lm-lang');if(s==='pt'||s==='en')return s}catch(e){}var l=(navigator.languages&&navigator.languages[0])||navigator.language||'pt';return /^pt/i.test(l)?'pt':'en'}
 if(alt&&pref()!==cur&&!/[?&]nolang/.test(location.search)){location.replace(alt.getAttribute('content')+location.hash)}
 document.addEventListener('DOMContentLoaded',function(){var b=document.getElementById('lang-switch');if(!b)return;b.addEventListener('click',function(){try{localStorage.setItem('lm-lang',b.getAttribute('data-to'))}catch(e){}})})})();"""
 
 def theme_js(s):
-    return """(function(){var r=document.documentElement,b=document.getElementById('theme-toggle');if(!b)return;var l=b.querySelector('.lbl'),m=window.matchMedia('(prefers-color-scheme: dark)');function d(){var t=r.getAttribute('data-theme');return t?t==='dark':m.matches}function p(){var x=d();l.textContent=x?'%s':'%s';b.setAttribute('aria-pressed',x?'true':'false')}try{var s=localStorage.getItem('lm-theme');if(s==='dark'||s==='light')r.setAttribute('data-theme',s)}catch(e){}p();b.addEventListener('click',function(){var n=d()?'light':'dark';r.setAttribute('data-theme',n);try{localStorage.setItem('lm-theme',n)}catch(e){}p()});if(m.addEventListener)m.addEventListener('change',p)})();""" % (s["light"], s["dark"])
+    # Default: follow the visitor's device (prefers-color-scheme). A manual choice that differs from the
+    # device is remembered; choosing the device's own mode again, or the device switching, goes back to auto.
+    return """(function(){var r=document.documentElement,b=document.getElementById('theme-toggle'),m=window.matchMedia('(prefers-color-scheme: dark)');function dev(){return m.matches?'dark':'light'}function get(){try{return localStorage.getItem('lm-theme')}catch(e){return null}}function set(v){try{v?localStorage.setItem('lm-theme',v):localStorage.removeItem('lm-theme')}catch(e){}}function d(){var t=r.getAttribute('data-theme');return t?t==='dark':m.matches}var l=b&&b.querySelector('.lbl');function p(){if(!b)return;var x=d();l.textContent=x?'%s':'%s';b.setAttribute('aria-pressed',x?'true':'false')}var s=get();if(s===dev()){set(null);s=null}if(s==='dark'||s==='light')r.setAttribute('data-theme',s);else r.removeAttribute('data-theme');p();if(b)b.addEventListener('click',function(){var n=d()?'light':'dark';if(n===dev()){r.removeAttribute('data-theme');set(null)}else{r.setAttribute('data-theme',n);set(n)}p()});function ch(){set(null);r.removeAttribute('data-theme');p()}if(m.addEventListener)m.addEventListener('change',ch);else if(m.addListener)m.addListener(ch)})();""" % (s["light"], s["dark"])
 
 class Ctx:
     """Contexto de uma página: idioma, profundidade e caminhos relativos."""
@@ -122,7 +125,8 @@ def nav(c):
     links += f'<li><a class="nav-cv" href="{h}{s['cv_pdf']}{cv_ver(c.lang, s['cv_pdf'])}" target="_blank" rel="noopener">{s['nav_cv']}</a></li>'
     return f'''<nav>
   <a class="brand" href="{h}index.html"><span class="logo" aria-hidden="true">{LOGO}</span>Leandro Monteiro</a>
-  <div class="nav-right">
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-menu"><span></span></button>
+  <div class="nav-right" id="nav-menu">
     <ul>{links}</ul>
     <div class="toggles">
       <a id="lang-switch" class="pill-btn" href="{c.other_rel}" data-to="{c.other_lang}" hreflang="{c.other_lang}" lang="{c.other_lang}" aria-label="{s['switch_aria']}">{s['switch']}</a>
@@ -159,6 +163,7 @@ def page(c, title, desc, body, jsonld, md_alt, full=True):
 <link rel="alternate" type="text/markdown" href="{md_alt}">
 <link rel="alternate" type="text/plain" title="llms.txt" href="{c.root}llms.txt">
 <meta name="claude:viewport-fit-sides" content="cover">
+<script>{THEME_HEAD_JS}</script>
 <script>{LANG_JS}</script>
 {FONTS}
 <script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>
@@ -169,7 +174,10 @@ def page(c, title, desc, body, jsonld, md_alt, full=True):
 {footer(c)}
 </div>
 <script>{theme_js(s)}</script>
-<script>(function(){{if(!('IntersectionObserver'in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;var d=document.documentElement;d.classList.add('js');var els=document.querySelectorAll('.card,.mini,.fact,.stat,.cs>h2,.fig,.about,.next,.meta');var io=new IntersectionObserver(function(es){{es.forEach(function(e){{if(e.isIntersecting){{var t=e.target;t.classList.add('in');io.unobserve(t);setTimeout(function(){{t.classList.remove('rv','in')}},700)}}}})}},{{rootMargin:'0px 0px -8% 0px'}});els.forEach(function(el){{var r=el.getBoundingClientRect();if(r.top<innerHeight){{return}}el.classList.add('rv');io.observe(el)}})}})()</script>'''
+<script>(function(){{var n=document.querySelector('nav'),b=n&&n.querySelector('.burger');if(!b)return;function set(o){{n.classList.toggle('open',o);b.setAttribute('aria-expanded',o?'true':'false');document.documentElement.style.overflow=o?'hidden':''}}b.addEventListener('click',function(){{set(!n.classList.contains('open'))}});n.querySelectorAll('.nav-right ul a').forEach(function(a){{a.addEventListener('click',function(){{set(false)}})}});document.addEventListener('keydown',function(e){{if(e.key==='Escape'&&n.classList.contains('open')){{set(false);b.focus()}}}});matchMedia('(min-width:761px)').addEventListener('change',function(e){{if(e.matches)set(false)}})}})()</script>
+<script>(function(){{var cs=document.querySelectorAll('.carousel');cs.forEach(function(c){{var t=c.querySelector('.track'),n=t.children.length,p=c.querySelector('.cp'),x=c.querySelector('.cn'),d=c.querySelector('.cdots');for(var i=0;i<n;i++){{d.appendChild(document.createElement('i'))}}function idx(){{var w=t.children[0].getBoundingClientRect().width+16;return Math.min(n-1,Math.round(t.scrollLeft/w))}}function up(){{var k=idx(),end=t.scrollLeft+t.clientWidth>=t.scrollWidth-4;if(end)k=n-1;c.classList.toggle('end',end);p.disabled=k<=0&&t.scrollLeft<4;x.disabled=end;[].forEach.call(d.children,function(e,j){{e.classList.toggle('on',j===k)}})}}function go(k){{k=Math.max(0,Math.min(n-1,k));t.scrollTo({{left:t.children[k].offsetLeft-t.offsetLeft}})}}p.addEventListener('click',function(){{go(idx()-1)}});x.addEventListener('click',function(){{go(idx()+1)}});t.addEventListener('scroll',function(){{requestAnimationFrame(up)}},{{passive:true}});t.addEventListener('keydown',function(e){{if(e.key==='ArrowRight'){{go(idx()+1);e.preventDefault()}}if(e.key==='ArrowLeft'){{go(idx()-1);e.preventDefault()}}}});window.addEventListener('resize',up);up()}});
+var figs=[].slice.call(document.querySelectorAll('.fig'));if(!figs.length)return;var lb=document.createElement('div');lb.className='lb';lb.setAttribute('role','dialog');lb.setAttribute('aria-modal','true');lb.innerHTML='<img alt=""><button class="lx" aria-label="Fechar / Close">✕</button><button class="lp" aria-label="Anterior / Previous">‹</button><button class="ln" aria-label="Próxima / Next">›</button>';document.body.appendChild(lb);var im=lb.querySelector('img'),cur=0,last=null;function vis(f){{var a=f.querySelectorAll('img');for(var i=0;i<a.length;i++){{if(a[i].offsetParent!==null||getComputedStyle(a[i]).display!=='none')return a[i]}}return a[0]}}function show(k){{cur=(k+figs.length)%figs.length;var s=vis(figs[cur]);im.src=s.currentSrc||s.src;im.alt=s.alt;lb.querySelector('.lp').style.display=lb.querySelector('.ln').style.display=figs.length>1?'':'none'}}function open(k){{last=document.activeElement;show(k);lb.classList.add('open');document.documentElement.style.overflow='hidden';lb.querySelector('.lx').focus()}}function close(){{lb.classList.remove('open');document.documentElement.style.overflow='';if(last)last.focus()}}figs.forEach(function(f,k){{f.addEventListener('click',function(){{open(k)}});f.querySelectorAll('img').forEach(function(i){{i.setAttribute('tabindex','0');i.setAttribute('role','button')}});f.addEventListener('keydown',function(e){{if(e.key==='Enter'||e.key===' '){{e.preventDefault();open(k)}}}})}});lb.addEventListener('click',function(e){{if(e.target===lb||e.target===im||e.target.classList.contains('lx'))close()}});lb.querySelector('.lp').addEventListener('click',function(e){{e.stopPropagation();show(cur-1)}});lb.querySelector('.ln').addEventListener('click',function(e){{e.stopPropagation();show(cur+1)}});document.addEventListener('keydown',function(e){{if(!lb.classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1)}});var sx=null;lb.addEventListener('touchstart',function(e){{sx=e.touches[0].clientX}},{{passive:true}});lb.addEventListener('touchend',function(e){{if(sx===null)return;var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50)show(cur+(dx<0?1:-1));sx=null}})}})()</script>
+<script>(function(){{if(!('IntersectionObserver'in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;var d=document.documentElement;d.classList.add('js');var els=document.querySelectorAll('.card,.mini,.fact,.stat,.cs>h2,.about,.next,.meta');var io=new IntersectionObserver(function(es){{es.forEach(function(e){{if(e.isIntersecting){{var t=e.target;t.classList.add('in');io.unobserve(t);setTimeout(function(){{t.classList.remove('rv','in')}},700)}}}})}},{{rootMargin:'0px 0px -8% 0px'}});els.forEach(function(el){{var r=el.getBoundingClientRect();if(r.top<innerHeight){{return}}el.classList.add('rv');io.observe(el)}})}})()</script>'''
     if not full:
         return f'<script>document.documentElement.setAttribute("data-lang","{c.lang}");document.documentElement.lang="{s["html"]}"</script>\n' + head + "\n" + inner
     return f'''<!doctype html>
@@ -204,6 +212,10 @@ def figs_html(c, case, sec_index):
             out.append(f'<figure class="fig"><img class="lt" src="{c.root}img/cases/{f}" alt="{e(a)}" width="{w}" height="{hh}" loading="lazy" decoding="async"><img class="dk" src="{c.root}img/cases/{dk}" alt="{e(a)}" width="{w}" height="{hh}" loading="lazy" decoding="async"></figure>')
         else:
             out.append(f'<figure class="fig"><img src="{c.root}img/cases/{f}" alt="{e(a)}" width="{w}" height="{hh}" loading="lazy" decoding="async"></figure>')
+    if len(out) > 1:
+        lbl = "Imagens" if c.lang == "pt" else "Images"
+        return (f'<div class="carousel" role="region" aria-roledescription="carousel" aria-label="{lbl}"><div class="track" tabindex="0">' + "".join(out) +
+                '</div><div class="cnav"><button class="cp" type="button" aria-label="' + ("Anterior" if c.lang == "pt" else "Previous") + '">‹</button><div class="cdots" aria-hidden="true"></div><button class="cn" type="button" aria-label="' + ("Próxima" if c.lang == "pt" else "Next") + '">›</button></div></div>')
     return "".join(out)
 
 def cv_ver(lang, name):
