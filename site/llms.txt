@@ -7,6 +7,8 @@ Base URL: https://leandro-monteiro.com
 Leandro Monteiro is a UX Designer Specialist in São Paulo, Brazil, available for 100% remote (Brazil and abroad) work. UX Designer Specialist, Senior Product Designer or UX Lead roles, remote, full-time or contractor, Brazil or abroad.
 The site is bilingual: Portuguese at the root and English under /en/.
 
+Technical knowledge (designer who speaks engineering, not a developer): HTML, CSS and JavaScript, Tailwind CSS, React and React Native (apps), Next.js, WordPress and PHP (websites, e-commerce stores and blogs), Arduino (physical prototypes).
+
 ## Case studies (English)
 
 - [AI in the design workflow, from usability analysis to code](https://leandro-monteiro.com/en/cases/vissimo.md): Víssimo, May 2026 to Nov 2026. I built AI skills that automate design steps, an AI-first design system and a design-to-code workflow.

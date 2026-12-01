@@ -22,6 +22,17 @@
 - Workshop facilitation and stakeholder alignment
 - Product team leadership (UX Lead)
 
+## From design to code (technical knowledge)
+
+I don't sell myself as a developer, but I speak engineering's language. It makes handoff smoother, prototypes more realistic, and it's the foundation of my design-to-code and AI work.
+
+- HTML, CSS and JavaScript
+- Tailwind CSS
+- React and React Native (apps)
+- Next.js
+- WordPress and PHP (websites, e-commerce stores and blogs)
+- Arduino (physical prototypes)
+
 ## Tools
 
 Figma, Miro, Maze, Hotjar, Google Analytics, Notion, Loom, Claude and other AI tools

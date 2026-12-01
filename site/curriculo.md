@@ -22,6 +22,17 @@
 - Facilitação de workshops e alinhamento com stakeholders
 - Liderança de time de produto (UX Lead)
 
+## Do design ao código (conhecimento técnico)
+
+Não me vendo como dev, mas falo a língua da engenharia. Isso facilita o handoff, deixa os protótipos mais realistas e é a base do meu trabalho com design to code e IA.
+
+- HTML, CSS e JavaScript
+- Tailwind CSS
+- React e React Native (apps)
+- Next.js
+- WordPress e PHP (sites, e-commerces e blogs)
+- Arduino (protótipos físicos)
+
 ## Ferramentas
 
 Figma, Miro, Maze, Hotjar, Google Analytics, Notion, Loom, Claude e outras ferramentas de IA

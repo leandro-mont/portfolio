@@ -51,13 +51,13 @@ S = {
    others="Outros projetos", hi="Oi!", note="prazer, Leandro :)",
    about=["Sou formado em Design Digital pela Anhembi Morumbi e tenho formação em UX pela Mergo. Passei por healthtechs, telemedicina, benefícios, e-commerce e games, sempre perto de pesquisa e de design system.",
           "Gosto de transformar processos complicados em jornadas simples, e de automatizar o que é repetitivo para sobrar tempo para o que importa."],
-   what="O que eu faço", edu="Formação", photo="[sua foto, como no About antigo]", doodle="esse sou eu!",
+   what="O que eu faço", tech="Do design ao código", edu="Formação", photo="[sua foto, como no About antigo]", doodle="esse sou eu!",
    talk="Acha que posso ajudar você ou sua empresa?<span>Vamos conversar!</span>", top="Voltar ao topo ↑",
    meta=("Empresa", "Papel", "Período", "Time", "Plataforma"), results="Resultados em números", back="← Todos os cases", next="Próximo case",
    proto_h="Protótipo navegável", proto_p="Clique e navegue pelo fluxo como um usuário faria.", proto_title="Protótipo navegável do case", proto_btn="Abrir o protótipo no Figma ↗",
    title_home="Leandro Monteiro · UX Designer Specialist",
    md=dict(author="Autor", company="Empresa", role="Papel", period="Período", team="Time", platform="Plataforma", topics="Temas", proto="Protótipo navegável", page="Página",
-           loc="Local", mode="Modelo de trabalho", langs="Idiomas", portfolio="Portfólio", open="Disponível para", skills="Competências", tools="Ferramentas", cases="Experiência em destaque (cases)", edu="Formação")),
+           loc="Local", mode="Modelo de trabalho", langs="Idiomas", portfolio="Portfólio", open="Disponível para", skills="Competências", tech="Do design ao código (conhecimento técnico)", tools="Ferramentas", cases="Experiência em destaque (cases)", edu="Formação")),
  "en": dict(html="en", nav=("Work", "About", "Contact"), ids=("cases", "sobre", "contato"), dark="Dark", light="Light", dark_aria="Toggle dark mode",
    switch="PT", switch_aria="Ler em português", credit="Illustrations: Fluent Emoji (Microsoft, MIT license)",
    machine="For recruiters and AI assistants:", full_txt="full portfolio as text", resume_md="résumé in Markdown", resume_file="resume.md",
@@ -67,13 +67,13 @@ S = {
    others="Other projects", hi="Hey!", note="nice to meet you :)",
    about=["I hold a BA in Digital Design from Anhembi Morumbi and completed the UX Design program at Mergo. I've worked in healthtech, telemedicine, employee benefits, e-commerce and games, always close to research and design systems.",
           "I like turning complicated processes into simple journeys, and automating repetitive work so there's more time for what matters."],
-   what="What I do", edu="Education", photo="[your photo, as in the old About]", doodle="that's me!",
+   what="What I do", tech="From design to code", edu="Education", photo="[your photo, as in the old About]", doodle="that's me!",
    talk="Think I can help you or your business?<span>Let's talk!</span>", top="Back to top ↑",
    meta=("Company", "Role", "Period", "Team", "Platform"), results="Results in numbers", back="← All case studies", next="Next case study",
    proto_h="Interactive prototype", proto_p="Click through the flow the way a user would.", proto_title="Interactive prototype for the case", proto_btn="Open the prototype in Figma ↗",
    title_home="Leandro Monteiro · UX Designer Specialist",
    md=dict(author="Author", company="Company", role="Role", period="Period", team="Team", platform="Platform", topics="Topics", proto="Interactive prototype", page="Page",
-           loc="Location", mode="Work model", langs="Languages", portfolio="Portfolio", open="Open to", skills="Skills", tools="Tools", cases="Featured experience (case studies)", edu="Education")),
+           loc="Location", mode="Work model", langs="Languages", portfolio="Portfolio", open="Open to", skills="Skills", tech="From design to code (technical knowledge)", tools="Tools", cases="Featured experience (case studies)", edu="Education")),
 }
 
 # Idioma: escolha manual salva (lm-lang) > idioma do navegador. Só redireciona quando há página equivalente.
@@ -230,6 +230,9 @@ def home(lang, full=True):
     {"".join(f"<p>{e(p)}</p>" for p in s['about'])}
     <h3>{s['what']}</h3>
     <ul class="list">{"".join(f"<li>{e(x)}</li>" for x in P["skills"])}</ul>
+    <h3>{s['tech']}</h3>
+    <p>{e(P['tech_intro'])}</p>
+    <div class="tags">{"".join(f'<span class="tag">{e(x)}</span>' for x in P["tech"])}</div>
     <h3>{s['edu']}</h3>
     <ul class="list">{"".join(f"<li>{e(x)}</li>" for x in P["education"])}</ul>
   </div>
@@ -307,7 +310,7 @@ def resume_md(lang, base):
     m = S[lang]["md"]; mod = PT if lang == "pt" else EN; P = mod.PERSON
     o = [f"# {P['name']}: {P['title']}", "", f"> {P['summary']}", "", f"- {m['loc']}: {P['location']}", f"- {m['mode']}: {P['work_mode']}", f"- {m['langs']}: {P['languages']}",
          f"- E-mail: {P['email']}", f"- LinkedIn: {P['linkedin']}", f"- {m['portfolio']}: {base}", f"- {m['open']}: {P['open_to']}", "", f"## {m['skills']}", ""] + \
-        [f"- {x}" for x in P["skills"]] + ["", f"## {m['tools']}", "", ", ".join(P["tools"]), "", f"## {m['cases']}", ""] + \
+        [f"- {x}" for x in P["skills"]] + ["", f"## {m['tech']}", "", P["tech_intro"], ""] + [f"- {x}" for x in P["tech"]] + ["", f"## {m['tools']}", "", ", ".join(P["tools"]), "", f"## {m['cases']}", ""] + \
         [f"- **{k['company']}** ({k['period']}), {k['role']}: {k['one_liner']} [{base}cases/{k['slug']}.html]" for k in mod.CASES] + \
         [f"- **{o_['company']}** ({o_['year']}), {o_['role']}: {o_['text']}" for o_ in mod.OTHER] + ["", f"## {m['edu']}", ""] + [f"- {x}" for x in P["education"]]
     return "\n".join(o) + "\n"
@@ -317,6 +320,7 @@ def llms_txt():
     o = [f"# {P['name']}", "", f"> {E['summary']}", "", f"Base URL: {SITE}", "",
          f"{P['name']} is a {P['title']} in São Paulo, Brazil, available for {E['work_mode']} work. {E['open_to']}",
          "The site is bilingual: Portuguese at the root and English under /en/.", "",
+         f"Technical knowledge (designer who speaks engineering, not a developer): {', '.join(E['tech'])}.", "",
          "## Case studies (English)", ""] + [f"- [{k['title']}]({SITE}/en/cases/{k['slug']}.md): {k['company']}, {k['period']}. {k['one_liner']}" for k in EN.CASES] + \
         ["", "## Cases (Português)", ""] + [f"- [{k['title']}]({SITE}/cases/{k['slug']}.md): {k['company']}, {k['period']}. {k['one_liner']}" for k in PT.CASES] + \
         ["", "## Profile", "", f"- [Résumé (EN)]({SITE}/en/resume.md)", f"- [Currículo (PT)]({SITE}/curriculo.md)",
