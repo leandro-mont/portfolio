@@ -123,6 +123,6 @@ if __name__ == "__main__":
         lang = sys.argv[2]; fill = json.loads(sys.argv[3]); out = sys.argv[4]
         pdf(cl_html(CL[lang], fill), os.path.abspath(out)); sys.exit()
     for lang, d in CV.items():
-        pdf(cv_html(d), os.path.join(ROOT, "site", d["file"]))
+        pdf(cv_html(d), os.path.join(HERE, "out", d["file"]))  # build.py copia para site/
     for lang, d in CL.items():
         pdf(cl_html(d), os.path.join(ROOT, "cartas", d["file"]))

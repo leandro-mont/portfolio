@@ -5,4 +5,7 @@ AddCharset utf-8 .md .txt
   <FilesMatch "\.(md|txt)$">
     Header set Access-Control-Allow-Origin "*"
   </FilesMatch>
+  <FilesMatch "\.pdf$">
+    Header set Cache-Control "public, max-age=300"
+  </FilesMatch>
 </IfModule>

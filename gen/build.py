@@ -204,6 +204,11 @@ def figs_html(c, case, sec_index):
             out.append(f'<figure class="fig"><img src="{c.root}img/cases/{f}" alt="{e(a)}" width="{w}" height="{hh}" loading="lazy" decoding="async"></figure>')
     return "".join(out)
 
+def cv_ver(lang, name):
+    import hashlib
+    p = os.path.join(ROOT, "gen", "cv", "out", "" if lang == "pt" else "en", name)
+    return "?v=" + hashlib.md5(open(p, "rb").read()).hexdigest()[:8] if os.path.exists(p) else ""
+
 def home(lang, full=True):
     path = "index.html" if lang == "pt" else "en/index.html"
     c = Ctx(lang, path); s = c.s; P, CASES, OTHER = c.mod.PERSON, c.mod.CASES, c.mod.OTHER
@@ -231,7 +236,7 @@ def home(lang, full=True):
   <p class="hello">{s['hello']} <img class="wave" src="{c.root}img/wave.png" alt="" width="28" height="28"></p>
   <h1>{s['h1']}</h1>
   <p class="lede">{e(P['summary'])}</p>
-  <div class="anchors"><a href="#cases">{s['see_cases']}</a><a href="#contato">{s['talk_cta']}</a><a class="cv" href="{s['cv_pdf']}" download>{s['cv_btn']}</a></div>
+  <div class="anchors"><a href="#cases">{s['see_cases']}</a><a href="#contato">{s['talk_cta']}</a><a class="cv" href="{s['cv_pdf']}{cv_ver(lang, s['cv_pdf'])}" download>{s['cv_btn']}</a></div>
 </header>
 
 <section class="facts" aria-label="{s['facts_aria']}">
@@ -386,7 +391,9 @@ def w(path, text):
 
 def build(dst, preview):
     if os.path.exists(dst): shutil.rmtree(dst)
+    cvout = os.path.join(ROOT, "gen", "cv", "out")
     os.makedirs(dst)
+    if os.path.isdir(cvout): shutil.copytree(cvout, dst, dirs_exist_ok=True)
     shutil.copytree(os.path.join(ROOT, "img"), os.path.join(dst, "img"), ignore=shutil.ignore_patterns("lion.png"))
     for lang in ("pt", "en"):
         mod = PT if lang == "pt" else EN
@@ -405,7 +412,7 @@ def build(dst, preview):
     w(os.path.join(dst, "sitemap.xml"), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n")
     w(os.path.join(dst, "robots.txt"), f"# AI assistants and recruiters are welcome. / Assistentes de IA e recrutadores são bem-vindos.\n# Summary for AI: {SITE}/llms.txt\nUser-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
     if not preview:
-        w(os.path.join(dst, ".htaccess"), "DirectoryIndex index.html\nAddType text/markdown .md\nAddCharset utf-8 .md .txt\n<IfModule mod_headers.c>\n  <FilesMatch \"\\.(md|txt)$\">\n    Header set Access-Control-Allow-Origin \"*\"\n  </FilesMatch>\n</IfModule>\n")
+        w(os.path.join(dst, ".htaccess"), "DirectoryIndex index.html\nAddType text/markdown .md\nAddCharset utf-8 .md .txt\n<IfModule mod_headers.c>\n  <FilesMatch \"\\.(md|txt)$\">\n    Header set Access-Control-Allow-Origin \"*\"\n  </FilesMatch>\n  <FilesMatch \"\\.pdf$\">\n    Header set Cache-Control \"public, max-age=300\"\n  </FilesMatch>\n</IfModule>\n")
 
 build(OUT, False)
 build(PREV, True)
