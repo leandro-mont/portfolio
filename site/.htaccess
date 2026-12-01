@@ -5,6 +5,9 @@ AddCharset utf-8 .md .txt
   <FilesMatch "\.(md|txt)$">
     Header set Access-Control-Allow-Origin "*"
   </FilesMatch>
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
   <FilesMatch "\.pdf$">
     Header set Cache-Control "public, max-age=300"
   </FilesMatch>

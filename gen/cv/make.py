@@ -124,5 +124,7 @@ if __name__ == "__main__":
         pdf(cl_html(CL[lang], fill), os.path.abspath(out)); sys.exit()
     for lang, d in CV.items():
         pdf(cv_html(d), os.path.join(HERE, "out", d["file"]))  # build.py copia para site/
+        if d.get("old"):  # nome antigo continua existindo (links já enviados)
+            import shutil; shutil.copyfile(os.path.join(HERE, "out", d["file"]), os.path.join(HERE, "out", d["old"]))
     for lang, d in CL.items():
         pdf(cl_html(d), os.path.join(ROOT, "cartas", d["file"]))

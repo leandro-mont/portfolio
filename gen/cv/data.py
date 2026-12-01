@@ -6,7 +6,7 @@ LINKEDIN = "linkedin.com/in/leandro-monteiro"
 
 CV = {
 "pt": dict(
-  lang="pt-BR", file="curriculo-leandro-monteiro.pdf",
+  lang="pt-BR", file="leandro-monteiro-curriculo.pdf", old="curriculo-leandro-monteiro.pdf",
   name="Leandro Monteiro", fullname="Leandro de Oliveira Alves Monteiro",
   title="Product Designer Specialist | UX Designer", location="São Paulo - Brasil (100% remoto)",
   h=dict(info="Informação pessoal", contact="Contato", about="Sobre mim", spec="Especialidades", know="Conhecimento", langs="Idiomas", exp="Experiência", edu="Formação"),
@@ -67,7 +67,7 @@ CV = {
        ("Técnico - Design e Comunicação Visual", "ETEC Albert Einstein (2011 - 2012)")],
 ),
 "en": dict(
-  lang="en", file="en/resume-leandro-monteiro.pdf",
+  lang="en", file="en/leandro-monteiro-resume.pdf", old="en/resume-leandro-monteiro.pdf",
   name="Leandro Monteiro", fullname="Leandro de Oliveira Alves Monteiro",
   title="Product Designer Specialist | UX Designer", location="São Paulo - Brazil (fully remote)",
   h=dict(info="Personal information", contact="Contact", about="About me", spec="Expertise", know="Knowledge", langs="Languages", exp="Experience", edu="Education"),
