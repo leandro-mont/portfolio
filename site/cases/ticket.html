@@ -30,17 +30,17 @@ document.addEventListener('DOMContentLoaded',function(){var b=document.getElemen
 :root{
   --bg:#ffffff; --dot:#e6e1fa; --fg:#1d1830; --muted:#5f5a73; --accent:#7c5cff; --accent-strong:#5a3fd8;
   --card:rgba(124,92,255,.06); --card-solid:#f6f3ff; --line:#e7e2fb; --btn-fg:#ffffff; --head:#15112a;
-  --glow:rgba(124,92,255,.10); --glow2:rgba(167,139,250,.08); --fig-bg:#f6f3ff;
+  --glow:rgba(124,92,255,.10); --glow2:rgba(167,139,250,.08); --fig-bg:transparent; --fig-line:transparent; --fig-pad:0px;
   --font:"Quicksand",ui-rounded,"Nunito",system-ui,sans-serif; --hand:"Caveat","Segoe Print",cursive;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
   --bg:#0b0815; --dot:#1c1530; --fg:#ddd8ee; --muted:#a49cbf; --accent:#8b6cff; --accent-strong:#b9a4ff;
   --card:rgba(255,255,255,.035); --card-solid:#140f24; --line:rgba(167,139,250,.18); --btn-fg:#ffffff; --head:#ffffff;
-  --glow:rgba(124,92,255,.28); --glow2:rgba(167,139,250,.14); --fig-bg:#efeaff; color-scheme:dark}}
+  --glow:rgba(124,92,255,.28); --glow2:rgba(167,139,250,.14); --fig-bg:#f3efff; --fig-line:var(--line); --fig-pad:clamp(12px,3vw,28px); color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#0b0815; --dot:#1c1530; --fg:#ddd8ee; --muted:#a49cbf; --accent:#8b6cff; --accent-strong:#b9a4ff;
   --card:rgba(255,255,255,.035); --card-solid:#140f24; --line:rgba(167,139,250,.18); --btn-fg:#ffffff; --head:#ffffff;
-  --glow:rgba(124,92,255,.28); --glow2:rgba(167,139,250,.14); --fig-bg:#efeaff; color-scheme:dark}
+  --glow:rgba(124,92,255,.28); --glow2:rgba(167,139,250,.14); --fig-bg:#f3efff; --fig-line:var(--line); --fig-pad:clamp(12px,3vw,28px); color-scheme:dark}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -148,7 +148,7 @@ footer p{margin:4px 0}
 .cs p{margin:0 0 12px;max-width:68ch}
 .cs ul{margin:0;padding-left:22px;max-width:68ch}
 .cs li+li{margin-top:8px}
-.fig{margin:20px 0 8px;padding:clamp(12px,3vw,28px);border-radius:16px;background:var(--fig-bg);border:1px solid var(--line)}
+.fig{margin:24px 0 12px;padding:var(--fig-pad);border-radius:16px;background:var(--fig-bg);border:1px solid var(--fig-line)}
 .fig img{display:block;width:100%;max-width:680px;height:auto;margin:0 auto}
 .fig+.fig{margin-top:12px}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px}
@@ -177,7 +177,7 @@ footer p{margin:4px 0}
   .hero-art{position:static;width:120px;order:-1}
   .btn{width:100%}
 }
-.art.cover{background:#fff;border-radius:12px;padding:clamp(10px,2vw,20px);border:1px solid var(--line)}
+.art.cover{background:var(--fig-bg);border-radius:12px;padding:var(--fig-pad);border:1px solid var(--fig-line)}
 .art.cover img{width:100%;height:auto;display:block}
 </style>
 </head>
@@ -204,7 +204,7 @@ footer p{margin:4px 0}
 </header>
 <dl class="meta"><div><dt>Empresa</dt><dd>Ticket (Edenred), via OSBR</dd></div><div><dt>Papel</dt><dd>UX Designer</dd></div><div><dt>Período</dt><dd>2020</dd></div><div><dt>Plataforma</dt><dd>Site institucional e de vendas (mobile first)</dd></div></dl>
 <section class="cs" aria-label="Resultados em números"><h2>Resultados em números</h2><div class="stats"><div class="stat"><strong>+27%</strong><span>aquisição de clientes, 22% vinda de acesso orgânico</span></div><div class="stat"><strong>+20%</strong><span>acessos orgânicos</span></div><div class="stat"><strong>+32%</strong><span>economia com CAC</span></div><div class="stat"><strong>3,1 → 4,4</strong><span>avaliação média do produto</span></div></div></section>
-<section class='cs'><h2>Contexto</h2><p>A Ticket vende cartões de benefício (alimentação, refeição, saúde e outros) para três públicos muito diferentes: empresas que contratam, estabelecimentos que aceitam e usuários que recebem o benefício. Mais de 7 milhões de usuários.</p><figure class="fig"><img src="../img/cases/ticket-publicos.webp" alt="Os três públicos da Ticket: empresas, estabelecimentos comerciais e usuários do benefício" width="1360" height="515" loading="lazy" decoding="async"></figure></section><section class='cs'><h2>O desafio</h2><p>Diminuir o custo de aquisição de clientes (CAC) e aumentar a venda dos produtos.</p><figure class="fig"><img src="../img/cases/ticket-objetivos.webp" alt="Home mobile com entrada por perfil e os dois objetivos: diminuir o CAC e aumentar a venda dos produtos" width="1360" height="1050" loading="lazy" decoding="async"></figure></section><section class='cs'><h2>O que descobrimos com os stakeholders</h2><ul><li>Variedade de produtos grande e difícil de entender.</li><li>O mesmo produto falava com vários perfis de cliente ao mesmo tempo, então ninguém se sentia atendido.</li><li>Alta taxa de abandono no site.</li></ul><figure class="fig"><img src="../img/cases/ticket-problemas.webp" alt="Problemas mapeados: variedade de produtos, mesmo produto para vários perfis e alta taxa de abandono" width="680" height="338" loading="lazy" decoding="async"></figure></section><section class='cs'><h2>Decisões</h2><ul><li>Investir em conversão orgânica em vez de depender de mídia paga.</li><li>Categorizar e agrupar produtos para reduzir a carga de escolha.</li><li>Criar uma arquitetura de navegação baseada em perfil: logo na entrada a pessoa escolhe se é empresa, estabelecimento ou usuário, e a partir daí vê menus, conteúdos e chamadas próprios.</li></ul><figure class="fig"><img src="../img/cases/ticket-perfis.webp" alt="Botões de entrada por perfil: RH/empresa, restaurante e beneficiário" width="680" height="229" loading="lazy" decoding="async"></figure></section><section class='cs'><h2>Do wireframe ao protótipo</h2><p>Desenhei os wireframes e um protótipo navegável mobile com os fluxos de seleção de perfil, menus secundários e páginas de produto para cada público.</p><figure class="fig"><img src="../img/cases/ticket-telas.webp" alt="Telas finais do site da Ticket no desktop e no celular" width="1360" height="1086" loading="lazy" decoding="async"></figure></section><section class='cs'><h2>Resultados</h2><ul><li>Aquisição de clientes subiu 27%, e 22% veio de acessos orgânicos.</li><li>Acessos orgânicos +20% e economia de 32% com CAC.</li><li>Avaliação média do produto subiu de 3,1 para 4,4.</li></ul></section>
+<section class='cs'><h2>Contexto</h2><p>A Ticket vende cartões de benefício (alimentação, refeição, saúde e outros) para três públicos muito diferentes: empresas que contratam, estabelecimentos que aceitam e usuários que recebem o benefício. Mais de 7 milhões de usuários.</p><figure class="fig"><img src="../img/cases/ticket-publicos.webp" alt="Os três públicos da Ticket: empresas, estabelecimentos comerciais e usuários do benefício" width="1249" height="481" loading="lazy" decoding="async"></figure></section><section class='cs'><h2>O desafio</h2><p>Diminuir o custo de aquisição de clientes (CAC) e aumentar a venda dos produtos.</p><figure class="fig"><img src="../img/cases/ticket-objetivos.webp" alt="Home mobile com entrada por perfil e os dois objetivos: diminuir o CAC e aumentar a venda dos produtos" width="1251" height="981" loading="lazy" decoding="async"></figure></section><section class='cs'><h2>O que descobrimos com os stakeholders</h2><ul><li>Variedade de produtos grande e difícil de entender.</li><li>O mesmo produto falava com vários perfis de cliente ao mesmo tempo, então ninguém se sentia atendido.</li><li>Alta taxa de abandono no site.</li></ul><figure class="fig"><img src="../img/cases/ticket-problemas.webp" alt="Problemas mapeados: variedade de produtos, mesmo produto para vários perfis e alta taxa de abandono" width="680" height="338" loading="lazy" decoding="async"></figure></section><section class='cs'><h2>Decisões</h2><ul><li>Investir em conversão orgânica em vez de depender de mídia paga.</li><li>Categorizar e agrupar produtos para reduzir a carga de escolha.</li><li>Criar uma arquitetura de navegação baseada em perfil: logo na entrada a pessoa escolhe se é empresa, estabelecimento ou usuário, e a partir daí vê menus, conteúdos e chamadas próprios.</li></ul><figure class="fig"><img src="../img/cases/ticket-perfis.webp" alt="Botões de entrada por perfil: RH/empresa, restaurante e beneficiário" width="680" height="229" loading="lazy" decoding="async"></figure></section><section class='cs'><h2>Do wireframe ao protótipo</h2><p>Desenhei os wireframes e um protótipo navegável mobile com os fluxos de seleção de perfil, menus secundários e páginas de produto para cada público.</p><figure class="fig"><img src="../img/cases/ticket-telas.webp" alt="Telas finais do site da Ticket no desktop e no celular" width="1307" height="1049" loading="lazy" decoding="async"></figure></section><section class='cs'><h2>Resultados</h2><ul><li>Aquisição de clientes subiu 27%, e 22% veio de acessos orgânicos.</li><li>Acessos orgânicos +20% e economia de 32% com CAC.</li><li>Avaliação média do produto subiu de 3,1 para 4,4.</li></ul></section>
 <section class="cs proto-block"><h2>Protótipo navegável</h2>
 <p>Clique e navegue pelo fluxo como um usuário faria.</p>
 <div class="embed"><iframe title="Protótipo navegável do case Ticket (Edenred), via OSBR" src="https://www.figma.com/embed?embed_host=share&amp;url=https://www.figma.com/proto/NQ5R116g1B1UaXXjT0fnhv/" loading="lazy" allowfullscreen></iframe></div>

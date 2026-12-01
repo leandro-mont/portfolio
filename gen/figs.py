@@ -3,15 +3,15 @@
 # Seção que não existir mais em content.py é ignorada sem erro.
 FIGS = {
  "ticket": {
-  "Contexto": [("ticket-publicos.webp", "Os três públicos da Ticket: empresas, estabelecimentos comerciais e usuários do benefício", 1360, 515)],
-  "O desafio": [("ticket-objetivos.webp", "Home mobile com entrada por perfil e os dois objetivos: diminuir o CAC e aumentar a venda dos produtos", 1360, 1050)],
+  "Contexto": [("ticket-publicos.webp", "Os três públicos da Ticket: empresas, estabelecimentos comerciais e usuários do benefício", 1249, 481)],
+  "O desafio": [("ticket-objetivos.webp", "Home mobile com entrada por perfil e os dois objetivos: diminuir o CAC e aumentar a venda dos produtos", 1251, 981)],
   "O que descobrimos com os stakeholders": [("ticket-problemas.webp", "Problemas mapeados: variedade de produtos, mesmo produto para vários perfis e alta taxa de abandono", 680, 338)],
   "Decisões": [("ticket-perfis.webp", "Botões de entrada por perfil: RH/empresa, restaurante e beneficiário", 680, 229)],
-  "Do wireframe ao protótipo": [("ticket-telas.webp", "Telas finais do site da Ticket no desktop e no celular", 1360, 1086)],
+  "Do wireframe ao protótipo": [("ticket-telas.webp", "Telas finais do site da Ticket no desktop e no celular", 1307, 1049)],
  },
  "saude-id": {
-  "Contexto": [("saude-objetivos.webp", "Home da Saúde iD no desktop e no celular, com os objetivos: aumentar as vendas e melhorar a experiência do usuário", 1360, 1634)],
-  "O desafio": [("saude-obstaculos.webp", "Obstáculos: informação cirúrgica complexa, custo, burocracia e modelo de negócio pouco conhecido", 1360, 914)],
+  "Contexto": [("saude-objetivos.webp", "Home da Saúde iD no desktop e no celular, com os objetivos: aumentar as vendas e melhorar a experiência do usuário", 1332, 1454)],
+  "O desafio": [("saude-obstaculos.webp", "Obstáculos: informação cirúrgica complexa, custo, burocracia e modelo de negócio pouco conhecido", 1169, 898)],
   "Aprendendo com quem já entende": [
    ("saude-workshop.webp", "Workshop com o time separando certezas, dúvidas e suposições", 680, 348),
    ("saude-jornada.webp", "Etapas da jornada do paciente, da busca por opções até a recuperação", 680, 498),
@@ -63,6 +63,6 @@ FIG_ALT_EN = {
 # Capas dos cards da home (mockups do Figma recortados de img/cases/). Case sem capa usa a ilustração 3D.
 COVERS = {
  "ticket": ("cover-ticket.webp", 800, 642),
- "saude-id": ("cover-saude.webp", 800, 589),
- "duosystem": ("cover-duo.webp", 619, 497),
+ "saude-id": ("cover-saude.webp", 800, 623),
+ "duosystem": ("cover-duo.webp", 620, 499),
 }
