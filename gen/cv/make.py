@@ -1,0 +1,121 @@
+# Gera currículo (PT/EN) e cover letter (PT/EN) em PDF no modelo do Figma do Leandro.
+# Uso: python3 make.py            -> currículos em site/ e cover letters modelo em portfolio/cartas/
+#      python3 make.py carta en "Company" "Role" "mission..." "inspired by..."  (ver fill_letter)
+import os, re, sys, json, base64, subprocess, tempfile, html
+from data import CV, CL, PHONE, EMAIL, SITE, LINKEDIN
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
+def b64(p): return base64.b64encode(open(os.path.join(HERE, p), "rb").read()).decode()
+def icon(k): return open(os.path.join(HERE, "icons", k + ".svg")).read()
+E = html.escape
+FONTS = "<link href='https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600&family=Roboto:wght@400;500;700&display=swap' rel='stylesheet'>"
+BASE = """
+*{box-sizing:border-box} html,body{margin:0}
+body{font-family:Roboto,sans-serif;color:#494949;background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.dots{background-image:radial-gradient(#e6e3ea 1.6px,transparent 1.7px);background-size:51px 51px;background-position:20px 20px}
+h2{font-family:Quicksand,sans-serif;font-weight:400;color:#490e6c;font-size:32px;line-height:40px;margin:0 0 24px}
+"""
+CSS_CV = BASE + """
+@page{size:A4;margin:12mm 0}
+.wrap{display:flex;gap:80px;padding:0 80px}
+aside{width:420px;flex:none;background:#f7f7f8;border-radius:16px;padding:48px 32px;box-decoration-break:clone;-webkit-box-decoration-break:clone;align-self:stretch}
+main{width:780px;flex:none}
+.photo{width:356px;display:block;margin:0 0 40px}
+aside section{margin-bottom:56px} aside p{font-size:20px;line-height:36px;margin:0 0 20px}
+.name{font-size:20px;line-height:36px;margin:0}
+.spec{display:flex;align-items:center;gap:14px;background:#efeef1;border-radius:16px;padding:8px 16px;margin-bottom:16px;font-size:20px;color:#494949;break-inside:avoid}
+.spec svg{width:56px;height:56px;flex:none;color:#494949}
+.chips{display:flex;flex-wrap:wrap;gap:12px}
+.chip{background:#efeef1;border-radius:100px;padding:10px 16px;font-size:18px;line-height:24px}
+.chip.more{background:#e2dfe6}
+.lang{font-size:20px;line-height:36px} .lang b{font-weight:500;color:#2c2c2c}
+.title{display:flex;align-items:center;gap:16px;margin:0 0 28px} .title svg{width:44px;height:44px;color:#494949} .title h2{margin:0;font-size:40px;line-height:48px}
+.tl{border-left:2px solid #ece9f0;margin-left:19px;padding-left:40px}
+.job{position:relative;margin-bottom:40px;break-inside:avoid-page}
+.job:before{content:"";position:absolute;left:-54px;top:6px;width:24px;height:24px;border-radius:50%;background:#e4dcef}
+.job h3{font-size:20px;line-height:32px;margin:0 0 8px;font-weight:500;color:#2c2c2c}
+.job h3 span{font-weight:400;color:#6b6b6b}
+.job p{font-size:19px;line-height:34px;margin:0 0 12px}
+.job ul{margin:0;padding-left:28px} .job li{font-size:19px;line-height:34px;margin-bottom:6px} .job li::marker{color:#9a8fb0}
+.edu{margin-bottom:28px;break-inside:avoid} .edu b{display:block;font-weight:500;color:#2c2c2c;font-size:20px;line-height:32px} .edu span{font-size:19px;line-height:30px;color:#6b6b6b}
+.top{margin-bottom:28px} .top h1{font-family:Quicksand,sans-serif;font-weight:500;font-size:44px;line-height:52px;color:#490e6c;margin:0} .top div{font-family:Quicksand,sans-serif;font-size:24px;line-height:34px;color:#5b5b5b;margin-top:4px}
+"""
+def cv_html(d):
+    h = d["h"]
+    spec = "".join(f'<div class="spec">{icon(k)}<span>{E(t)}</span></div>' for k, t in d["spec"])
+    chips = "".join(f'<span class="chip">{E(c)}</span>' for c in d["know"]) + f'<span class="chip more">{E(d["more"])}</span>'
+    langs = "".join(f'<div class="lang"><b>{E(a)}</b> - {E(b)}</div>' for a, b in d["langs"])
+    jobs = "".join(f'''<div class="job"><h3>{E(co)} - {E(role)} <span>({E(per)})</span></h3><p>{E(intro)}</p>{"<ul>" + "".join(f"<li>{E(x)}</li>" for x in bl) + "</ul>" if bl else ""}</div>''' for co, role, per, intro, bl in d["exp"])
+    edu = "".join(f'<div class="edu"><b>{E(a)}</b><span>{E(b)}</span></div>' for a, b in d["edu"])
+    return f'''<!doctype html><html lang="{d["lang"]}"><head><meta charset="utf-8"><title>{E(d["name"])}</title>{FONTS}<style>{CSS_CV}</style></head>
+<body class="dots"><div class="wrap">
+<aside>
+ <img class="photo" src="data:image/webp;base64,{b64('photo.webp')}" alt="">
+ <section><h2>{h["info"]}</h2><p class="name">{E(d["fullname"])}</p><p class="name">{E(d["location"])}</p></section>
+ <section><h2>{h["contact"]}</h2><p class="name">{SITE}</p><p class="name">{PHONE}</p><p class="name">{EMAIL}</p><p class="name">{LINKEDIN}</p></section>
+ <section><h2>{h["about"]}</h2>{"".join(f"<p>{E(p)}</p>" for p in d["about"])}</section>
+ <section><h2>{h["spec"]}</h2>{spec}</section>
+ <section><h2>{h["know"]}</h2><div class="chips">{chips}</div></section>
+ <section><h2>{h["langs"]}</h2>{langs}</section>
+</aside>
+<main>
+ <div class="top"><h1>{E(d["name"])}</h1><div>{E(d["title"])}</div></div>
+ <div class="title">{icon("hour")}<h2>{h["exp"]}</h2></div>
+ <div class="tl">{jobs}</div>
+ <div class="title" style="margin-top:24px">{icon("edu")}<h2>{h["edu"]}</h2></div>
+ {edu}
+</main></div></body></html>'''
+
+CSS_CL = BASE + """
+@page{size:A4;margin:0}
+.page{padding:64px 80px 80px}
+.head{background:#f7f7f8;border-radius:16px;padding:40px 32px;margin-bottom:56px}
+.head h1{font-family:Quicksand,sans-serif;font-weight:400;font-size:40px;line-height:48px;color:#490e6c;margin:0}
+.head .sub{font-family:Quicksand,sans-serif;font-size:30px;line-height:40px;color:#5b5b5b;margin:8px 0 28px}
+.contacts{display:flex;gap:48px;font-size:18px;color:#494949}
+.contacts span{display:flex;align-items:center;gap:12px} .contacts svg{width:26px;height:26px;color:#5a2d82}
+.body p,.body li{font-size:22px;line-height:44px;margin:0 0 28px}
+.body ul{margin:0 0 28px;padding-left:34px} .body li{margin:0 0 12px}
+.ph{color:#e5322d} b{font-weight:500;color:#2c2c2c}
+.date{color:#e5322d;font-size:24px;margin-bottom:36px}
+.sig{font-family:'Shadows Into Light',cursive;font-size:44px;color:#2c2c2c;margin:8px 0 0;line-height:56px}
+"""
+ICO_PHONE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 15.5a2 2 0 0 1-2 2H8l-4 3.5V5.5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2z"/><path d="M8.5 10.5h.01M12 10.5h.01M15.5 10.5h.01"/></svg>'
+ICO_MAIL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6 8.5 7 8.5-7"/></svg>'
+ICO_WEB = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V10l5 1.2a2 2 0 0 1 1.5 2.3l-.8 4.2A3 3 0 0 1 14.8 20H11a3 3 0 0 1-2.4-1.2L5.5 14.6a1.5 1.5 0 0 1 2.3-1.9L9 14"/><path d="M6 6.5 4.5 5M15 6.5 16.5 5M10.5 2.5V1"/></svg>'
+def md(s, fill=None):
+    s = E(s)
+    s = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", s)
+    def ph(m):
+        k = m.group(1)
+        if fill and k in fill: return E(fill[k])
+        return f'<span class="ph">{{{k}}}</span>'
+    return re.sub(r"\{([^}]+)\}", ph, s)
+def cl_html(d, fill=None):
+    paras = "".join(f"<p>{md(p, fill)}</p>" for p in d["paras"])
+    bl = "<ul>" + "".join(f"<li>{md(x, fill)}</li>" for x in d["bullets"]) + "</ul>"
+    paras2 = "".join(f"<p>{md(p, fill)}</p>" for p in d["paras2"])
+    return f'''<!doctype html><html lang="{d["lang"]}"><head><meta charset="utf-8"><title>Leandro Monteiro</title>{FONTS}<link href="https://fonts.googleapis.com/css2?family=Shadows+Into+Light&display=swap" rel="stylesheet"><style>{CSS_CL}</style></head>
+<body class="dots"><div class="page">
+<div class="head"><h1>Leandro de Oliveira Alves Monteiro</h1><div class="sub">{E(d["title"])}</div>
+<div class="contacts"><span>{ICO_PHONE}{PHONE}</span><span>{ICO_MAIL}{EMAIL}</span><span>{ICO_WEB}{SITE}</span></div></div>
+<div class="body"><div class="date" style="{'color:#494949' if fill and d['date'].strip('{}') in fill else ''}">{md(d["date"], fill)}</div>
+<p>{md(d["greet"], fill)}</p>{paras}{bl}{paras2}
+<p style="margin-bottom:0">{E(d["close"])}</p><div class="sig">Leandro Monteiro</div><p>Leandro Monteiro</p></div>
+</div></body></html>'''
+
+def pdf(doc, out):
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    tmp = os.path.join(tempfile.gettempdir(), "cvdoc.html"); open(tmp, "w", encoding="utf-8").write(doc)
+    js = f"""const {{chromium}}=require('playwright');(async()=>{{const b=await chromium.launch();const p=await b.newPage({{viewport:{{width:1440,height:2000}}}});
+await p.goto('file://{tmp}',{{waitUntil:'networkidle'}});await p.evaluate(()=>document.fonts.ready);
+await p.pdf({{path:{json.dumps(out)},format:'A4',scale:{794/1440:.4f},printBackground:true,preferCSSPageSize:false,margin:{{top:'12mm',bottom:'12mm',left:0,right:0}}}});await b.close();}})();"""
+    subprocess.run(["node", "-e", js], check=True); print("ok", os.path.relpath(out, ROOT), os.path.getsize(out))
+
+if __name__ == "__main__":
+    if len(sys.argv) > 1 and sys.argv[1] == "carta":
+        lang = sys.argv[2]; fill = json.loads(sys.argv[3]); out = sys.argv[4]
+        pdf(cl_html(CL[lang], fill), os.path.abspath(out)); sys.exit()
+    for lang, d in CV.items():
+        pdf(cv_html(d), os.path.join(ROOT, "site", d["file"]))
+    for lang, d in CL.items():
+        pdf(cl_html(d), os.path.join(ROOT, "cartas", d["file"]))

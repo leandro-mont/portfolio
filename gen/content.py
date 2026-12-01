@@ -12,9 +12,9 @@ PERSON = {
     "email": "contato@leandro-monteiro.com",
     "linkedin": "https://www.linkedin.com/in/leandro-monteiro/",
     "summary": (
-        "UX Designer Specialist com 12 anos de experiência em design, com foco em healthtech, "
-        "design systems e pesquisa com usuários. Trabalhou em marketplace de saúde, telemedicina, "
-        "benefícios, e-commerce e games. Desde 2026 aplica IA no processo de design: skills de IA "
+        "UX Designer Specialist com 12 anos de experiência em design, com foco em produtos digitais, "
+        "design systems e pesquisa com usuários. Trabalhou com web, mobile, SaaS e e-commerce, em produtos "
+        "de saúde, benefícios, varejo e games. Desde 2026 aplica IA no processo de design: skills de IA "
         "para automatizar tarefas, análise de usabilidade com IA, design system AI first e design to code."
     ),
     "skills": [
@@ -38,7 +38,7 @@ PERSON = {
         "Arduino (protótipos físicos)",
     ],
     "tools": ["Figma", "Miro", "Maze", "Hotjar", "Google Analytics", "Notion", "Loom", "Claude e outras ferramentas de IA"],
-    "domains": ["Healthtech", "Telemedicina", "Marketplace", "Benefícios", "E-commerce", "Games"],
+    "domains": ["Produtos digitais", "Web", "Mobile", "SaaS", "E-commerce", "Design systems"],
     "education": [
         "Design Digital, Universidade Anhembi Morumbi (2013–2016)",
         "Formação em UX Design, Mergo (2017)",

@@ -10,8 +10,8 @@ PERSON.update({
     "languages": "Portuguese (native), English: advanced (fluent reading and listening; advanced speaking and writing)",
     "email": "contato@leandro-monteiro.com",
     "summary": (
-        "UX Designer Specialist with 12 years of design experience, focused on healthtech, design systems "
-        "and user research. Worked on a health marketplace, telemedicine, employee benefits, e-commerce and games. "
+        "UX Designer Specialist with 12 years of design experience, focused on digital products, design systems "
+        "and user research. Worked across web, mobile, SaaS and e-commerce, on health, employee benefits, retail and gaming products. "
         "Since 2026 he applies AI to the design process: AI skills that automate tasks, AI-assisted usability analysis, "
         "an AI-first design system and design-to-code workflows."
     ),
@@ -36,7 +36,7 @@ PERSON.update({
         "Arduino (physical prototypes)",
     ],
     "tools": ["Figma", "Miro", "Maze", "Hotjar", "Google Analytics", "Notion", "Loom", "Claude and other AI tools"],
-    "domains": ["Healthtech", "Telemedicine", "Marketplace", "Employee benefits", "E-commerce", "Games"],
+    "domains": ["Digital products", "Web", "Mobile", "SaaS", "E-commerce", "Design systems"],
     "education": [
         "BA in Digital Design, Anhembi Morumbi University (2013–2016)",
         "UX Design program, Mergo (2017)",
