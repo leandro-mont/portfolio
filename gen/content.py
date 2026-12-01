@@ -14,7 +14,7 @@ PERSON = {
     "summary": (
         "UX Designer Specialist com 12 anos de experiência em design, com foco em produtos digitais, "
         "design systems e pesquisa com usuários. Trabalhou com web, mobile, SaaS e e-commerce, em produtos "
-        "de saúde, benefícios, varejo e games. Desde 2026 aplica IA no processo de design: skills de IA "
+        "de saúde, benefícios, varejo e games. Desde 2025 aplica IA no processo de design: skills de IA "
         "para automatizar tarefas, análise de usabilidade com IA, design system AI first e design to code."
     ),
     "skills": [
