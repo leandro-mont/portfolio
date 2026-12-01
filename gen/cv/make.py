@@ -43,6 +43,11 @@ aside section{margin-bottom:22px;break-inside:avoid} aside section:last-child{ma
 .job p{font-size:20px;line-height:32px;margin:0 0 4px}
 .job ul{margin:0;padding-left:28px} .job li{font-size:20px;line-height:32px;margin:0} .job li::marker{color:#494949}
 .edu{margin-bottom:14px;break-inside:avoid} .edu b{display:block;font-weight:500;color:#2c2c2c;font-size:20px;line-height:32px} .edu span{font-size:20px;line-height:30px;color:#6b6b6b}
+/* letra maior (01/12) */
+@page{size:A4;margin:8mm 0}
+.wrap{gap:56px;padding:0 56px} main{width:828px}
+aside p,.name,.lang,.spec,.job h3,.job p,.job li,.edu b,.edu span{font-size:21.5px;line-height:32px}
+.job h3 a.case{font-size:19px;white-space:nowrap} .ct-r{font-size:19px} .chip{font-size:18px} .who p{font-size:21.5px}
 .top{margin-bottom:28px} .top h1{font-family:Quicksand,sans-serif;font-weight:500;font-size:44px;line-height:52px;color:#490e6c;margin:0} .top div{font-family:Quicksand,sans-serif;font-size:24px;line-height:34px;color:#5b5b5b;margin-top:4px}
 """
 def cv_html(d, private=False):
@@ -78,7 +83,7 @@ def cv_html(d, private=False):
 <main>
  <div class="title">{icon("hour")}<h2>{h["exp"]}</h2></div>
  <div class="tl">{jobs}</div>
- <div class="title" style="margin-top:10px">{icon("edu")}<h2>{h["edu"]}</h2></div>
+ <div class="title" style="margin-top:26px">{icon("edu")}<h2>{h["edu"]}</h2></div>
  {edu}
 </main></div></body></html>'''
 
