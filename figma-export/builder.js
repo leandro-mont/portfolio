@@ -21,15 +21,8 @@ async function imgHash(src) {
   const h = figma.createImage(new Uint8Array(await res.arrayBuffer())).hash; hashes[src] = h; return h;
 }
 
-let dotTile = figma.currentPage.findOne(n => n.name === 'dot-tile');
-const mkTile = (size) => {
-  const t = figma.createFrame(); t.name = 'dot-tile'; t.resize(size, size); t.fills = [];
-  const e = figma.createEllipse(); e.resize(2.4, 2.4); e.x = size / 2 - 1.2; e.y = size / 2 - 1.2; e.fills = [{ type: 'SOLID', color: { r: 0.902, g: 0.882, b: 0.98 } }]; t.appendChild(e);
-  t.x = -400; t.y = -400; return t;
-};
-if (!dotTile) dotTile = mkTile(24);
-const pattern = (tile) => [{ type: 'PATTERN', sourceNodeId: tile.id, tileType: 'RECTANGULAR', scalingFactor: 1, spacing: { x: 0, y: 0 }, horizontalAlignment: 'START' }];
-const setF = (node, base, extra) => { try { node.fills = base.concat(extra); } catch (e) { node.fills = base; warn.push('pattern: ' + e.message); } };
+const tileFill = async (n) => ({ type: 'IMAGE', scaleMode: 'TILE', scalingFactor: 0.25, imageHash: await imgHash('dot' + n + '.png') });
+const setF = async (node, base, n) => { try { node.fills = base.concat([await tileFill(n)]); } catch (e) { node.fills = base; warn.push('dots: ' + e.message); } };
 
 function gradPaint(g) {
   const a = g.a * Math.PI / 180; const dx = Math.sin(a), dy = -Math.cos(a); const L = Math.abs(dx) + Math.abs(dy);
@@ -43,12 +36,12 @@ function place(node, n) {
     node.relativeTransform = [[c, -s, tx], [s, c, ty]];
   } else { node.x = n.x; node.y = n.y; }
 }
-function decorate(f, n) {
+async function decorate(f, n) {
   const fills = [];
   if (n.bg) fills.push(solid(n.bg));
   if (n.g) fills.push(gradPaint(n.g));
   f.fills = fills;
-  if (n.dots) { const t = mkTile(n.dots); setF(f, fills, pattern(t)); }
+  if (n.dots) await setF(f, fills, n.dots);
   if (n.bw) {
     f.strokes = [solid(n.bc)]; f.strokeAlign = 'INSIDE';
     const [t, r, b, l] = n.bw;
@@ -66,7 +59,7 @@ const TN = { 'T': null };
 async function build(n, parent) {
   if (n.t === 'F') {
     const f = figma.createFrame(); f.name = n.n || 'frame'; f.resize(Math.max(n.w, 0.01), Math.max(n.h, 0.01));
-    f.clipsContent = !!n.clip; decorate(f, n); parent.appendChild(f); place(f, n);
+    f.clipsContent = !!n.clip; await decorate(f, n); parent.appendChild(f); place(f, n);
     for (const k of n.k || []) await build(k, f);
     const kids = f.children;
     if (kids.length === 1 && kids[0].type === 'TEXT' && kids[0].textAutoResize === 'WIDTH_AND_HEIGHT' && n.w < 400 && !n.rot) {
@@ -122,10 +115,10 @@ async function build(n, parent) {
 }
 
 async function buildPage(D, NAME, POS) {
-const right = figma.currentPage.children.filter(c => c.name !== 'dot-tile').reduce((e, c) => Math.max(e, c.x + c.width), -120);
+const right = figma.currentPage.children.filter(c => true).reduce((e, c) => Math.max(e, c.x + c.width), -120);
 const page = figma.createFrame(); page.name = NAME; page.resize(D.w, D.h);
 page.x = POS !== null ? POS : right + 120; page.y = 0;
-setF(page, [{ type: 'SOLID', color: { r: 1, g: 1, b: 1 } }], pattern(dotTile));
+await setF(page, [{ type: 'SOLID', color: { r: 1, g: 1, b: 1 } }], 24);
 page.clipsContent = true;
 // soft glows (as on the site background)
 const glow = (cx, cy, w, h, col, op) => { const g = figma.createEllipse(); g.name = 'brilho'; g.resize(w, h); g.x = cx - w / 2; g.y = cy - h / 2; g.fills = [{ type: 'GRADIENT_RADIAL', gradientTransform: [[1, 0, 0], [0, 1, 0]], gradientStops: [{ position: 0, color: { r: col[0], g: col[1], b: col[2], a: op } }, { position: 0.7, color: { r: col[0], g: col[1], b: col[2], a: 0 } }] }]; page.appendChild(g); g.locked = true; };
