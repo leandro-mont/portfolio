@@ -5,7 +5,7 @@
 - Autor: Leandro Monteiro, UX Designer Specialist
 - Empresa: Compra Certa (Whirlpool), via OSBR
 - Papel: UX Designer
-- Período: nov/2018 a 2019 [CONFIRMAR]
+- Período: nov/2018 a 2019
 - Time: UX e desenvolvimento
 - Plataforma: Central de ajuda do e-commerce (mobile e desktop)
 - Temas: E-commerce, Self-service, Arquitetura de informação, Card sorting
@@ -46,6 +46,6 @@ A central de ajuda do Compra Certa ficava em outra plataforma: o cliente precisa
 ## Resultados e aprendizados
 
 - Central entregue no prazo, com o design system do e-commerce e protótipo navegável testado com usuários.
-- A pesquisa mostrou problemas maiores de logística e de informação técnica dos produtos, que viraram recomendações para o negócio. [CONFIRMAR resultados numéricos, se houver]
+- A pesquisa mostrou problemas maiores de logística e de informação técnica dos produtos, que viraram recomendações para o negócio.
 
 Página: https://leandro-monteiro.com/cases/compra-certa.html

@@ -8,7 +8,7 @@ PERSON.update({
     "location": "São Paulo, Brazil",
     "work_mode": "100% remote (Brazil and abroad)",
     "languages": "Portuguese (native), English [CONFIRM level]",
-    "email": "[CONFIRM e-mail]",
+    "email": "contato@leandro-monteiro.com",
     "summary": (
         "UX Designer Specialist with 7+ years in digital product, focused on healthtech, design systems "
         "and user research. Worked on a health marketplace, telemedicine, employee benefits, e-commerce and games. "

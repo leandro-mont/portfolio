@@ -5,7 +5,7 @@
 - Author: Leandro Monteiro, UX Designer Specialist
 - Company: Compra Certa (Whirlpool), through OSBR
 - Role: UX Designer
-- Period: Nov 2018 to 2019 [CONFIRM]
+- Period: Nov 2018 to 2019
 - Team: UX and engineering
 - Platform: E-commerce help center (mobile and desktop)
 - Topics: E-commerce, Self-service, Information architecture, Card sorting
@@ -46,6 +46,6 @@ Compra Certa's help center lived on a separate platform: customers had to log in
 ## Results and learnings
 
 - Help center delivered on time, using the e-commerce design system and an interactive prototype tested with users.
-- The research surfaced bigger logistics and product-information problems, which became recommendations for the business. [CONFIRM numeric results, if any]
+- The research surfaced bigger logistics and product-information problems, which became recommendations for the business.
 
 Page: https://leandro-monteiro.com/en/cases/compra-certa.html

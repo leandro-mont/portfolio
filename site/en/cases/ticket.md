@@ -6,16 +6,16 @@
 - Company: Ticket (Edenred), through OSBR
 - Role: UX Designer
 - Period: 2020
-- Team: [CONFIRM]
+- Team: 
 - Platform: Marketing and sales website (mobile first)
 - Topics: Employee benefits, Information architecture, Organic conversion, Stakeholders
 - Interactive prototype: https://www.figma.com/proto/NQ5R116g1B1UaXXjT0fnhv/
 
 ## Results in numbers
 
-- **+27%**: customer acquisition, 22% from organic traffic [CONFIRM]
-- **+20%**: organic traffic [CONFIRM]
-- **+32%**: CAC savings [CONFIRM]
+- **+27%**: customer acquisition, 22% from organic traffic
+- **+20%**: organic traffic
+- **+32%**: CAC savings
 - **3.1 → 4.4**: average product rating
 
 ## Context
@@ -44,8 +44,8 @@ I designed the wireframes and a mobile interactive prototype with the profile se
 
 ## Results
 
-- Customer acquisition rose 27%, with 22% coming from organic traffic. [CONFIRM]
-- Organic traffic +20% and 32% savings on CAC. [CONFIRM]
+- Customer acquisition rose 27%, with 22% coming from organic traffic.
+- Organic traffic +20% and 32% savings on CAC.
 - Average product rating rose from 3.1 to 4.4.
 
 Page: https://leandro-monteiro.com/en/cases/ticket.html

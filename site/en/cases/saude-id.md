@@ -6,7 +6,7 @@
 - Company: Saúde iD
 - Role: Product Designer (UX/UI)
 - Period: 2022 to 2023
-- Team: Product, sales, support and engineering [CONFIRM]
+- Team: Product, sales, support and engineering
 - Platform: Web marketplace (mobile and desktop) and customer service
 - Topics: Healthtech, Marketplace, UX Research, Conversion, Chatbot
 - Interactive prototype: https://www.figma.com/proto/SpAaoEYLvPVuB4k8oqfmCq/
@@ -55,7 +55,7 @@
 
 - +32% sales with the new product page.
 - Response time dropped from 2 business days to 3 hours, with 53% fewer drop-offs.
-- +37% delivery speed with the new payment methods. [CONFIRM what this metric measures]
+- +37% delivery speed with the new payment methods.
 
 ## Next steps I mapped
 

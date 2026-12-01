@@ -6,7 +6,7 @@
 - Company: Duosystem
 - Role: UX/UI Designer
 - Period: 2020 to 2021
-- Team: [CONFIRM]
+- Team: 
 - Platform: Telemedicine web platforms (TeleMed24h, TO Saúde, Alô Médico)
 - Topics: Telemedicine, Healthtech, Design System, Public health
 
@@ -14,7 +14,7 @@
 
 - **23 → 32**: daily consultations per doctor (+39%)
 - **+48%**: team throughput
-- **+37%**: lead time improvement [CONFIRM]
+- **+37%**: lead time improvement
 - **7 → 9**: average product rating
 
 ## Context
@@ -41,7 +41,7 @@ During the covid pandemic, Duosystem had to bring telemedicine to public and pri
 ## Results
 
 - Daily consultations per doctor rose from 23 to 32 (+39%), and team throughput grew 48%.
-- Team lead time improved 37%. [CONFIRM]
+- Team lead time improved 37%.
 - Average product rating rose from 7 to 9.
 
 Page: https://leandro-monteiro.com/en/cases/duosystem.html

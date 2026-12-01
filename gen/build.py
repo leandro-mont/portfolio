@@ -5,6 +5,20 @@ import json, os, shutil, html, sys
 sys.path.insert(0, os.path.dirname(__file__))
 import content as PT
 import content_en as EN
+
+# Esconde do site publicado tudo que ainda aguarda confirmação ([CONFIRMAR ...] / [CONFIRM ...]).
+import re as _re
+_MARK = _re.compile(r"\s*\[CONFIRM(?:AR)?[^\]]*\]")
+def _clean(v): return _MARK.sub("", v).strip() if isinstance(v, str) else v
+def _scrub(mod):
+    for k in mod.CASES:
+        for f in ("team", "platform", "period", "role", "company", "one_liner", "title"):
+            k[f] = _clean(k.get(f, ""))
+        k["results"] = [(n, _clean(t)) for n, t in k["results"] if not _MARK.fullmatch(n) and _clean(n)]
+        k["sections"] = [(h, ps) for h, ps in ((h, [x for x in (_clean(p) for p in ps) if x]) for h, ps in k["sections"]) if ps]
+    for f, v in list(mod.PERSON.items()):
+        if isinstance(v, str): mod.PERSON[f] = _clean(v)
+for _m in (PT, EN): _scrub(_m)
 try:
     from figs import FIGS
 except ImportError:
@@ -217,7 +231,7 @@ def home(lang, full=True):
 <section class="talk" id="contato">
   <h2>{s['talk']}</h2>
   <p class="open">{e(P['open_to'])}</p>
-  <div class="contacts"><div>E-mail: <span>{e(P['email'])}</span></div><div>LinkedIn: <a href="{P['linkedin']}">linkedin.com/in/leandro-monteiro</a></div></div>
+  <div class="contacts"><div>E-mail: <a href="mailto:{e(P['email'])}">{e(P['email'])}</a></div><div>LinkedIn: <a href="{P['linkedin']}">linkedin.com/in/leandro-monteiro</a></div></div>
   <a class="top" href="#inicio">{s['top']}</a>
 </section>'''
     ld = {"@context": "https://schema.org", "@type": "ProfilePage", "inLanguage": s["html"], "mainEntity": person_ld(c),
@@ -228,7 +242,7 @@ def case_page(lang, k):
     path = ("" if lang == "pt" else "en/") + f"cases/{k['slug']}.html"
     c = Ctx(lang, path); s = c.s; CASES = c.mod.CASES; P = c.mod.PERSON
     meta = zip(s["meta"], [k["company"], k["role"], k["period"], k["team"], k["platform"]])
-    meta_html = "".join(f"<div><dt>{a}</dt><dd>{e(v)}</dd></div>" for a, v in meta)
+    meta_html = "".join(f"<div><dt>{a}</dt><dd>{e(v)}</dd></div>" for a, v in meta if v)
     stats = "".join(f'<div class="stat"><strong>{e(n)}</strong><span>{e(t)}</span></div>' for n, t in k["results"])
     pt_case = next(x for x in PT.CASES if x["slug"] == k["slug"])
     prose = {"Contexto", "O desafio", "Pesquisa", "Aprendendo com quem já entende", "Discovery", "Arquitetura de informação"}

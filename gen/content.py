@@ -9,7 +9,7 @@ PERSON = {
     "location": "São Paulo, Brasil",
     "work_mode": "100% remoto (Brasil e exterior)",
     "languages": "Português (nativo), Inglês [CONFIRMAR nível]",
-    "email": "[CONFIRMAR e-mail]",
+    "email": "contato@leandro-monteiro.com",
     "linkedin": "https://www.linkedin.com/in/leandro-monteiro/",
     "summary": (
         "UX Designer Specialist com mais de 7 anos em produto digital, com foco em healthtech, "

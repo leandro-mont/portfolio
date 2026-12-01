@@ -4,8 +4,8 @@
 
 - Local: São Paulo, Brasil
 - Modelo de trabalho: 100% remoto (Brasil e exterior)
-- Idiomas: Português (nativo), Inglês [CONFIRMAR nível]
-- E-mail: [CONFIRMAR e-mail]
+- Idiomas: Português (nativo), Inglês
+- E-mail: contato@leandro-monteiro.com
 - LinkedIn: https://www.linkedin.com/in/leandro-monteiro/
 - Portfólio: https://leandro-monteiro.com/
 - Disponível para: Vagas de UX Designer Specialist, Senior Product Designer ou UX Lead, remotas, CLT ou PJ, Brasil ou exterior.
@@ -32,7 +32,7 @@ Figma, Miro, Maze, Hotjar, Google Analytics, Notion, Loom, Claude e outras ferra
 - **Saúde iD** (2022 a 2023), Product Designer (UX/UI): Pesquisa, nova página de produto, chatbot e novos meios de pagamento: +32% em vendas e resposta de 2 dias úteis para 3 horas. [https://leandro-monteiro.com/cases/saude-id.html]
 - **Ticket (Edenred), via OSBR** (2020), UX Designer: Nova arquitetura baseada no perfil do visitante: acessos orgânicos e aquisição de clientes em alta, e nota do produto de 3,1 para 4,4. [https://leandro-monteiro.com/cases/ticket.html]
 - **Duosystem** (2020 a 2021), UX/UI Designer: Fluxos de atendimento para médicos, enfermeiros e gestores, e o design system Quíron: consultas por médico de 23 para 32 por dia. [https://leandro-monteiro.com/cases/duosystem.html]
-- **Compra Certa (Whirlpool), via OSBR** (nov/2018 a 2019 [CONFIRMAR]), UX Designer: Nova central de ajuda integrada ao e-commerce, contextual ao momento do cliente e com respostas a até 3 cliques. [https://leandro-monteiro.com/cases/compra-certa.html]
+- **Compra Certa (Whirlpool), via OSBR** (nov/2018 a 2019), UX Designer: Nova central de ajuda integrada ao e-commerce, contextual ao momento do cliente e com respostas a até 3 cliques. [https://leandro-monteiro.com/cases/compra-certa.html]
 - **Sp4ce Games (Boom Boogers)** (2022), UX Lead: Estruturei e gerenciei o time que desenvolveu um jogo blockchain: roadmap, priorização por impacto e velocidade, e apoio à captação. MVP entregue no prazo, meta de investimento atingida e throughput do time +74%.
 
 ## Formação
@@ -51,19 +51,16 @@ Figma, Miro, Maze, Hotjar, Google Analytics, Notion, Loom, Claude e outras ferra
 - Empresa: Víssimo
 - Papel: UX Designer Specialist (consultor)
 - Período: mai/2026 a nov/2026
-- Time: [CONFIRMAR tamanho e composição do time]
-- Plataforma: [CONFIRMAR produto/plataforma]
+- Time: 
+- Plataforma: 
 - Temas: IA aplicada a design, Design System AI first, Design to code, Automação
 
 ## Resultados em números
 
-- **[CONFIRMAR]**: tempo economizado por análise de usabilidade
-- **[CONFIRMAR]**: redução no tempo de handoff design → código
 
 ## Contexto
 
-- Na Víssimo atuei como consultor de UX com um objetivo claro: usar IA para que o time de design entregasse mais rápido, sem perder qualidade nem a base em pesquisa.
-- [CONFIRMAR: o que a Víssimo faz e qual produto o time desenhava.]
+Na Víssimo atuei como consultor de UX com um objetivo claro: usar IA para que o time de design entregasse mais rápido, sem perder qualidade nem a base em pesquisa.
 
 ## O problema
 
@@ -81,10 +78,6 @@ Boa parte do tempo do time ia para tarefas repetitivas: consolidar achados de te
 - A IA acelera a síntese, mas a decisão continua humana. Mantive a validação dos achados comigo para evitar conclusões erradas.
 - Documentar o design system para agentes exigiu mais rigor de nomenclatura do que um design system tradicional, e esse rigor também ajudou as pessoas do time.
 
-## Resultados
-
-[CONFIRMAR: números, como horas economizadas, número de skills criadas e componentes documentados.]
-
 ## O que levo para o próximo time
 
 Um processo de design que combina pesquisa com usuários e automação com IA, pronto para ser adaptado a outro produto.
@@ -101,7 +94,7 @@ Página: https://leandro-monteiro.com/cases/vissimo.html
 - Empresa: Saúde iD
 - Papel: Product Designer (UX/UI)
 - Período: 2022 a 2023
-- Time: Produto, vendas, atendimento e desenvolvimento [CONFIRMAR]
+- Time: Produto, vendas, atendimento e desenvolvimento
 - Plataforma: Marketplace web (mobile e desktop) e atendimento
 - Temas: Healthtech, Marketplace, UX Research, Conversão, Chatbot
 - Protótipo navegável: https://www.figma.com/proto/SpAaoEYLvPVuB4k8oqfmCq/
@@ -150,7 +143,7 @@ Página: https://leandro-monteiro.com/cases/vissimo.html
 
 - +32% em vendas com a nova página de produto.
 - Tempo de resposta caiu de 2 dias úteis para 3 horas, com 53% de redução na desistência.
-- +37% em velocidade de entrega com os novos meios de pagamento. [CONFIRMAR o que essa métrica mede]
+- +37% em velocidade de entrega com os novos meios de pagamento.
 
 ## Próximos passos que deixei mapeados
 
@@ -170,16 +163,16 @@ Página: https://leandro-monteiro.com/cases/saude-id.html
 - Empresa: Ticket (Edenred), via OSBR
 - Papel: UX Designer
 - Período: 2020
-- Time: [CONFIRMAR]
+- Time: 
 - Plataforma: Site institucional e de vendas (mobile first)
 - Temas: Benefícios, Arquitetura de informação, Conversão orgânica, Stakeholders
 - Protótipo navegável: https://www.figma.com/proto/NQ5R116g1B1UaXXjT0fnhv/
 
 ## Resultados em números
 
-- **+27%**: aquisição de clientes, 22% vinda de acesso orgânico [CONFIRMAR]
-- **+20%**: acessos orgânicos [CONFIRMAR]
-- **+32%**: economia com CAC [CONFIRMAR]
+- **+27%**: aquisição de clientes, 22% vinda de acesso orgânico
+- **+20%**: acessos orgânicos
+- **+32%**: economia com CAC
 - **3,1 → 4,4**: avaliação média do produto
 
 ## Contexto
@@ -208,8 +201,8 @@ Desenhei os wireframes e um protótipo navegável mobile com os fluxos de seleç
 
 ## Resultados
 
-- Aquisição de clientes subiu 27%, e 22% veio de acessos orgânicos. [CONFIRMAR]
-- Acessos orgânicos +20% e economia de 32% com CAC. [CONFIRMAR]
+- Aquisição de clientes subiu 27%, e 22% veio de acessos orgânicos.
+- Acessos orgânicos +20% e economia de 32% com CAC.
 - Avaliação média do produto subiu de 3,1 para 4,4.
 
 Página: https://leandro-monteiro.com/cases/ticket.html
@@ -224,7 +217,7 @@ Página: https://leandro-monteiro.com/cases/ticket.html
 - Empresa: Duosystem
 - Papel: UX/UI Designer
 - Período: 2020 a 2021
-- Time: [CONFIRMAR]
+- Time: 
 - Plataforma: Plataformas web de telemedicina (TeleMed24h, TO Saúde, Alô Médico)
 - Temas: Telemedicina, Healthtech, Design System, Saúde pública
 
@@ -232,7 +225,7 @@ Página: https://leandro-monteiro.com/cases/ticket.html
 
 - **23 → 32**: consultas diárias por médico (+39%)
 - **+48%**: throughput do time
-- **+37%**: melhora no lead time [CONFIRMAR]
+- **+37%**: melhora no lead time
 - **7 → 9**: avaliação média do produto
 
 ## Contexto
@@ -259,7 +252,7 @@ Na pandemia de covid, a Duosystem precisou levar telemedicina para redes públic
 ## Resultados
 
 - Consultas diárias por médico subiram de 23 para 32 (+39%), e o throughput do time cresceu 48%.
-- Lead time do time melhorou 37%. [CONFIRMAR]
+- Lead time do time melhorou 37%.
 - Avaliação média do produto subiu de 7 para 9.
 
 Página: https://leandro-monteiro.com/cases/duosystem.html
@@ -273,7 +266,7 @@ Página: https://leandro-monteiro.com/cases/duosystem.html
 - Autor: Leandro Monteiro, UX Designer Specialist
 - Empresa: Compra Certa (Whirlpool), via OSBR
 - Papel: UX Designer
-- Período: nov/2018 a 2019 [CONFIRMAR]
+- Período: nov/2018 a 2019
 - Time: UX e desenvolvimento
 - Plataforma: Central de ajuda do e-commerce (mobile e desktop)
 - Temas: E-commerce, Self-service, Arquitetura de informação, Card sorting
@@ -314,6 +307,6 @@ A central de ajuda do Compra Certa ficava em outra plataforma: o cliente precisa
 ## Resultados e aprendizados
 
 - Central entregue no prazo, com o design system do e-commerce e protótipo navegável testado com usuários.
-- A pesquisa mostrou problemas maiores de logística e de informação técnica dos produtos, que viraram recomendações para o negócio. [CONFIRMAR resultados numéricos, se houver]
+- A pesquisa mostrou problemas maiores de logística e de informação técnica dos produtos, que viraram recomendações para o negócio.
 
 Página: https://leandro-monteiro.com/cases/compra-certa.html

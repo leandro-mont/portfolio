@@ -6,7 +6,7 @@
 - Empresa: Saúde iD
 - Papel: Product Designer (UX/UI)
 - Período: 2022 a 2023
-- Time: Produto, vendas, atendimento e desenvolvimento [CONFIRMAR]
+- Time: Produto, vendas, atendimento e desenvolvimento
 - Plataforma: Marketplace web (mobile e desktop) e atendimento
 - Temas: Healthtech, Marketplace, UX Research, Conversão, Chatbot
 - Protótipo navegável: https://www.figma.com/proto/SpAaoEYLvPVuB4k8oqfmCq/
@@ -55,7 +55,7 @@
 
 - +32% em vendas com a nova página de produto.
 - Tempo de resposta caiu de 2 dias úteis para 3 horas, com 53% de redução na desistência.
-- +37% em velocidade de entrega com os novos meios de pagamento. [CONFIRMAR o que essa métrica mede]
+- +37% em velocidade de entrega com os novos meios de pagamento.
 
 ## Próximos passos que deixei mapeados
 

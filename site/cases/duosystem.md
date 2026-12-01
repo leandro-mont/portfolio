@@ -6,7 +6,7 @@
 - Empresa: Duosystem
 - Papel: UX/UI Designer
 - Período: 2020 a 2021
-- Time: [CONFIRMAR]
+- Time: 
 - Plataforma: Plataformas web de telemedicina (TeleMed24h, TO Saúde, Alô Médico)
 - Temas: Telemedicina, Healthtech, Design System, Saúde pública
 
@@ -14,7 +14,7 @@
 
 - **23 → 32**: consultas diárias por médico (+39%)
 - **+48%**: throughput do time
-- **+37%**: melhora no lead time [CONFIRMAR]
+- **+37%**: melhora no lead time
 - **7 → 9**: avaliação média do produto
 
 ## Contexto
@@ -41,7 +41,7 @@ Na pandemia de covid, a Duosystem precisou levar telemedicina para redes públic
 ## Resultados
 
 - Consultas diárias por médico subiram de 23 para 32 (+39%), e o throughput do time cresceu 48%.
-- Lead time do time melhorou 37%. [CONFIRMAR]
+- Lead time do time melhorou 37%.
 - Avaliação média do produto subiu de 7 para 9.
 
 Página: https://leandro-monteiro.com/cases/duosystem.html

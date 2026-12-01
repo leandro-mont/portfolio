@@ -6,16 +6,16 @@
 - Empresa: Ticket (Edenred), via OSBR
 - Papel: UX Designer
 - Período: 2020
-- Time: [CONFIRMAR]
+- Time: 
 - Plataforma: Site institucional e de vendas (mobile first)
 - Temas: Benefícios, Arquitetura de informação, Conversão orgânica, Stakeholders
 - Protótipo navegável: https://www.figma.com/proto/NQ5R116g1B1UaXXjT0fnhv/
 
 ## Resultados em números
 
-- **+27%**: aquisição de clientes, 22% vinda de acesso orgânico [CONFIRMAR]
-- **+20%**: acessos orgânicos [CONFIRMAR]
-- **+32%**: economia com CAC [CONFIRMAR]
+- **+27%**: aquisição de clientes, 22% vinda de acesso orgânico
+- **+20%**: acessos orgânicos
+- **+32%**: economia com CAC
 - **3,1 → 4,4**: avaliação média do produto
 
 ## Contexto
@@ -44,8 +44,8 @@ Desenhei os wireframes e um protótipo navegável mobile com os fluxos de seleç
 
 ## Resultados
 
-- Aquisição de clientes subiu 27%, e 22% veio de acessos orgânicos. [CONFIRMAR]
-- Acessos orgânicos +20% e economia de 32% com CAC. [CONFIRMAR]
+- Aquisição de clientes subiu 27%, e 22% veio de acessos orgânicos.
+- Acessos orgânicos +20% e economia de 32% com CAC.
 - Avaliação média do produto subiu de 3,1 para 4,4.
 
 Página: https://leandro-monteiro.com/cases/ticket.html

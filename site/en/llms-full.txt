@@ -4,8 +4,8 @@
 
 - Location: São Paulo, Brazil
 - Work model: 100% remote (Brazil and abroad)
-- Languages: Portuguese (native), English [CONFIRM level]
-- E-mail: [CONFIRM e-mail]
+- Languages: Portuguese (native), English
+- E-mail: contato@leandro-monteiro.com
 - LinkedIn: https://www.linkedin.com/in/leandro-monteiro/
 - Portfolio: https://leandro-monteiro.com/en/
 - Open to: UX Designer Specialist, Senior Product Designer or UX Lead roles, remote, full-time or contractor, Brazil or abroad.
@@ -32,7 +32,7 @@ Figma, Miro, Maze, Hotjar, Google Analytics, Notion, Loom, Claude and other AI t
 - **Saúde iD** (2022 to 2023), Product Designer (UX/UI): Research, a new product page, a chatbot and new payment methods: +32% sales and response time down from 2 business days to 3 hours. [https://leandro-monteiro.com/en/cases/saude-id.html]
 - **Ticket (Edenred), through OSBR** (2020), UX Designer: A new architecture based on who is visiting: organic traffic and customer acquisition up, and product rating from 3.1 to 4.4. [https://leandro-monteiro.com/en/cases/ticket.html]
 - **Duosystem** (2020 to 2021), UX/UI Designer: Care flows for doctors, nurses and managers, and the Quíron design system: consultations per doctor up from 23 to 32 a day. [https://leandro-monteiro.com/en/cases/duosystem.html]
-- **Compra Certa (Whirlpool), through OSBR** (Nov 2018 to 2019 [CONFIRM]), UX Designer: A new help center inside the e-commerce, aware of the customer's moment, with every answer within 3 clicks. [https://leandro-monteiro.com/en/cases/compra-certa.html]
+- **Compra Certa (Whirlpool), through OSBR** (Nov 2018 to 2019), UX Designer: A new help center inside the e-commerce, aware of the customer's moment, with every answer within 3 clicks. [https://leandro-monteiro.com/en/cases/compra-certa.html]
 - **Sp4ce Games (Boom Boogers)** (2022), UX Lead: I structured and managed the team that built a blockchain game: roadmap, prioritization by impact and speed, and support for fundraising. MVP delivered on schedule, investment goal reached and team throughput +74%.
 
 ## Education
@@ -51,19 +51,16 @@ Figma, Miro, Maze, Hotjar, Google Analytics, Notion, Loom, Claude and other AI t
 - Company: Víssimo
 - Role: UX Designer Specialist (consultant)
 - Period: May 2026 to Nov 2026
-- Team: [CONFIRM team size]
-- Platform: [CONFIRM product/platform]
+- Team: 
+- Platform: 
 - Topics: AI applied to design, AI-first design system, Design to code, Automation
 
 ## Results in numbers
 
-- **[CONFIRM]**: time saved per usability analysis
-- **[CONFIRM]**: less time from design handoff to code
 
 ## Context
 
-- At Víssimo I worked as a UX consultant with one clear goal: use AI so the design team could ship faster without losing quality or its research foundation.
-- [CONFIRM: what Víssimo does and which product the team designed.]
+At Víssimo I worked as a UX consultant with one clear goal: use AI so the design team could ship faster without losing quality or its research foundation.
 
 ## The problem
 
@@ -81,10 +78,6 @@ Much of the team's time went into repetitive work: consolidating test findings, 
 - AI speeds up synthesis, but decisions stay human. I kept validating findings myself to avoid wrong conclusions.
 - Documenting the design system for agents demanded stricter naming than a traditional one, and that rigor helped the people on the team too.
 
-## Results
-
-[CONFIRM: numbers such as hours saved, skills created and components documented.]
-
 ## What I bring to the next team
 
 A design process that combines user research with AI automation, ready to be adapted to another product.
@@ -101,7 +94,7 @@ Page: https://leandro-monteiro.com/en/cases/vissimo.html
 - Company: Saúde iD
 - Role: Product Designer (UX/UI)
 - Period: 2022 to 2023
-- Team: Product, sales, support and engineering [CONFIRM]
+- Team: Product, sales, support and engineering
 - Platform: Web marketplace (mobile and desktop) and customer service
 - Topics: Healthtech, Marketplace, UX Research, Conversion, Chatbot
 - Interactive prototype: https://www.figma.com/proto/SpAaoEYLvPVuB4k8oqfmCq/
@@ -150,7 +143,7 @@ Page: https://leandro-monteiro.com/en/cases/vissimo.html
 
 - +32% sales with the new product page.
 - Response time dropped from 2 business days to 3 hours, with 53% fewer drop-offs.
-- +37% delivery speed with the new payment methods. [CONFIRM what this metric measures]
+- +37% delivery speed with the new payment methods.
 
 ## Next steps I mapped
 
@@ -170,16 +163,16 @@ Page: https://leandro-monteiro.com/en/cases/saude-id.html
 - Company: Ticket (Edenred), through OSBR
 - Role: UX Designer
 - Period: 2020
-- Team: [CONFIRM]
+- Team: 
 - Platform: Marketing and sales website (mobile first)
 - Topics: Employee benefits, Information architecture, Organic conversion, Stakeholders
 - Interactive prototype: https://www.figma.com/proto/NQ5R116g1B1UaXXjT0fnhv/
 
 ## Results in numbers
 
-- **+27%**: customer acquisition, 22% from organic traffic [CONFIRM]
-- **+20%**: organic traffic [CONFIRM]
-- **+32%**: CAC savings [CONFIRM]
+- **+27%**: customer acquisition, 22% from organic traffic
+- **+20%**: organic traffic
+- **+32%**: CAC savings
 - **3.1 → 4.4**: average product rating
 
 ## Context
@@ -208,8 +201,8 @@ I designed the wireframes and a mobile interactive prototype with the profile se
 
 ## Results
 
-- Customer acquisition rose 27%, with 22% coming from organic traffic. [CONFIRM]
-- Organic traffic +20% and 32% savings on CAC. [CONFIRM]
+- Customer acquisition rose 27%, with 22% coming from organic traffic.
+- Organic traffic +20% and 32% savings on CAC.
 - Average product rating rose from 3.1 to 4.4.
 
 Page: https://leandro-monteiro.com/en/cases/ticket.html
@@ -224,7 +217,7 @@ Page: https://leandro-monteiro.com/en/cases/ticket.html
 - Company: Duosystem
 - Role: UX/UI Designer
 - Period: 2020 to 2021
-- Team: [CONFIRM]
+- Team: 
 - Platform: Telemedicine web platforms (TeleMed24h, TO Saúde, Alô Médico)
 - Topics: Telemedicine, Healthtech, Design System, Public health
 
@@ -232,7 +225,7 @@ Page: https://leandro-monteiro.com/en/cases/ticket.html
 
 - **23 → 32**: daily consultations per doctor (+39%)
 - **+48%**: team throughput
-- **+37%**: lead time improvement [CONFIRM]
+- **+37%**: lead time improvement
 - **7 → 9**: average product rating
 
 ## Context
@@ -259,7 +252,7 @@ During the covid pandemic, Duosystem had to bring telemedicine to public and pri
 ## Results
 
 - Daily consultations per doctor rose from 23 to 32 (+39%), and team throughput grew 48%.
-- Team lead time improved 37%. [CONFIRM]
+- Team lead time improved 37%.
 - Average product rating rose from 7 to 9.
 
 Page: https://leandro-monteiro.com/en/cases/duosystem.html
@@ -273,7 +266,7 @@ Page: https://leandro-monteiro.com/en/cases/duosystem.html
 - Author: Leandro Monteiro, UX Designer Specialist
 - Company: Compra Certa (Whirlpool), through OSBR
 - Role: UX Designer
-- Period: Nov 2018 to 2019 [CONFIRM]
+- Period: Nov 2018 to 2019
 - Team: UX and engineering
 - Platform: E-commerce help center (mobile and desktop)
 - Topics: E-commerce, Self-service, Information architecture, Card sorting
@@ -314,6 +307,6 @@ Compra Certa's help center lived on a separate platform: customers had to log in
 ## Results and learnings
 
 - Help center delivered on time, using the e-commerce design system and an interactive prototype tested with users.
-- The research surfaced bigger logistics and product-information problems, which became recommendations for the business. [CONFIRM numeric results, if any]
+- The research surfaced bigger logistics and product-information problems, which became recommendations for the business.
 
 Page: https://leandro-monteiro.com/en/cases/compra-certa.html

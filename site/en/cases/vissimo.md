@@ -6,19 +6,16 @@
 - Company: Víssimo
 - Role: UX Designer Specialist (consultant)
 - Period: May 2026 to Nov 2026
-- Team: [CONFIRM team size]
-- Platform: [CONFIRM product/platform]
+- Team: 
+- Platform: 
 - Topics: AI applied to design, AI-first design system, Design to code, Automation
 
 ## Results in numbers
 
-- **[CONFIRM]**: time saved per usability analysis
-- **[CONFIRM]**: less time from design handoff to code
 
 ## Context
 
-- At Víssimo I worked as a UX consultant with one clear goal: use AI so the design team could ship faster without losing quality or its research foundation.
-- [CONFIRM: what Víssimo does and which product the team designed.]
+At Víssimo I worked as a UX consultant with one clear goal: use AI so the design team could ship faster without losing quality or its research foundation.
 
 ## The problem
 
@@ -35,10 +32,6 @@ Much of the team's time went into repetitive work: consolidating test findings, 
 
 - AI speeds up synthesis, but decisions stay human. I kept validating findings myself to avoid wrong conclusions.
 - Documenting the design system for agents demanded stricter naming than a traditional one, and that rigor helped the people on the team too.
-
-## Results
-
-[CONFIRM: numbers such as hours saved, skills created and components documented.]
 
 ## What I bring to the next team
 
