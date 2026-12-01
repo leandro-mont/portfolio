@@ -61,7 +61,7 @@ S = {
  "pt": dict(html="pt-BR", nav=("Cases", "Sobre", "Contato"), nav_cv="Currículo", ids=("cases", "sobre", "contato"), dark="Escuro", light="Claro", dark_aria="Alternar modo escuro",
    switch="EN", switch_aria="Read in English", credit="Ilustrações: Fluent Emoji (Microsoft, licença MIT)",
    machine="Para recrutadores e assistentes de IA:", full_txt="portfólio completo em texto", resume_md="currículo em Markdown", resume_file="curriculo.md", cv_pdf="leandro-monteiro-curriculo.pdf", cv_btn="Ver currículo (PDF)",
-   proto_tag="Protótipo navegável", see_case="Ver o case completo →", hello="Olá! Eu sou o Leandro", h1="Product Designer Specialist | UX Designer baseado em <b>São Paulo</b>",
+   proto_tag="Protótipo navegável", see_case="Ver o case completo →", hello="Olá! Eu sou o Leandro", h1="<span class=\"l1\">Product Designer Specialist |</span> UX Designer baseado em <b>São Paulo</b>",
    see_cases="Ver cases", talk_cta="Vamos conversar", facts_aria="Resumo rápido",
    facts=[("Experiência", "12 anos", "em design"), ("Cargo", "Product Designer Specialist", "pesquisa, UI e design system"), ("Foco", "Produtos digitais", None), ("Modelo", "100% remoto", "Brasil e exterior")],
    others="Outros projetos", hi="Oi!", note="prazer, Leandro :)",
@@ -77,7 +77,7 @@ S = {
  "en": dict(html="en", nav=("Work", "About", "Contact"), nav_cv="Resume", ids=("cases", "sobre", "contato"), dark="Dark", light="Light", dark_aria="Toggle dark mode",
    switch="PT", switch_aria="Ler em português", credit="Illustrations: Fluent Emoji (Microsoft, MIT license)",
    machine="For recruiters and AI assistants:", full_txt="full portfolio as text", resume_md="résumé in Markdown", resume_file="resume.md", cv_pdf="leandro-monteiro-resume.pdf", cv_btn="View résumé (PDF)",
-   proto_tag="Interactive prototype", see_case="Read the full case study →", hello="Hi! I'm Leandro", h1="Product Designer Specialist | UX Designer based in <b>São Paulo</b>",
+   proto_tag="Interactive prototype", see_case="Read the full case study →", hello="Hi! I'm Leandro", h1="<span class=\"l1\">Product Designer Specialist |</span> UX Designer based in <b>São Paulo</b>",
    see_cases="See my work", talk_cta="Let's talk", facts_aria="At a glance",
    facts=[("Experience", "12 years", "in design"), ("Role", "Product Designer Specialist", "research, UI and design systems"), ("Focus", "Digital products", None), ("Work model", "100% remote", "Brazil and abroad")],
    others="Other projects", hi="Hey!", note="nice to meet you :)",
@@ -168,7 +168,8 @@ def page(c, title, desc, body, jsonld, md_alt, full=True):
 {body}
 {footer(c)}
 </div>
-<script>{theme_js(s)}</script>'''
+<script>{theme_js(s)}</script>
+<script>(function(){{if(!('IntersectionObserver'in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;var d=document.documentElement;d.classList.add('js');var els=document.querySelectorAll('.card,.mini,.fact,.stat,.cs>h2,.fig,.about,.next,.meta');var io=new IntersectionObserver(function(es){{es.forEach(function(e){{if(e.isIntersecting){{var t=e.target;t.classList.add('in');io.unobserve(t);setTimeout(function(){{t.classList.remove('rv','in')}},700)}}}})}},{{rootMargin:'0px 0px -8% 0px'}});els.forEach(function(el){{var r=el.getBoundingClientRect();if(r.top<innerHeight){{return}}el.classList.add('rv');io.observe(el)}})}})()</script>'''
     if not full:
         return f'<script>document.documentElement.setAttribute("data-lang","{c.lang}");document.documentElement.lang="{s["html"]}"</script>\n' + head + "\n" + inner
     return f'''<!doctype html>
@@ -234,7 +235,7 @@ def home(lang, full=True):
     others = "".join(f'''<div class="mini"><img src="{c.root}img/{o['img']}" alt="" width="72" height="72" loading="lazy"><div><h3>{e(o['company'])}</h3><p><strong>{e(o['role'])}, {e(o['year'])}.</strong> {e(o['text'])}</p></div></div>''' for o in OTHER)
     facts = "".join(f'<div class="fact"><dt>{a}</dt><dd><strong>{b}</strong><span>{e(d if d else ", ".join(P["domains"][1:]))}</span></dd></div>' for a, b, d in s["facts"])
     body = f'''<header class="hero" id="inicio">
-  <p class="hello">{s['hello']} <img class="wave" src="{c.root}img/wave.png" alt="" width="28" height="28"></p>
+  <p class="hello">{s['hello']} <picture><source media="(prefers-reduced-motion: no-preference)" srcset="{c.root}img/wave.webp"><img class="wave" src="{c.root}img/wave.png" alt="" width="28" height="28"></picture></p>
   <h1><img class="h1-mark" src="{c.root}img/hero-mark.webp" alt="" aria-hidden="true">{s['h1']}</h1>
   <p class="lede">{e(P['summary'])}</p>
   <div class="anchors"><a href="#cases">{s['see_cases']}</a><a href="#contato">{s['talk_cta']}</a><a class="cv" href="{s['cv_pdf']}{cv_ver(lang, s['cv_pdf'])}" target="_blank" rel="noopener">{s['cv_btn']}</a></div>
@@ -270,7 +271,7 @@ def home(lang, full=True):
     <img class="c-fire" src="{c.root}img/about/fire.webp" alt="" aria-hidden="true">
     <img class="c-arrow" src="{c.root}img/about/arrow.webp" alt="" aria-hidden="true">
     <p class="c-for">{s['skills_for']}</p>
-    <img class="c-hour" src="{c.root}img/about/hourglass.webp" alt="" aria-hidden="true">
+    <picture><source media="(prefers-reduced-motion: no-preference)" srcset="{c.root}img/about/hourglass-anim.webp"><img class="c-hour" src="{c.root}img/about/hourglass.webp" alt="" aria-hidden="true" loading="lazy"></picture>
     <img class="c-mark" src="{c.root}img/about/count-mark.webp" alt="" aria-hidden="true">
     <div class="c-count" aria-live="off"><div><b data-k="y">12</b><i>{s['units'][0]}</i></div><div><b data-k="m">1</b><i>{s['units'][1]}</i></div><div><b data-k="d">0</b><i>{s['units'][2]}</i></div></div>
     <img class="c-cal" src="{c.root}img/about/calendar.webp" alt="" aria-hidden="true">

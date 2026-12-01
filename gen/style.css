@@ -45,6 +45,7 @@ nav ul a:hover{color:var(--accent-strong)}
 .hero{text-align:center;padding-block:56px 40px;display:grid;justify-items:center;gap:18px}
 .hero h1{font-weight:400;font-size:clamp(32px,4.6vw,56px);line-height:1.15;margin:0;max-width:20ch;position:relative;isolation:isolate}
 .h1-mark{position:absolute;z-index:-1;left:2.7%;top:-5%;width:95%;height:66%;pointer-events:none;user-select:none}
+@media (min-width:761px){.hero h1{max-width:none}.hero h1 .l1{display:block;white-space:nowrap}}
 .hero h1 b{font-weight:600;color:var(--accent-strong);text-shadow:0 0 32px var(--glow)}
 .hello{font-size:19px;margin:0;display:flex;align-items:center;gap:8px}
 .lede{color:var(--muted);max-width:62ch;margin:0}
@@ -105,6 +106,7 @@ nav ul a:hover{color:var(--accent-strong)}
 .portrait .photo{width:min(300px,80%);height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;border:3px solid var(--accent);box-shadow:8px 8px 0 var(--card)}
 .collage{position:relative;width:100%;max-width:560px;aspect-ratio:600/860;container-type:inline-size;margin-inline:auto}
 .collage>*{position:absolute;margin:0}
+.collage>picture{display:contents}.collage>picture>img{position:absolute;margin:0}
 .c-photo{left:13.1%;top:0;width:79.5%;height:58.3%;object-fit:cover;-webkit-mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20467%20484%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M28%20250C32%20186%205%20116%2045%2066C89%2014%20164%20-5%20232%201C296%208%20347%2052%20389%20100C431%20147%20475%20202%20465%20264C455%20322%20387%20345%20342%20382C301%20416%20268%20458%20216%20469C149%20483%2064%20500%2019%20448C-26%20396%2023%20318%2028%20250Z%22/%3E%3C/svg%3E") center/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20467%20484%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M28%20250C32%20186%205%20116%2045%2066C89%2014%20164%20-5%20232%201C296%208%20347%2052%20389%20100C431%20147%20475%20202%20465%20264C455%20322%20387%20345%20342%20382C301%20416%20268%20458%20216%20469C149%20483%2064%20500%2019%20448C-26%20396%2023%20318%2028%20250Z%22/%3E%3C/svg%3E") center/100% 100% no-repeat}
 .c-bubble{left:-.4%;top:1.6%;width:30.8%}
 .c-dots{left:8.7%;top:6%;width:11%}
@@ -209,3 +211,32 @@ a.badge:hover{border-color:var(--accent);color:var(--accent-strong)}
 .anchors a.cv::before{content:"↗ ";font-weight:700}
 :root[data-theme="dark"] .h1-mark,:root[data-theme="dark"] .c-mark{filter:brightness(0) invert(.82) sepia(.5) hue-rotate(210deg) saturate(2.2) drop-shadow(0 0 0 rgba(255,255,255,.6))}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .h1-mark,:root:not([data-theme="light"]) .c-mark{filter:brightness(0) invert(.82) sepia(.5) hue-rotate(210deg) saturate(2.2) drop-shadow(0 0 0 rgba(255,255,255,.6))}}
+
+/* animated Fluent emoji (hourglass-anim.webp has a wider canvas) */
+@media (prefers-reduced-motion:no-preference){.c-hour{left:26.2%;width:14.4%}}
+
+/* micro-interactions (subtle; all motion off with prefers-reduced-motion) */
+@media (prefers-reduced-motion:no-preference){
+.anchors a{border-bottom:0;background:linear-gradient(var(--accent),var(--accent)) left bottom/100% 2px no-repeat;transition:background-size .25s ease,color .2s}
+.anchors a:hover{background-size:40% 2px;color:var(--accent-strong)}
+.pill-btn,.badge,.tag,.btn{transition:transform .18s ease,border-color .18s,color .18s,box-shadow .18s,background-color .18s}
+.pill-btn:hover,a.badge:hover,.btn:hover{transform:translateY(-2px)}
+.badge:not(a):hover,.tag:hover{transform:translateY(-1px);border-color:var(--accent)}
+.pill-btn:active,a.badge:active,.btn:active,.anchors a:active{transform:scale(.96)}
+.btn:hover{box-shadow:0 12px 32px -10px var(--accent)}
+.badge svg,.badge img{transition:transform .25s ease}
+.badge:hover svg,.badge:hover img{transform:rotate(-8deg) scale(1.1)}
+.card,.fact,.mini,.stat,.next,.meta{transition:transform .25s ease,box-shadow .25s ease,border-color .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px -24px var(--accent);border-color:var(--accent)}
+.mini:hover,.stat:hover,.next:hover{transform:translateY(-3px);border-color:var(--accent)}
+.card .art img{transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.card:hover .art img{transform:scale(1.03) rotate(-.6deg)}
+.back svg,.back .arr{transition:transform .2s}
+.back:hover{color:var(--accent-strong)}
+nav ul a{transition:color .2s}
+.wave{transform-origin:70% 80%}
+.hello:hover .wave{animation:wv .9s ease}
+@keyframes wv{0%,100%{transform:rotate(0)}20%,60%{transform:rotate(14deg)}40%,80%{transform:rotate(-8deg)}}
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+}
