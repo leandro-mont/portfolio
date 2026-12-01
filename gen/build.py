@@ -264,7 +264,7 @@ def home(lang, full=True):
     <ul class="list">{"".join(f"<li>{e(x)}</li>" for x in P["education"])}</ul>
   </div>
   <div class="portrait"><div class="collage" data-u='{json.dumps(s["units"], ensure_ascii=False)}' data-u1='{json.dumps(s["units1"], ensure_ascii=False)}'>
-    <img class="c-photo" src="{c.root}img/about/foto.webp" alt="Leandro Monteiro" width="700" height="735" loading="lazy">
+    <img class="c-photo" src="{c.root}img/about/foto-collage.webp" alt="Leandro Monteiro" width="896" height="941" loading="lazy">
     <img class="c-bubble inv" src="{c.root}img/about/bubble.webp" alt="" aria-hidden="true">
     <img class="c-dots inv" src="{c.root}img/about/dots.webp" alt="" aria-hidden="true">
     <img class="c-star" src="{c.root}img/about/star.webp" alt="" aria-hidden="true">
@@ -283,7 +283,7 @@ def home(lang, full=True):
 <section class="talk" id="contato">
   <h2>{s['talk']}</h2>
   <p class="open">{e(P['open_to'])}</p>
-  <div class="contacts"><div>E-mail: <a href="mailto:{e(P['email'])}">{e(P['email'])}</a></div><div>LinkedIn: <a href="{P['linkedin']}">linkedin.com/in/leandro-monteiro</a></div><div>{'Portfólio' if lang == 'pt' else 'Portfolio'}: <a href="{SITE}/{'' if lang == 'pt' else 'en/'}">leandro-monteiro.com</a></div><div>{s['cv_btn'].replace(' (PDF)', '')}: <a href="{s['cv_pdf']}{cv_ver(lang, s['cv_pdf'])}" target="_blank" rel="noopener">PDF</a></div></div>
+  <div class="contacts"><a class="ct" href="mailto:{e(P['email'])}"><img src="{c.root}img/emo/mail.webp" alt="" width="44" height="44" loading="lazy"><span><small>E-mail</small><b>{e(P['email'])}</b></span></a><a class="ct" href="{P['linkedin']}" target="_blank" rel="noopener"><img src="{c.root}img/emo/linkedin.webp" alt="" width="44" height="44" loading="lazy"><span><small>LinkedIn</small><b>in/leandro-monteiro</b></span></a><a class="ct" href="{SITE}/{'' if lang == 'pt' else 'en/'}"><img src="{c.root}img/emo/globe.webp" alt="" width="44" height="44" loading="lazy"><span><small>{'Portfólio' if lang == 'pt' else 'Portfolio'}</small><b>leandro-monteiro.com</b></span></a><a class="ct" href="{s['cv_pdf']}{cv_ver(lang, s['cv_pdf'])}" target="_blank" rel="noopener"><img src="{c.root}img/emo/cv.webp" alt="" width="44" height="44" loading="lazy"><span><small>{s['nav_cv']}</small><b>PDF</b></span></a></div>
   <a class="top" href="#inicio">{s['top']}</a>
 </section>'''
     ld = {"@context": "https://schema.org", "@type": "ProfilePage", "inLanguage": s["html"], "mainEntity": person_ld(c),

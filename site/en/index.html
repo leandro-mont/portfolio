@@ -161,8 +161,6 @@ nav ul a:hover{color:var(--accent-strong)}
 .talk h2{font-weight:400;font-size:clamp(26px,3vw,38px);margin:0;line-height:1.3}
 .talk h2 span{display:block;color:var(--accent-strong);font-weight:600}
 .open{color:var(--muted);margin:0;max-width:60ch}
-.contacts{display:flex;gap:16px 32px;flex-wrap:wrap;justify-content:center;font-weight:600}
-.contacts span{user-select:all}
 .top{font-weight:700;color:var(--muted);text-decoration:none;font-size:14px}
 footer{padding-block:24px 32px;text-align:center;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
 footer p{margin:4px 0}
@@ -271,6 +269,19 @@ nav ul a{transition:color .2s}
 .js .rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1)}
 .js .rv.in{opacity:1;transform:none}
 }
+
+/* contact cards with Fluent emojis */
+.contacts{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;width:100%;max-width:780px;margin-inline:auto}
+.ct{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:16px;background:var(--card);border:1px solid var(--line);color:var(--fg);text-decoration:none;text-align:left;min-width:0}
+.ct img{width:44px;height:44px;flex:none}
+.ct span{display:grid;gap:2px;min-width:0}
+.ct small{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.ct b{font-weight:600;color:var(--accent-strong);overflow-wrap:break-word}
+.ct:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media (prefers-reduced-motion:no-preference){.ct{transition:transform .2s ease,border-color .2s,box-shadow .2s}.ct img{transition:transform .3s cubic-bezier(.3,1.6,.5,1)}.ct:hover{transform:translateY(-3px);border-color:var(--accent);box-shadow:0 14px 30px -20px var(--accent)}.ct:hover img{transform:rotate(-10deg) scale(1.12)}.ct:active{transform:scale(.97)}}
+@media (max-width:760px){.contacts{grid-template-columns:1fr}}
+/* about photo: framing exported from Figma (blob already applied) */
+.c-photo{-webkit-mask:none;mask:none;object-fit:fill}
 </style>
 </head>
 <body>
@@ -376,7 +387,7 @@ nav ul a{transition:color .2s}
     <ul class="list"><li>BA in Digital Design, Anhembi Morumbi University (2013–2016)</li><li>UX Design program, Mergo (2017)</li><li>Technical degree in Design and Visual Communication, ETEC (2011–2012)</li></ul>
   </div>
   <div class="portrait"><div class="collage" data-u='["years", "months", "days"]' data-u1='["year", "month", "day"]'>
-    <img class="c-photo" src="../img/about/foto.webp?v=e6156e53" alt="Leandro Monteiro" width="700" height="735" loading="lazy">
+    <img class="c-photo" src="../img/about/foto-collage.webp?v=d3d346a8" alt="Leandro Monteiro" width="896" height="941" loading="lazy">
     <img class="c-bubble inv" src="../img/about/bubble.webp?v=18615a42" alt="" aria-hidden="true">
     <img class="c-dots inv" src="../img/about/dots.webp?v=636f0f45" alt="" aria-hidden="true">
     <img class="c-star" src="../img/about/star.webp?v=f0e69118" alt="" aria-hidden="true">
@@ -395,7 +406,7 @@ nav ul a{transition:color .2s}
 <section class="talk" id="contato">
   <h2>Think I can help you or your business?<span>Let's talk!</span></h2>
   <p class="open">Product Designer Specialist, Senior Product Designer or UX Lead roles, remote, full-time or contractor, Brazil or abroad.</p>
-  <div class="contacts"><div>E-mail: <a href="mailto:contato@leandro-monteiro.com">contato@leandro-monteiro.com</a></div><div>LinkedIn: <a href="https://www.linkedin.com/in/leandro-monteiro/">linkedin.com/in/leandro-monteiro</a></div><div>Portfolio: <a href="https://leandro-monteiro.com/en/">leandro-monteiro.com</a></div><div>View résumé: <a href="leandro-monteiro-resume.pdf?v=298dfd0d" target="_blank" rel="noopener">PDF</a></div></div>
+  <div class="contacts"><a class="ct" href="mailto:contato@leandro-monteiro.com"><img src="../img/emo/mail.webp?v=4e7a4974" alt="" width="44" height="44" loading="lazy"><span><small>E-mail</small><b>contato@leandro-monteiro.com</b></span></a><a class="ct" href="https://www.linkedin.com/in/leandro-monteiro/" target="_blank" rel="noopener"><img src="../img/emo/linkedin.webp?v=40bcedfe" alt="" width="44" height="44" loading="lazy"><span><small>LinkedIn</small><b>in/leandro-monteiro</b></span></a><a class="ct" href="https://leandro-monteiro.com/en/"><img src="../img/emo/globe.webp?v=3a8e1be4" alt="" width="44" height="44" loading="lazy"><span><small>Portfolio</small><b>leandro-monteiro.com</b></span></a><a class="ct" href="leandro-monteiro-resume.pdf?v=298dfd0d" target="_blank" rel="noopener"><img src="../img/emo/cv.webp?v=c29d60f5" alt="" width="44" height="44" loading="lazy"><span><small>Resume</small><b>PDF</b></span></a></div>
   <a class="top" href="#inicio">Back to top ↑</a>
 </section>
 <footer>
