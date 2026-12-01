@@ -8,7 +8,7 @@
 - Period: 2022 to Nov 2023
 - Team: Product, sales, support and engineering
 - Platform: Web marketplace (mobile and desktop) and customer service
-- Topics: Healthtech, Marketplace, UX Research, Conversion, Chatbot
+- Topics: Marketplace, UX Research, Conversion, Chatbot
 - Interactive prototype: https://www.figma.com/proto/SpAaoEYLvPVuB4k8oqfmCq/
 
 ## Results in numbers

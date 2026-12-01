@@ -8,7 +8,7 @@
 - Período: 2022 a nov/2023
 - Time: Produto, vendas, atendimento e desenvolvimento
 - Plataforma: Marketplace web (mobile e desktop) e atendimento
-- Temas: Healthtech, Marketplace, UX Research, Conversão, Chatbot
+- Temas: Marketplace, UX Research, Conversão, Chatbot
 - Protótipo navegável: https://www.figma.com/proto/SpAaoEYLvPVuB4k8oqfmCq/
 
 ## Resultados em números

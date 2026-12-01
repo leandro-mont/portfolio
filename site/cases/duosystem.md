@@ -8,7 +8,7 @@
 - Período: 2020 a 2021
 - Time: 
 - Plataforma: Plataformas web de telemedicina (TeleMed24h, TO Saúde, Alô Médico)
-- Temas: Telemedicina, Healthtech, Design System, Saúde pública
+- Temas: Telemedicina, Design System, Saúde pública
 
 ## Resultados em números
 

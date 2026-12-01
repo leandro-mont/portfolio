@@ -8,7 +8,7 @@
 - Period: 2020 to 2021
 - Team: 
 - Platform: Telemedicine web platforms (TeleMed24h, TO Saúde, Alô Médico)
-- Topics: Telemedicine, Healthtech, Design System, Public health
+- Topics: Telemedicine, Design System, Public health
 
 ## Results in numbers
 

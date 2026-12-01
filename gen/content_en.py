@@ -62,7 +62,7 @@ T = {
   ]),
  "saude-id": dict(
   period="2022 to Nov 2023", role="Product Designer (UX/UI)", team="Product, sales, support and engineering [CONFIRM]", platform="Web marketplace (mobile and desktop) and customer service",
-  tags=["Healthtech", "Marketplace", "UX Research", "Conversion", "Chatbot"],
+  tags=["Marketplace", "UX Research", "Conversion", "Chatbot"],
   title="Increasing surgery sales on a health marketplace",
   one_liner="Research, a new product page, a chatbot and new payment methods: +32% sales and response time down from 2 business days to 3 hours.",
   results=[("+32%", "sales increase with the new product page"), ("2 days → 3 h", "patient response time with chatbot and standardized replies"), ("53%", "fewer purchase drop-offs"), ("+37%", "delivery speed with the new payment methods")],
@@ -92,7 +92,7 @@ T = {
   ]),
  "duosystem": dict(
   period="2020 to 2021", role="UX/UI Designer", team="[CONFIRM]", platform="Telemedicine web platforms (TeleMed24h, TO Saúde, Alô Médico)",
-  tags=["Telemedicine", "Healthtech", "Design System", "Public health"],
+  tags=["Telemedicine", "Design System", "Public health"],
   title="Making telemedicine accessible and easy during the pandemic",
   one_liner="Care flows for doctors, nurses and managers, and the Quíron design system: consultations per doctor up from 23 to 32 a day.",
   results=[("23 → 32", "daily consultations per doctor (+39%)"), ("+48%", "team throughput"), ("+37%", "lead time improvement [CONFIRM]"), ("7 → 9", "average product rating")],

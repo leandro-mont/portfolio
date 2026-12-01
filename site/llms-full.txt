@@ -119,7 +119,7 @@ Página: https://leandro-monteiro.com/cases/vissimo.html
 - Período: 2022 a nov/2023
 - Time: Produto, vendas, atendimento e desenvolvimento
 - Plataforma: Marketplace web (mobile e desktop) e atendimento
-- Temas: Healthtech, Marketplace, UX Research, Conversão, Chatbot
+- Temas: Marketplace, UX Research, Conversão, Chatbot
 - Protótipo navegável: https://www.figma.com/proto/SpAaoEYLvPVuB4k8oqfmCq/
 
 ## Resultados em números
@@ -287,7 +287,7 @@ Página: https://leandro-monteiro.com/cases/ticket.html
 - Período: 2020 a 2021
 - Time: 
 - Plataforma: Plataformas web de telemedicina (TeleMed24h, TO Saúde, Alô Médico)
-- Temas: Telemedicina, Healthtech, Design System, Saúde pública
+- Temas: Telemedicina, Design System, Saúde pública
 
 ## Resultados em números
 
