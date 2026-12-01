@@ -12,32 +12,32 @@ BASE = """
 *{box-sizing:border-box} html,body{margin:0}
 body{font-family:Roboto,sans-serif;color:#494949;background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .dots{background-image:radial-gradient(#e6e3ea 1.6px,transparent 1.7px);background-size:51px 51px;background-position:20px 20px}
-h2{font-family:Quicksand,sans-serif;font-weight:400;color:#490e6c;font-size:32px;line-height:40px;margin:0 0 24px}
+h2{font-family:Quicksand,sans-serif;font-weight:400;color:#490e6c;font-size:30px;line-height:38px;margin:0 0 14px}
 """
 CSS_CV = BASE + """
 @page{size:A4;margin:12mm 0}
 .wrap{display:flex;gap:80px;padding:0 80px}
-aside{width:420px;flex:none;background:rgba(246,246,247,.92);border-radius:16px;padding:48px 32px;box-decoration-break:clone;-webkit-box-decoration-break:clone;align-self:stretch}
+aside{width:420px;flex:none;background:rgba(246,246,247,.92);border-radius:16px;padding:32px 32px 8px;box-decoration-break:clone;-webkit-box-decoration-break:clone;align-self:stretch}
 main{width:780px;flex:none}
-.photo{width:356px;display:block;margin:0 0 40px}
-.who{margin:0 0 28px} .who h1{font-family:Quicksand,sans-serif;font-weight:500;font-size:38px;line-height:46px;color:#490e6c;margin:0} .who p{font-size:20px;line-height:30px;margin:6px 0 0!important;color:#494949}
-aside section{margin-bottom:52px;break-inside:avoid} aside p{font-size:20px;line-height:42px;margin:0 0 18px}
-.name{font-size:20px;line-height:42px;margin:0!important}
-.spec{display:flex;align-items:center;gap:14px;background:#ececee;border-radius:16px;padding:8px 16px;margin-bottom:16px;font-size:20px;color:#494949;break-inside:avoid}
-.spec svg{width:56px;height:56px;flex:none;color:#494949}
-.chips{display:flex;flex-wrap:wrap;gap:12px}
-.chip{background:#ececee;border-radius:100px;padding:10px 16px;font-size:18px;line-height:24px}
+.photo{width:250px;display:block;margin:0 auto 18px}
+.who{margin:0 0 16px} .who h1{font-family:Quicksand,sans-serif;font-weight:500;font-size:38px;line-height:46px;color:#490e6c;margin:0} .who p{font-size:20px;line-height:30px;margin:6px 0 0!important;color:#494949}
+aside section{margin-bottom:22px;break-inside:avoid} aside p{font-size:20px;line-height:34px;margin:0 0 12px}
+.name{font-size:20px;line-height:34px;margin:0!important}
+.spec{display:flex;align-items:center;gap:14px;background:#ececee;border-radius:16px;padding:4px 16px;margin-bottom:10px;font-size:20px;color:#494949;break-inside:avoid}
+.spec svg{width:44px;height:44px;flex:none;color:#494949}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:#ececee;border-radius:100px;padding:6px 14px;font-size:17px;line-height:22px}
 .chip.more{background:#e2dfe6}
-.lang{font-size:20px;line-height:42px} .lang b{font-weight:500;color:#2c2c2c}
-.title{display:flex;align-items:center;gap:16px;margin:0 0 28px} .title svg{width:44px;height:44px;color:#494949} .title h2{margin:0;font-size:40px;line-height:50px}
+.lang{font-size:20px;line-height:34px} .lang b{font-weight:500;color:#2c2c2c}
+.title{display:flex;align-items:center;gap:16px;margin:0 0 18px} .title svg{width:44px;height:44px;color:#494949} .title h2{margin:0;font-size:40px;line-height:50px}
 .tl{border-left:2px solid #ececee;margin-left:19px;padding-left:40px;padding-bottom:8px}
-.job{position:relative;margin-bottom:44px;break-inside:avoid-page}
+.job{position:relative;margin-bottom:26px;break-inside:avoid-page}
 .job:before{content:"";position:absolute;left:-54px;top:4px;width:26px;height:26px;border-radius:50%;background:#e3dcec}
 .job h3{font-size:20px;line-height:34px;margin:0 0 6px;font-weight:500;color:#2c2c2c}
 .job h3 span{font-weight:400;color:#6b6b6b}
-.job p{font-size:20px;line-height:40px;margin:0 0 14px}
-.job ul{margin:0;padding-left:28px} .job li{font-size:20px;line-height:40px;margin:0} .job li::marker{color:#494949}
-.edu{margin-bottom:28px;break-inside:avoid} .edu b{display:block;font-weight:500;color:#2c2c2c;font-size:20px;line-height:40px} .edu span{font-size:20px;line-height:36px;color:#6b6b6b}
+.job p{font-size:20px;line-height:34px;margin:0 0 4px}
+.job ul{margin:0;padding-left:28px} .job li{font-size:20px;line-height:34px;margin:0} .job li::marker{color:#494949}
+.edu{margin-bottom:14px;break-inside:avoid} .edu b{display:block;font-weight:500;color:#2c2c2c;font-size:20px;line-height:32px} .edu span{font-size:20px;line-height:30px;color:#6b6b6b}
 .top{margin-bottom:28px} .top h1{font-family:Quicksand,sans-serif;font-weight:500;font-size:44px;line-height:52px;color:#490e6c;margin:0} .top div{font-family:Quicksand,sans-serif;font-size:24px;line-height:34px;color:#5b5b5b;margin-top:4px}
 """
 def cv_html(d):
@@ -62,7 +62,7 @@ def cv_html(d):
 <main>
  <div class="title">{icon("hour")}<h2>{h["exp"]}</h2></div>
  <div class="tl">{jobs}</div>
- <div class="title" style="margin-top:24px">{icon("edu")}<h2>{h["edu"]}</h2></div>
+ <div class="title" style="margin-top:10px">{icon("edu")}<h2>{h["edu"]}</h2></div>
  {edu}
 </main></div></body></html>'''
 
@@ -91,7 +91,13 @@ def md(s, fill=None):
         if fill and k in fill: return E(fill[k])
         return f'<span class="ph">{{{k}}}</span>'
     return re.sub(r"\{([^}]+)\}", ph, s)
+SIG_PATH = os.path.join(ROOT, "cartas", "assinatura.png")  # assinatura real: fica só em project files, fora do repo público
+def sig_html():
+    if os.path.exists(SIG_PATH):
+        return '<img class="sig" style="width:258px;mix-blend-mode:multiply;display:block;margin:4px 0 0" alt="" src="data:image/png;base64,' + base64.b64encode(open(SIG_PATH,"rb").read()).decode() + '">'
+    return '<div class="sig">Leandro Monteiro</div>'
 def cl_html(d, fill=None):
+    SIG = sig_html()
     paras = "".join(f"<p>{md(p, fill)}</p>" for p in d["paras"])
     bl = "<ul>" + "".join(f"<li>{md(x, fill)}</li>" for x in d["bullets"]) + "</ul>"
     paras2 = "".join(f"<p>{md(p, fill)}</p>" for p in d["paras2"])
@@ -101,7 +107,7 @@ def cl_html(d, fill=None):
 <div class="contacts"><span>{ICO_PHONE}{LINKEDIN}</span><span>{ICO_MAIL}{EMAIL}</span><span>{ICO_WEB}{SITE}</span></div></div>
 <div class="body"><div class="date" style="{'color:#494949' if fill and d['date'].strip('{}') in fill else ''}">{md(d["date"], fill)}</div>
 <p>{md(d["greet"], fill)}</p>{paras}{bl}{paras2}
-<p style="margin-bottom:0">{E(d["close"])}</p><div class="sig">Leandro Monteiro</div><p>Leandro Monteiro</p></div>
+<p style="margin-bottom:0">{E(d["close"])}</p>{SIG}<p>Leandro Monteiro</p></div>
 </div></body></html>'''
 
 def pdf(doc, out):
