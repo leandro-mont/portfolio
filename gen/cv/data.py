@@ -178,7 +178,7 @@ CV["pt"].update(
   exp=[
     ("Víssimo (Grand Cru e Evino)", "Product Designer Specialist, consultor", "mai 2026 - nov 2026",
      "IA no processo de design de e-commerces e apps de vinho (web, iOS e Android).",
-     ["Design system único e AI first para 3 marcas, claro e escuro, com contraste AA.",
+     ["Design system único e AI first para 3 marcas, com temas claro e escuro e acessibilidade (WCAG AA) desde a base.",
       "9 plugins de IA criados; análises de usabilidade de ~2 dias para ~3 horas.",
       "Design to code: 46 componentes React gerados a partir do Figma."]),
     ("OSBR", "UX Specialist", "abr 2024 - nov 2025",
@@ -208,7 +208,7 @@ CV["en"].update(
   exp=[
     ("Víssimo (Grand Cru and Evino)", "Product Designer Specialist, consultant", "May 2026 - Nov 2026",
      "AI in the design process of wine e-commerce sites and apps (web, iOS and Android).",
-     ["Single AI-first design system for 3 brands, light and dark, with AA contrast.",
+     ["Single AI-first design system for 3 brands, with light and dark themes and accessibility (WCAG AA) built in from the start.",
       "Built 9 AI plugins; usability analyses cut from ~2 days to ~3 hours.",
       "Design to code: 46 React components generated from Figma."]),
     ("OSBR", "UX Specialist", "Apr 2024 - Nov 2025",
@@ -241,8 +241,8 @@ CV["pt"].update(
   exp=[
     ("Víssimo (Grand Cru e Evino)", "Product Designer Specialist, consultor", "mai 2026 - nov 2026",
      "IA no processo de design de e-commerces e apps de vinho (web, iOS e Android).",
-     ["Design system único e AI first para 3 marcas, claro e escuro, com contraste AA.",
-      "9 plugins de IA criados; análises de usabilidade de ~2 dias para ~3 horas (~60 horas economizadas em um mês).",
+     ["Design system único e AI first para 3 marcas, com temas claro e escuro e acessibilidade (WCAG AA) desde a base.",
+      "9 plugins de IA criados e 10 análises de usabilidade em um mês, cada uma de ~2 dias para ~3 horas (~60 horas economizadas).",
       "Design to code: 46 componentes React gerados a partir do Figma."], "vissimo"),
     ("OSBR", "UX Specialist", "abr 2024 - nov 2025",
      "UX de ponta a ponta para clientes de vários setores, do diagnóstico à validação.",
@@ -269,8 +269,8 @@ CV["en"].update(
   exp=[
     ("Víssimo (Grand Cru and Evino)", "Product Designer Specialist, consultant", "May 2026 - Nov 2026",
      "AI in the design process of wine e-commerce sites and apps (web, iOS and Android).",
-     ["Single AI-first design system for 3 brands, light and dark, with AA contrast.",
-      "Built 9 AI plugins; usability analyses cut from ~2 days to ~3 hours (~60 hours saved in one month).",
+     ["Single AI-first design system for 3 brands, with light and dark themes and accessibility (WCAG AA) built in from the start.",
+      "Built 9 AI plugins and ran 10 usability analyses in one month, each cut from ~2 days to ~3 hours (~60 hours saved).",
       "Design to code: 46 React components generated from Figma."], "vissimo"),
     ("OSBR", "UX Specialist", "Apr 2024 - Nov 2025",
      "End-to-end UX for clients across industries, from discovery to validation.",

@@ -74,8 +74,7 @@ nav ul a:hover{color:var(--accent-strong)}
 .theme-btn .ico{width:14px;height:14px;border-radius:50%;background:var(--fg);box-shadow:inset -5px -2px 0 0 var(--bg)}
 
 .hero{text-align:center;padding-block:56px 40px;display:grid;justify-items:center;gap:18px}
-.hero h1{font-weight:400;font-size:clamp(32px,4.6vw,56px);line-height:1.15;margin:0;max-width:20ch;position:relative;isolation:isolate}
-.h1-mark{position:absolute;z-index:-1;left:2.7%;top:-5%;width:95%;height:66%;pointer-events:none;user-select:none}
+.hero h1{font-weight:400;font-size:clamp(32px,4.6vw,56px);line-height:1.15;margin:0;max-width:20ch}
 .hero h1 b{font-weight:600;color:var(--accent-strong);text-shadow:0 0 32px var(--glow)}
 .hello{font-size:19px;margin:0;display:flex;align-items:center;gap:8px}
 .lede{color:var(--muted);max-width:62ch;margin:0}
@@ -125,10 +124,9 @@ nav ul a:hover{color:var(--accent-strong)}
 .mini p{margin:4px 0 0;color:var(--muted);font-size:15px}
 
 .about{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:start;padding-block:56px 72px;border-top:1px solid var(--line)}
-.about h2{font-weight:500;font-size:clamp(28px,3vw,40px);margin:0;display:inline}
-.hi{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:14px;margin:0 0 16px}
+.about h2{font-weight:500;font-size:clamp(28px,3vw,40px);margin:0 0 6px}
 .about h3{font-weight:600;font-size:18px;margin:20px 0 6px}
-.note{font-family:var(--hand);font-size:clamp(24px,3.4vw,44px);line-height:1.1;color:var(--accent-strong);margin:0;transform:rotate(-2deg);display:inline-block}
+.note{font-family:var(--hand);font-size:24px;color:var(--accent-strong);margin:0 0 16px;transform:rotate(-2deg);display:inline-block}
 .about p{margin:0 0 12px;max-width:56ch}
 .list{margin:0;padding-left:20px;color:var(--muted)}
 .portrait{position:relative;display:grid;place-items:center}
@@ -136,21 +134,21 @@ nav ul a:hover{color:var(--accent-strong)}
 .portrait .photo{width:min(300px,80%);height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;border:3px solid var(--accent);box-shadow:8px 8px 0 var(--card)}
 .collage{position:relative;width:100%;max-width:560px;aspect-ratio:600/860;container-type:inline-size;margin-inline:auto}
 .collage>*{position:absolute;margin:0}
-.c-photo{left:13.1%;top:0;width:79.5%;height:58.3%;object-fit:cover;-webkit-mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20467%20484%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M28%20250C32%20186%205%20116%2045%2066C89%2014%20164%20-5%20232%201C296%208%20347%2052%20389%20100C431%20147%20475%20202%20465%20264C455%20322%20387%20345%20342%20382C301%20416%20268%20458%20216%20469C149%20483%2064%20500%2019%20448C-26%20396%2023%20318%2028%20250Z%22/%3E%3C/svg%3E") center/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20467%20484%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M28%20250C32%20186%205%20116%2045%2066C89%2014%20164%20-5%20232%201C296%208%20347%2052%20389%20100C431%20147%20475%20202%20465%20264C455%20322%20387%20345%20342%20382C301%20416%20268%20458%20216%20469C149%20483%2064%20500%2019%20448C-26%20396%2023%20318%2028%20250Z%22/%3E%3C/svg%3E") center/100% 100% no-repeat}
-.c-bubble{left:-.4%;top:1.6%;width:30.8%}
-.c-dots{left:8.7%;top:6%;width:11%}
-.c-star{left:74.7%;top:3.2%;width:17.2%}
-.c-fire{left:61.4%;top:35.6%;width:22.8%}
-.c-arrow{left:23.7%;top:48.4%;width:13.2%;transform-origin:0 0;transform:rotate(47.7deg)}
-.c-for{left:15%;top:66.6%;width:74%;font-family:var(--hand);font-size:6.4cqw;line-height:1.2;white-space:nowrap}
-.c-hour{left:28.3%;top:52.9%;width:10.1%;transform-origin:0 0;transform:rotate(6.5deg)}
-.c-mark{left:17.9%;top:71.6%;width:64.4%;height:9.8%}
-.c-count{left:22.3%;top:70.6%;width:55.6%;display:flex;justify-content:space-between;font-family:var(--hand);transform:rotate(.7deg)}
-.c-count>div{position:relative;display:flex;align-items:baseline;gap:2cqw}
-.c-count b{display:block;font-weight:400;font-size:12cqw;line-height:1.2}
-.c-count i{display:block;font-style:normal;font-size:5.2cqw;line-height:1}
-.c-cal{left:15.2%;top:50.7%;width:14.9%;transform-origin:0 0;transform:rotate(-4.1deg)}
-.c-and{left:39.2%;top:80.2%;font-family:var(--hand);font-size:6.4cqw;white-space:nowrap}
+.c-photo{left:14.3%;top:0;width:79.5%;height:58.3%;object-fit:cover;-webkit-mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20467%20484%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M28%20250C32%20186%205%20116%2045%2066C89%2014%20164%20-5%20232%201C296%208%20347%2052%20389%20100C431%20147%20475%20202%20465%20264C455%20322%20387%20345%20342%20382C301%20416%20268%20458%20216%20469C149%20483%2064%20500%2019%20448C-26%20396%2023%20318%2028%20250Z%22/%3E%3C/svg%3E") center/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20467%20484%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M28%20250C32%20186%205%20116%2045%2066C89%2014%20164%20-5%20232%201C296%208%20347%2052%20389%20100C431%20147%20475%20202%20465%20264C455%20322%20387%20345%20342%20382C301%20416%20268%20458%20216%20469C149%20483%2064%20500%2019%20448C-26%20396%2023%20318%2028%20250Z%22/%3E%3C/svg%3E") center/100% 100% no-repeat}
+.c-bubble{left:3%;top:1.9%;width:30.8%}
+.c-dots{left:9.8%;top:6.2%;width:11%}
+.c-star{left:74.7%;top:8.8%;width:17.2%}
+.c-fire{left:68.8%;top:30.3%;width:22.8%}
+.c-arrow{left:0;top:52.4%;width:13.2%}
+.c-for{left:14.2%;top:65.5%;width:74%;font-family:var(--hand);font-size:6.4cqw;line-height:1.2;white-space:nowrap}
+.c-hour{left:85.5%;top:63.6%;width:13.3%}
+.c-count{left:19%;top:75.5%;width:64%;display:flex;justify-content:space-between;font-family:var(--hand);text-align:center}
+.c-count>div{position:relative;min-width:18%}
+.c-count b{display:block;font-weight:400;font-size:12cqw;line-height:1}
+.c-count i{display:block;font-style:normal;font-size:5.2cqw;line-height:1.1}
+.c-hl{position:absolute;inset:18% -6% 26% -6%;background:var(--line);opacity:.7;border-radius:14px 40px 18px 34px/30px 14px 36px 12px;transform:rotate(-1.5deg)}
+.c-cal{left:9.8%;top:89.9%;width:12.3%}
+.c-and{left:37.8%;top:89%;font-family:var(--hand);font-size:6.4cqw;white-space:nowrap}
 :root[data-theme="dark"] .inv{filter:invert(1)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .inv{filter:invert(1)}}
 .portrait .doodle{position:absolute;right:4%;top:6%;font-family:var(--hand);font-size:22px;color:var(--accent-strong);transform:rotate(8deg)}
@@ -172,7 +170,7 @@ footer p{margin:4px 0}
 .hand-arrow{color:var(--accent-strong)}
 .banner{position:relative;border-radius:16px;background-color:var(--card);background-image:radial-gradient(var(--dot) 1.2px,transparent 1.2px);background-size:22px 22px;border:1px solid var(--line);padding:48px 52px;min-height:320px;display:grid;align-content:center;gap:24px;padding-right:min(48%,500px);margin:28px 0 12px}
 .case-hero h1{font-weight:300;font-size:clamp(30px,4vw,46px);line-height:1.3;margin:0;color:var(--head)}
-.hero-art{position:absolute;right:4.4%;top:50%;transform:translateY(-50%);width:min(42.5%,488px);height:auto;pointer-events:none}
+.hero-art{position:absolute;right:28px;bottom:-34px;width:min(46%,460px);height:auto;pointer-events:none}
 .meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;margin:0 0 8px;background:var(--card-solid);border:1px solid var(--line);border-radius:16px;padding:20px 24px}
 .cs{padding-block:28px 4px}
 .cs h2{font-weight:600;font-size:clamp(22px,2.4vw,28px);margin:0 0 12px}
@@ -213,15 +211,12 @@ footer p{margin:4px 0}
   .art img{width:min(160px,50%)}
   .about{grid-template-columns:1fr;gap:28px}
   .portrait{order:-1}
-  .banner{padding:28px 24px;padding-right:24px;min-height:0;gap:16px;margin-top:0}
-  .banner .back{margin-bottom:-6px}
-  .hero-art{position:static;transform:none;width:100%;margin:0;order:2}
-  .hero-info{order:3}
+  .banner{padding:28px 22px 0;padding-right:22px;min-height:0;gap:16px}
+  .hero-art{position:static;width:min(80%,340px);margin:4px auto -1px}
   .btn{width:100%}
 }
 .art.cover{background:none;border:0;padding:0}
 .art.cover img{width:100%;height:auto;display:block}
-.art.cover.small img{width:min(300px,60%)}
 
 .case>.meta{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:22px 26px;border-radius:16px}
 .case>.meta>div{display:grid;gap:10px;align-content:start}
@@ -233,10 +228,8 @@ a.badge:hover{border-color:var(--accent);color:var(--accent-strong)}
 .badge.ic{width:36px;height:36px;padding:0;justify-content:center}
 .badge.ic svg{color:var(--accent-strong);width:18px;height:18px}
 @media (max-width:760px){.case>.meta{grid-template-columns:1fr}}
-:lang(pt) .c-for{font-size:5.1cqw}
-.anchors a.cv::before{content:"↓ ";font-weight:700}
-:root[data-theme="dark"] .h1-mark,:root[data-theme="dark"] .c-mark{opacity:.3}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .h1-mark,:root:not([data-theme="light"]) .c-mark{opacity:.3}}
+:lang(pt) .c-for{font-size:5.1cqw;top:66.2%}
+.anchors a.cv::before{content:"↗ ";font-weight:700}
 </style>
 </head>
 <body>
@@ -268,11 +261,11 @@ a.badge:hover{border-color:var(--accent);color:var(--accent-strong)}
       <p class="lede">Criei skills de IA que automatizam etapas do design, um design system AI first e um fluxo design to code.</p>
       <div class="tags"><span class="tag">IA aplicada a design</span><span class="tag">Design System AI first</span><span class="tag">Design to code</span><span class="tag">Automação</span></div>
     </div>
-    <img class="hero-art" src="../img/cases/cover-vissimo.webp?v=97391bb1" alt="" loading="eager" decoding="async">
+    <img class="hero-art" src="../img/cases/hero-vissimo.webp?v=a088cb78" alt="" loading="eager" decoding="async">
   </div>
 </header>
 <dl class="meta"><div><dt>Empresa</dt><dd><a class="badge co" href="https://www.vissimo.com.br/" target="_blank" rel="noopener"><img src="../img/logos/vissimo.png?v=c1b3b952" alt="" width="20" height="20">Víssimo<span aria-hidden="true">↗</span></a></dd></div><div><dt>Período</dt><dd><span class="badge">mai/2026 a nov/2026</span></dd></div><div><dt>Plataforma</dt><dd class="badges"><span class="badge ic" title="Web" aria-label="Web" role="img"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg></span><span class="badge ic" title="IA" aria-label="IA" role="img"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M18.5 15.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></span></dd></div></dl>
-<section class="cs" aria-label="Resultados em números"><h2>Resultados em números</h2><div class="stats"><div class="stat"><strong>1 design system</strong><span>para 3 marcas (Víssimo, Grand Cru e Evino) em claro e escuro, com contraste AA nas 6 combinações</span></div><div class="stat"><strong>9 plugins</strong><span>de IA que criei para o marketplace interno de skills: design system, análise de produto, benchmark e base de produto</span></div><div class="stat"><strong>10 análises</strong><span>de uso e heurísticas feitas com IA em um mês, nos sites e apps da Evino e da Grand Cru</span></div><div class="stat"><strong>46 componentes</strong><span>React gerados a partir do Figma, prontos para web e para o Lovable</span></div></div></section>
+<section class="cs" aria-label="Resultados em números"><h2>Resultados em números</h2><div class="stats"><div class="stat"><strong>1 design system</strong><span>para 3 marcas (Víssimo, Grand Cru e Evino) com temas claro e escuro e acessibilidade (WCAG AA) desde a base</span></div><div class="stat"><strong>9 plugins</strong><span>de IA que criei para o marketplace interno de skills: design system, análise de produto, benchmark e base de produto</span></div><div class="stat"><strong>10 análises</strong><span>de uso e heurísticas feitas com IA em um mês, nos sites e apps da Evino e da Grand Cru</span></div><div class="stat"><strong>46 componentes</strong><span>React gerados a partir do Figma, prontos para web e para o Lovable</span></div></div></section>
 <section class='cs'><h2>Contexto</h2><p>Na Víssimo atuei como consultor de UX com um objetivo claro: usar IA para que o time de design entregasse mais rápido, sem perder qualidade nem a base em pesquisa.</p><p>A Víssimo é o grupo dono da Grand Cru e da Evino, com e-commerces, apps e sistemas internos. Cada marca tinha sua própria biblioteca de componentes e o time de design produzia análises e especificações à mão.</p></section><section class='cs'><h2>O problema</h2><p>Boa parte do tempo do time ia para tarefas repetitivas: consolidar achados de testes, documentar componentes e traduzir telas para especificações de desenvolvimento.</p></section><section class='cs'><h2>O que eu fiz</h2><ul><li>Design system único e AI first: um só sistema para as três marcas, nos temas claro e escuro. Tokens em quatro camadas (primitivos, marca, tema e dimensão), base de componentes shadcn/ui e contraste WCAG AA em todas as combinações. Trocar a marca e o tema no frame raiz basta para a tela inteira se adaptar, sem mexer nos componentes.</li><li>Documentação para pessoas e para agentes: um guia de uso para designers e devs e regras escritas para que a IA gere telas e código usando só tokens, nunca cor ou espaçamento solto.</li><li>Design to code: da biblioteca no Figma sai um pacote que um script converte em variáveis CSS, tema do Tailwind e componentes React. Do mesmo código saem três projetos no Lovable, um por marca, que se atualizam sozinhos a cada mudança.</li><li>Skills de IA no marketplace interno (plugins do Claude Code que qualquer pessoa do time instala com um comando): criei 9 plugins, entre eles a skill do design system multimarca, o bench-maker (benchmark de UX no FigJam), o guru de produto (responde dúvidas só com a base de produto, com fonte) e uma cadeia de skills de análise de produto (análise de uso, padrões de uso, heurística, voz do cliente, testes A/B e insights de melhorias) que trocam achados num formato comum e têm testes automáticos.</li><li>Análises de usabilidade com IA: as skills cruzam dados do Microsoft Clarity e do Google Analytics com o que os clientes dizem, e entregam relatórios com cada número ligado a período, amostra e fonte. Rotinas automáticas coletam os dados todo dia e geram a análise a cada quinze dias.</li></ul></section><section class='cs'><h2>Decisões e trade-offs</h2><ul><li>A IA acelera a síntese, mas a decisão continua humana. Mantive a validação dos achados comigo para evitar conclusões erradas.</li><li>Documentar o design system para agentes exigiu mais rigor de nomenclatura do que um design system tradicional, e esse rigor também ajudou as pessoas do time.</li></ul></section><section class='cs'><h2>Resultados</h2><ul><li>Um design system para 3 marcas e 2 temas, com 46 componentes React gerados a partir do Figma.</li><li>9 plugins de IA criados para o marketplace interno de skills.</li><li>10 análises de uso e heurísticas em novembro de 2026, cobrindo os sites, os apps e os clubes da Evino e da Grand Cru.</li></ul></section><section class='cs'><h2>O que levo para o próximo time</h2><p>Um processo de design que combina pesquisa com usuários e automação com IA, pronto para ser adaptado a outro produto.</p></section>
 
 <nav class="next"><span class="label">Próximo case</span><a href="saude-id.html">Aumentando as vendas de cirurgias em um marketplace de saúde →</a></nav>

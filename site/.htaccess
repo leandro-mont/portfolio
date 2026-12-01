@@ -10,5 +10,6 @@ AddCharset utf-8 .md .txt
   </FilesMatch>
   <FilesMatch "\.pdf$">
     Header set Cache-Control "public, max-age=300"
+    Header set Content-Disposition "inline"
   </FilesMatch>
 </IfModule>

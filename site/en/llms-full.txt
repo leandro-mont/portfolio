@@ -68,7 +68,7 @@ Figma, Miro, Maze, Hotjar, Google Analytics, Notion, Loom, Claude and other AI t
 
 ## Results in numbers
 
-- **1 design system**: for 3 brands (Víssimo, Grand Cru and Evino) in light and dark, with AA contrast in all 6 combinations
+- **1 design system**: for 3 brands (Víssimo, Grand Cru and Evino) with light and dark themes and accessibility (WCAG AA) built in from the start
 - **9 plugins**: I built for the internal AI skills marketplace: design system, product analysis, benchmarking and product knowledge
 - **10 analyses**: of usage and heuristics done with AI in one month, across Evino and Grand Cru sites and apps
 - **46 components**: in React generated from Figma, ready for the web and for Lovable

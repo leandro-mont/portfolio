@@ -62,7 +62,7 @@ CASES = [
   "one_liner": "Criei skills de IA que automatizam etapas do design, um design system AI first e um fluxo design to code.",
   "proto": None,
   "results": [
-    ("1 design system", "para 3 marcas (Víssimo, Grand Cru e Evino) em claro e escuro, com contraste AA nas 6 combinações"),
+    ("1 design system", "para 3 marcas (Víssimo, Grand Cru e Evino) com temas claro e escuro e acessibilidade (WCAG AA) desde a base"),
     ("9 plugins", "de IA que criei para o marketplace interno de skills: design system, análise de produto, benchmark e base de produto"),
     ("10 análises", "de uso e heurísticas feitas com IA em um mês, nos sites e apps da Evino e da Grand Cru"),
     ("46 componentes", "React gerados a partir do Figma, prontos para web e para o Lovable"),

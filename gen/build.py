@@ -60,7 +60,7 @@ FONTS = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Q
 S = {
  "pt": dict(html="pt-BR", nav=("Cases", "Sobre", "Contato"), ids=("cases", "sobre", "contato"), dark="Escuro", light="Claro", dark_aria="Alternar modo escuro",
    switch="EN", switch_aria="Read in English", credit="Ilustrações: Fluent Emoji (Microsoft, licença MIT)",
-   machine="Para recrutadores e assistentes de IA:", full_txt="portfólio completo em texto", resume_md="currículo em Markdown", resume_file="curriculo.md", cv_pdf="leandro-monteiro-curriculo.pdf", cv_btn="Baixar currículo (PDF)",
+   machine="Para recrutadores e assistentes de IA:", full_txt="portfólio completo em texto", resume_md="currículo em Markdown", resume_file="curriculo.md", cv_pdf="leandro-monteiro-curriculo.pdf", cv_btn="Ver currículo (PDF)",
    proto_tag="Protótipo navegável", see_case="Ver o case completo →", hello="Olá! Eu sou o Leandro", h1="UX Designer Specialist baseado em <b>São Paulo</b>",
    see_cases="Ver cases", talk_cta="Vamos conversar", facts_aria="Resumo rápido",
    facts=[("Experiência", "12 anos", "em design"), ("Cargo", "UX Specialist", "pesquisa, UI e design system"), ("Foco", "Produtos digitais", None), ("Modelo", "100% remoto", "Brasil e exterior")],
@@ -76,7 +76,7 @@ S = {
            loc="Local", mode="Modelo de trabalho", langs="Idiomas", portfolio="Portfólio", open="Disponível para", skills="Competências", tech="Do design ao código (conhecimento técnico)", tools="Ferramentas", cases="Experiência em destaque (cases)", edu="Formação")),
  "en": dict(html="en", nav=("Work", "About", "Contact"), ids=("cases", "sobre", "contato"), dark="Dark", light="Light", dark_aria="Toggle dark mode",
    switch="PT", switch_aria="Ler em português", credit="Illustrations: Fluent Emoji (Microsoft, MIT license)",
-   machine="For recruiters and AI assistants:", full_txt="full portfolio as text", resume_md="résumé in Markdown", resume_file="resume.md", cv_pdf="leandro-monteiro-resume.pdf", cv_btn="Download résumé (PDF)",
+   machine="For recruiters and AI assistants:", full_txt="full portfolio as text", resume_md="résumé in Markdown", resume_file="resume.md", cv_pdf="leandro-monteiro-resume.pdf", cv_btn="View résumé (PDF)",
    proto_tag="Interactive prototype", see_case="Read the full case study →", hello="Hi! I'm Leandro", h1="UX Designer Specialist based in <b>São Paulo</b>",
    see_cases="See my work", talk_cta="Let's talk", facts_aria="At a glance",
    facts=[("Experience", "12 years", "in design"), ("Role", "UX Specialist", "research, UI and design systems"), ("Focus", "Digital products", None), ("Work model", "100% remote", "Brazil and abroad")],
@@ -236,7 +236,7 @@ def home(lang, full=True):
   <p class="hello">{s['hello']} <img class="wave" src="{c.root}img/wave.png" alt="" width="28" height="28"></p>
   <h1><img class="h1-mark" src="{c.root}img/hero-mark.webp" alt="" aria-hidden="true">{s['h1']}</h1>
   <p class="lede">{e(P['summary'])}</p>
-  <div class="anchors"><a href="#cases">{s['see_cases']}</a><a href="#contato">{s['talk_cta']}</a><a class="cv" href="{s['cv_pdf']}{cv_ver(lang, s['cv_pdf'])}" download>{s['cv_btn']}</a></div>
+  <div class="anchors"><a href="#cases">{s['see_cases']}</a><a href="#contato">{s['talk_cta']}</a><a class="cv" href="{s['cv_pdf']}{cv_ver(lang, s['cv_pdf'])}" target="_blank" rel="noopener">{s['cv_btn']}</a></div>
 </header>
 
 <section class="facts" aria-label="{s['facts_aria']}">
@@ -412,7 +412,7 @@ def build(dst, preview):
     w(os.path.join(dst, "sitemap.xml"), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n")
     w(os.path.join(dst, "robots.txt"), f"# AI assistants and recruiters are welcome. / Assistentes de IA e recrutadores são bem-vindos.\n# Summary for AI: {SITE}/llms.txt\nUser-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
     if not preview:
-        w(os.path.join(dst, ".htaccess"), "DirectoryIndex index.html\nAddType text/markdown .md\nAddCharset utf-8 .md .txt\n<IfModule mod_headers.c>\n  <FilesMatch \"\\.(md|txt)$\">\n    Header set Access-Control-Allow-Origin \"*\"\n  </FilesMatch>\n  <FilesMatch \"\\.html$\">\n    Header set Cache-Control \"no-cache\"\n  </FilesMatch>\n  <FilesMatch \"\\.pdf$\">\n    Header set Cache-Control \"public, max-age=300\"\n  </FilesMatch>\n</IfModule>\n")
+        w(os.path.join(dst, ".htaccess"), "DirectoryIndex index.html\nAddType text/markdown .md\nAddCharset utf-8 .md .txt\n<IfModule mod_headers.c>\n  <FilesMatch \"\\.(md|txt)$\">\n    Header set Access-Control-Allow-Origin \"*\"\n  </FilesMatch>\n  <FilesMatch \"\\.html$\">\n    Header set Cache-Control \"no-cache\"\n  </FilesMatch>\n  <FilesMatch \"\\.pdf$\">\n    Header set Cache-Control \"public, max-age=300\"\n    Header set Content-Disposition \"inline\"\n  </FilesMatch>\n</IfModule>\n")
 
 build(OUT, False)
 build(PREV, True)
