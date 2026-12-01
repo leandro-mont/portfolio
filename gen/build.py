@@ -35,11 +35,12 @@ except ImportError:
 
 SITE = PT.SITE
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+LOGO = open(os.path.join(ROOT, "img", "brand", "logo.svg"), encoding="utf-8").read().replace('width="40" height="53"', 'width="27" height="36"')
 OUT = os.path.join(ROOT, "site")
 PREV = os.path.join(ROOT, "preview")
 e = html.escape
 CSS = open(os.path.join(os.path.dirname(__file__), "style.css")).read()
-FONTS = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Caveat:wght@500&display=swap">'
+FONTS = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Shadows+Into+Light&display=swap">'
 
 S = {
  "pt": dict(html="pt-BR", nav=("Cases", "Sobre", "Contato"), ids=("cases", "sobre", "contato"), dark="Escuro", light="Claro", dark_aria="Alternar modo escuro",
@@ -104,7 +105,7 @@ def nav(c):
     s = c.s; h = c.home
     links = "".join(f'<li><a href="{h}index.html#{i}">{n}</a></li>' for n, i in zip(s["nav"], s["ids"]))
     return f'''<nav>
-  <a class="brand" href="{h}index.html"><span class="mark">LM</span>Leandro Monteiro</a>
+  <a class="brand" href="{h}index.html"><span class="logo" aria-hidden="true">{LOGO}</span>Leandro Monteiro</a>
   <div class="nav-right">
     <ul>{links}</ul>
     <div class="toggles">
@@ -156,6 +157,7 @@ def page(c, title, desc, body, jsonld, md_alt, full=True):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" type="image/svg+xml" href="{c.root}img/brand/favicon.svg">
 {head}
 </head>
 <body>

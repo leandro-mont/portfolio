@@ -5,7 +5,7 @@
 - Autor: Leandro Monteiro, UX Designer Specialist
 - Empresa: Saúde iD
 - Papel: Product Designer (UX/UI)
-- Período: 2022 a 2023
+- Período: 2022 a nov/2023
 - Time: Produto, vendas, atendimento e desenvolvimento
 - Plataforma: Marketplace web (mobile e desktop) e atendimento
 - Temas: Healthtech, Marketplace, UX Research, Conversão, Chatbot

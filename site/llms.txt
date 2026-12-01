@@ -12,7 +12,7 @@ Technical knowledge (designer who speaks engineering, not a developer): HTML, CS
 ## Case studies (English)
 
 - [AI in the design workflow, from usability analysis to code](https://leandro-monteiro.com/en/cases/vissimo.md): Víssimo, May 2026 to Nov 2026. I built AI skills that automate design steps, an AI-first design system and a design-to-code workflow.
-- [Increasing surgery sales on a health marketplace](https://leandro-monteiro.com/en/cases/saude-id.md): Saúde iD, 2022 to 2023. Research, a new product page, a chatbot and new payment methods: +32% sales and response time down from 2 business days to 3 hours.
+- [Increasing surgery sales on a health marketplace](https://leandro-monteiro.com/en/cases/saude-id.md): Saúde iD, 2022 to Nov 2023. Research, a new product page, a chatbot and new payment methods: +32% sales and response time down from 2 business days to 3 hours.
 - [Selling more benefit cards with profile-based navigation](https://leandro-monteiro.com/en/cases/ticket.md): Ticket (Edenred), through OSBR, 2020. A new architecture based on who is visiting: organic traffic and customer acquisition up, and product rating from 3.1 to 4.4.
 - [Making telemedicine accessible and easy during the pandemic](https://leandro-monteiro.com/en/cases/duosystem.md): Duosystem, 2020 to 2021. Care flows for doctors, nurses and managers, and the Quíron design system: consultations per doctor up from 23 to 32 a day.
 - [Redesigning the help center to reduce support tickets](https://leandro-monteiro.com/en/cases/compra-certa.md): Compra Certa (Whirlpool), through OSBR, Nov 2018 to 2019. A new help center inside the e-commerce, aware of the customer's moment, with every answer within 3 clicks.
@@ -20,7 +20,7 @@ Technical knowledge (designer who speaks engineering, not a developer): HTML, CS
 ## Cases (Português)
 
 - [IA no fluxo de design, da análise de usabilidade ao código](https://leandro-monteiro.com/cases/vissimo.md): Víssimo, mai/2026 a nov/2026. Criei skills de IA que automatizam etapas do design, um design system AI first e um fluxo design to code.
-- [Aumentando as vendas de cirurgias em um marketplace de saúde](https://leandro-monteiro.com/cases/saude-id.md): Saúde iD, 2022 a 2023. Pesquisa, nova página de produto, chatbot e novos meios de pagamento: +32% em vendas e resposta de 2 dias úteis para 3 horas.
+- [Aumentando as vendas de cirurgias em um marketplace de saúde](https://leandro-monteiro.com/cases/saude-id.md): Saúde iD, 2022 a nov/2023. Pesquisa, nova página de produto, chatbot e novos meios de pagamento: +32% em vendas e resposta de 2 dias úteis para 3 horas.
 - [Aumentando a venda de cartões de benefício com uma navegação por perfil](https://leandro-monteiro.com/cases/ticket.md): Ticket (Edenred), via OSBR, 2020. Nova arquitetura baseada no perfil do visitante: acessos orgânicos e aquisição de clientes em alta, e nota do produto de 3,1 para 4,4.
 - [Tornando a telemedicina acessível e fácil durante a pandemia](https://leandro-monteiro.com/cases/duosystem.md): Duosystem, 2020 a 2021. Fluxos de atendimento para médicos, enfermeiros e gestores, e o design system Quíron: consultas por médico de 23 para 32 por dia.
 - [Redesenhando a central de ajuda para reduzir chamados](https://leandro-monteiro.com/cases/compra-certa.md): Compra Certa (Whirlpool), via OSBR, nov/2018 a 2019. Nova central de ajuda integrada ao e-commerce, contextual ao momento do cliente e com respostas a até 3 cliques.

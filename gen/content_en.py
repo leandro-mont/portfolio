@@ -61,7 +61,7 @@ T = {
    ("What I bring to the next team", ["A design process that combines user research with AI automation, ready to be adapted to another product."]),
   ]),
  "saude-id": dict(
-  period="2022 to 2023", role="Product Designer (UX/UI)", team="Product, sales, support and engineering [CONFIRM]", platform="Web marketplace (mobile and desktop) and customer service",
+  period="2022 to Nov 2023", role="Product Designer (UX/UI)", team="Product, sales, support and engineering [CONFIRM]", platform="Web marketplace (mobile and desktop) and customer service",
   tags=["Healthtech", "Marketplace", "UX Research", "Conversion", "Chatbot"],
   title="Increasing surgery sales on a health marketplace",
   one_liner="Research, a new product page, a chatbot and new payment methods: +32% sales and response time down from 2 business days to 3 hours.",

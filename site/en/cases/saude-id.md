@@ -5,7 +5,7 @@
 - Author: Leandro Monteiro, UX Designer Specialist
 - Company: Saúde iD
 - Role: Product Designer (UX/UI)
-- Period: 2022 to 2023
+- Period: 2022 to Nov 2023
 - Team: Product, sales, support and engineering
 - Platform: Web marketplace (mobile and desktop) and customer service
 - Topics: Healthtech, Marketplace, UX Research, Conversion, Chatbot

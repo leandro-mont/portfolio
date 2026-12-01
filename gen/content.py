@@ -96,7 +96,7 @@ CASES = [
   "img": "saude.png",
   "company": "Saúde iD",
   "year": "2023",
-  "period": "2022 a 2023",
+  "period": "2022 a nov/2023",
   "role": "Product Designer (UX/UI)",
   "team": "Produto, vendas, atendimento e desenvolvimento [CONFIRMAR]",
   "platform": "Marketplace web (mobile e desktop) e atendimento",
