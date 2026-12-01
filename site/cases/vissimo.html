@@ -194,6 +194,17 @@ footer p{margin:4px 0}
 }
 .art.cover{background:none;border:0;padding:0}
 .art.cover img{width:100%;height:auto;display:block}
+
+.case>.meta{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:22px 26px;border-radius:16px}
+.case>.meta>div{display:grid;gap:10px;align-content:start}
+.badges{display:flex;flex-wrap:wrap;gap:8px}
+.badge{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font-weight:600;font-size:14px;line-height:1.2;text-decoration:none;width:max-content;max-width:100%}
+a.badge:hover{border-color:var(--accent);color:var(--accent-strong)}
+.badge img{width:20px;height:20px;border-radius:5px;object-fit:contain}
+.badge .mono{width:20px;height:20px;border-radius:5px;display:grid;place-items:center;background:var(--accent);color:#fff;font-size:12px;font-weight:700}
+.badge.ic{width:36px;height:36px;padding:0;justify-content:center}
+.badge.ic svg{color:var(--accent-strong);width:18px;height:18px}
+@media (max-width:760px){.case>.meta{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -226,7 +237,7 @@ footer p{margin:4px 0}
   <p class="lede">Criei skills de IA que automatizam etapas do design, um design system AI first e um fluxo design to code.</p>
   <div class="tags"><span class="tag">IA aplicada a design</span><span class="tag">Design System AI first</span><span class="tag">Design to code</span><span class="tag">Automação</span></div>
 </header>
-<dl class="meta"><div><dt>Empresa</dt><dd>Víssimo</dd></div><div><dt>Papel</dt><dd>UX Designer Specialist (consultor)</dd></div><div><dt>Período</dt><dd>mai/2026 a nov/2026</dd></div></dl>
+<dl class="meta"><div><dt>Empresa</dt><dd><a class="badge co" href="https://www.vissimo.com.br/" target="_blank" rel="noopener"><img src="../img/logos/vissimo.png?v=c1b3b952" alt="" width="20" height="20">Víssimo<span aria-hidden="true">↗</span></a></dd></div><div><dt>Período</dt><dd><span class="badge">mai/2026 a nov/2026</span></dd></div><div><dt>Plataforma</dt><dd class="badges"><span class="badge ic" title="Web" aria-label="Web" role="img"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg></span><span class="badge ic" title="IA" aria-label="IA" role="img"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M18.5 15.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></span></dd></div></dl>
 <section class="cs" aria-label="Resultados em números"><h2>Resultados em números</h2><div class="stats"></div></section>
 <section class='cs'><h2>Contexto</h2><p>Na Víssimo atuei como consultor de UX com um objetivo claro: usar IA para que o time de design entregasse mais rápido, sem perder qualidade nem a base em pesquisa.</p></section><section class='cs'><h2>O problema</h2><p>Boa parte do tempo do time ia para tarefas repetitivas: consolidar achados de testes, documentar componentes e traduzir telas para especificações de desenvolvimento.</p></section><section class='cs'><h2>O que eu fiz</h2><ul><li>Criei skills de IA (instruções reutilizáveis para agentes) que automatizam etapas do trabalho de design.</li><li>Montei um processo de análise de usabilidade com IA: as sessões e feedbacks passam por um agente que agrupa problemas, sugere severidade e aponta padrões, e eu valido e priorizo.</li><li>Estruturei um design system AI first: tokens, componentes e documentação escritos para que tanto pessoas quanto agentes consigam ler e usar.</li><li>Desenhei um fluxo design to code, em que o agente lê o Figma e gera código alinhado ao design system.</li></ul></section><section class='cs'><h2>Decisões e trade-offs</h2><ul><li>A IA acelera a síntese, mas a decisão continua humana. Mantive a validação dos achados comigo para evitar conclusões erradas.</li><li>Documentar o design system para agentes exigiu mais rigor de nomenclatura do que um design system tradicional, e esse rigor também ajudou as pessoas do time.</li></ul></section><section class='cs'><h2>O que levo para o próximo time</h2><p>Um processo de design que combina pesquisa com usuários e automação com IA, pronto para ser adaptado a outro produto.</p></section>
 

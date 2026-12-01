@@ -36,6 +36,20 @@ except ImportError:
 SITE = PT.SITE
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HERO = {"ticket": "hero-ticket.webp", "saude-id": "hero-saude.webp", "duosystem": "hero-duo.webp", "compra-certa": "hero-compra.webp", "vissimo": "hero-vissimo.webp"}
+COMPANY = {"vissimo": ("https://www.vissimo.com.br/", "vissimo.png"), "saude-id": ("https://www.saudeid.com.br/", "saudeid.png"),
+           "ticket": ("https://www.ticket.com.br/", "ticket.png"), "duosystem": ("https://duosystem.com.br/", None),
+           "compra-certa": ("https://www.compracerta.com.br/", "compracerta.png")}
+PLATFORMS = {"vissimo": ["web", "ai"], "saude-id": ["web", "mobile", "desktop", "chat"], "ticket": ["web", "mobile"],
+             "duosystem": ["web", "desktop", "video"], "compra-certa": ["web", "mobile", "desktop"]}
+PLAT_LBL = {"pt": {"web": "Web", "mobile": "Mobile", "desktop": "Desktop", "chat": "Atendimento", "video": "Teleconsulta", "ai": "IA"},
+            "en": {"web": "Web", "mobile": "Mobile", "desktop": "Desktop", "chat": "Support", "video": "Video calls", "ai": "AI"}}
+_I = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{}</svg>'
+ICONS = {"web": _I.format('<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/>'),
+         "mobile": _I.format('<rect x="7" y="2.5" width="10" height="19" rx="2.2"/><path d="M11 18.5h2"/>'),
+         "desktop": _I.format('<rect x="2.5" y="4" width="19" height="12.5" rx="1.8"/><path d="M8.5 20.5h7M12 16.5v4"/>'),
+         "chat": _I.format('<path d="M20 15.5a2 2 0 0 1-2 2H8l-4 3.5V5.5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2z"/>'),
+         "video": _I.format('<rect x="2.5" y="6" width="13" height="12" rx="2"/><path d="M15.5 10.5 21.5 7v10l-6-3.5"/>'),
+         "ai": _I.format('<path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M18.5 15.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/>')}
 LOGO = open(os.path.join(ROOT, "img", "brand", "logo.svg"), encoding="utf-8").read().replace('width="40" height="53"', 'width="27" height="36"')
 OUT = os.path.join(ROOT, "site")
 PREV = os.path.join(ROOT, "preview")
@@ -259,8 +273,13 @@ def home(lang, full=True):
 def case_page(lang, k):
     path = ("" if lang == "pt" else "en/") + f"cases/{k['slug']}.html"
     c = Ctx(lang, path); s = c.s; CASES = c.mod.CASES; P = c.mod.PERSON
-    meta = zip(s["meta"], [k["company"], k["role"], k["period"], k["team"], k["platform"]])
-    meta_html = "".join(f"<div><dt>{a}</dt><dd>{e(v)}</dd></div>" for a, v in meta if v)
+    url, logo = COMPANY.get(k["slug"], (None, None))
+    name = k["company"]
+    mark = f'<img src="{c.root}img/logos/{logo}" alt="" width="20" height="20">' if logo else f'<span class="mono">{e(name[0])}</span>'
+    comp = f'<a class="badge co" href="{url}" target="_blank" rel="noopener">{mark}{e(name)}<span aria-hidden="true">↗</span></a>' if url else f'<span class="badge co">{mark}{e(name)}</span>'
+    plat = "".join(f'<span class="badge ic" title="{PLAT_LBL[lang][i]}" aria-label="{PLAT_LBL[lang][i]}" role="img">{ICONS[i]}</span>' for i in PLATFORMS.get(k["slug"], []))
+    lbl = s["meta"]
+    meta_html = f'<div><dt>{lbl[0]}</dt><dd>{comp}</dd></div><div><dt>{lbl[2]}</dt><dd><span class="badge">{e(k["period"])}</span></dd></div><div><dt>{lbl[4]}</dt><dd class="badges">{plat}</dd></div>'
     stats = "".join(f'<div class="stat"><strong>{e(n)}</strong><span>{e(t)}</span></div>' for n, t in k["results"])
     pt_case = next(x for x in PT.CASES if x["slug"] == k["slug"])
     prose = {"Contexto", "O desafio", "Pesquisa", "Aprendendo com quem já entende", "Discovery", "Arquitetura de informação"}
