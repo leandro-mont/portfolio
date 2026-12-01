@@ -147,7 +147,7 @@ def page(c, title, desc, body, jsonld, md_alt, full=True):
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{c.url}">
-<meta property="og:image" content="{SITE}/img/og-leandro.jpg">
+<meta property="og:image" content="{SITE}/img/og-leandro-v2.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:locale" content="{'pt_BR' if c.lang == 'pt' else 'en_US'}">
