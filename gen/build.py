@@ -179,7 +179,11 @@ def figs_html(c, case, sec_index):
     out = []
     for f, alt, w, hh in FIGS.get(case["slug"], {}).get(pt_title, []):
         a = alt if c.lang == "pt" else FIG_ALT_EN.get(f, alt)
-        out.append(f'<figure class="fig"><img src="{c.root}img/cases/{f}" alt="{e(a)}" width="{w}" height="{hh}" loading="lazy" decoding="async"></figure>')
+        dk = f.replace(".webp", "-dark.webp")
+        if os.path.exists(os.path.join(ROOT, "img", "cases", dk)):
+            out.append(f'<figure class="fig"><img class="lt" src="{c.root}img/cases/{f}" alt="{e(a)}" width="{w}" height="{hh}" loading="lazy" decoding="async"><img class="dk" src="{c.root}img/cases/{dk}" alt="{e(a)}" width="{w}" height="{hh}" loading="lazy" decoding="async"></figure>')
+        else:
+            out.append(f'<figure class="fig"><img src="{c.root}img/cases/{f}" alt="{e(a)}" width="{w}" height="{hh}" loading="lazy" decoding="async"></figure>')
     return "".join(out)
 
 def home(lang, full=True):
