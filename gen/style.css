@@ -154,8 +154,8 @@ footer p{margin:4px 0}
 :root[data-theme="dark"] .fig .dk{display:block}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .fig .lt{display:none}:root:not([data-theme="light"]) .fig .dk{display:block}}
 .cs{max-width:760px;margin-left:auto;margin-right:auto}
-.case-hero>.label,.case-hero>.lede,.case-hero>.tags,.case>.meta,.case>.next{max-width:760px;margin-left:auto;margin-right:auto;width:100%}
-.case-hero>.label{margin-top:28px}
+.case>.meta,.case>.next{max-width:760px;margin-left:auto;margin-right:auto;width:100%}
+.hero-info{display:grid;gap:12px;position:relative;z-index:1}.hero-info .lede{margin:0;font-size:17px}.hero-info .tags{margin:4px 0 0}
 .cs .fig{width:min(900px,calc(100vw - 32px));margin-left:50%;transform:translateX(-50%)}
 .fig+.fig{margin-top:12px}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px}
