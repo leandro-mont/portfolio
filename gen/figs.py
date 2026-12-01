@@ -62,8 +62,10 @@ FIG_ALT_EN = {
 
 # Capas dos cards da home (mockups do Figma recortados de img/cases/). Case sem capa usa a ilustração 3D.
 COVERS = {
- "ticket": ("cover-ticket.webp", 900, 608),
- "saude-id": ("cover-saude.webp", 900, 642),
- "duosystem": ("cover-duo.webp", 900, 615),
- "compra-certa": ("cover-compra.webp", 500, 380),
+ "vissimo": ("cover-vissimo.webp", 1010, 586),
+ "ticket": ("cover-ticket.webp", 1010, 703),
+ "saude-id": ("cover-saude.webp", 1010, 746),
+ "duosystem": ("cover-duo.webp", 1010, 694),
+ "compra-certa": ("cover-compra.webp", 1010, 806),
+ "sp4ce": ("cover-sp4ce.webp", 560, 465),
 }

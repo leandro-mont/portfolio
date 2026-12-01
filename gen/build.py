@@ -35,7 +35,7 @@ except ImportError:
 
 SITE = PT.SITE
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-HERO = {"ticket": "hero-ticket.webp", "saude-id": "hero-saude.webp", "duosystem": "hero-duo.webp", "compra-certa": "hero-compra.webp", "vissimo": "hero-vissimo.webp", "sp4ce": "hero-sp4ce.webp"}
+HERO = {"ticket": "cover-ticket.webp", "saude-id": "hero-saude.webp", "duosystem": "cover-duo.webp", "compra-certa": "cover-compra.webp", "vissimo": "cover-vissimo.webp", "sp4ce": "cover-sp4ce.webp"}
 COMPANY = {"vissimo": ("https://www.vissimo.com.br/", "vissimo.png"), "saude-id": ("https://www.saudeid.com.br/", "saudeid.png"),
            "ticket": ("https://www.ticket.com.br/", "ticket.png"), "duosystem": ("https://duosystem.com.br/", None),
            "compra-certa": ("https://www.compracerta.com.br/", "compracerta.png"), "sp4ce": (None, None)}
@@ -218,7 +218,7 @@ def home(lang, full=True):
         if k["proto"]:
             tags = f'<span class="tag proto">{s["proto_tag"]}</span>' + tags
         cv = COVERS.get(k["slug"])
-        art = (f'<div class="art cover"><img src="{c.root}img/cases/{cv[0]}" alt="" width="{cv[1]}" height="{cv[2]}" loading="lazy" decoding="async"></div>'
+        art = (f'<div class="art cover{" small" if cv[1] < 800 else ""}"><img src="{c.root}img/cases/{cv[0]}" alt="" width="{cv[1]}" height="{cv[2]}" loading="lazy" decoding="async"></div>'
                if cv else f'<div class="art"><img src="{c.root}img/{k["img"]}" alt="" width="256" height="256" loading="lazy"></div>')
         cards.append(f'''<article class="card">
     {art}
@@ -234,7 +234,7 @@ def home(lang, full=True):
     facts = "".join(f'<div class="fact"><dt>{a}</dt><dd><strong>{b}</strong><span>{e(d if d else ", ".join(P["domains"][1:]))}</span></dd></div>' for a, b, d in s["facts"])
     body = f'''<header class="hero" id="inicio">
   <p class="hello">{s['hello']} <img class="wave" src="{c.root}img/wave.png" alt="" width="28" height="28"></p>
-  <h1>{s['h1']}</h1>
+  <h1><img class="h1-mark" src="{c.root}img/hero-mark.webp" alt="" aria-hidden="true">{s['h1']}</h1>
   <p class="lede">{e(P['summary'])}</p>
   <div class="anchors"><a href="#cases">{s['see_cases']}</a><a href="#contato">{s['talk_cta']}</a><a class="cv" href="{s['cv_pdf']}{cv_ver(lang, s['cv_pdf'])}" download>{s['cv_btn']}</a></div>
 </header>
@@ -251,8 +251,7 @@ def home(lang, full=True):
 
 <section class="about" id="sobre">
   <div>
-    <h2>{s['hi']}</h2>
-    <span class="note">{s['note']}</span>
+    <div class="hi"><h2>{s['hi']}</h2> <span class="note">{s['note']}</span></div>
     {"".join(f"<p>{e(p)}</p>" for p in s['about'])}
     <h3>{s['what']}</h3>
     <ul class="list">{"".join(f"<li>{e(x)}</li>" for x in P["skills"])}</ul>
@@ -271,7 +270,8 @@ def home(lang, full=True):
     <img class="c-arrow" src="{c.root}img/about/arrow.webp" alt="" aria-hidden="true">
     <p class="c-for">{s['skills_for']}</p>
     <img class="c-hour" src="{c.root}img/about/hourglass.webp" alt="" aria-hidden="true">
-    <div class="c-count" aria-live="off"><span class="c-hl" aria-hidden="true"></span><div><b data-k="y">12</b><i>{s['units'][0]}</i></div><div><b data-k="m">1</b><i>{s['units'][1]}</i></div><div><b data-k="d">0</b><i>{s['units'][2]}</i></div></div>
+    <img class="c-mark" src="{c.root}img/about/count-mark.webp" alt="" aria-hidden="true">
+    <div class="c-count" aria-live="off"><div><b data-k="y">12</b><i>{s['units'][0]}</i></div><div><b data-k="m">1</b><i>{s['units'][1]}</i></div><div><b data-k="d">0</b><i>{s['units'][2]}</i></div></div>
     <img class="c-cal" src="{c.root}img/about/calendar.webp" alt="" aria-hidden="true">
     <p class="c-and">{s['counting']}</p>
   </div></div>
