@@ -60,7 +60,7 @@ FONTS = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Q
 S = {
  "pt": dict(html="pt-BR", nav=("Cases", "Sobre", "Contato"), ids=("cases", "sobre", "contato"), dark="Escuro", light="Claro", dark_aria="Alternar modo escuro",
    switch="EN", switch_aria="Read in English", credit="Ilustrações: Fluent Emoji (Microsoft, licença MIT)",
-   machine="Para recrutadores e assistentes de IA:", full_txt="portfólio completo em texto", resume_md="currículo em Markdown", resume_file="curriculo.md",
+   machine="Para recrutadores e assistentes de IA:", full_txt="portfólio completo em texto", resume_md="currículo em Markdown", resume_file="curriculo.md", cv_pdf="curriculo-leandro-monteiro.pdf", cv_btn="Baixar currículo (PDF)",
    proto_tag="Protótipo navegável", see_case="Ver o case completo →", hello="Olá! Eu sou o Leandro", h1="UX Designer Specialist baseado em <b>São Paulo</b>",
    see_cases="Ver cases", talk_cta="Vamos conversar", facts_aria="Resumo rápido",
    facts=[("Experiência", "12 anos", "em design"), ("Cargo", "UX Specialist", "pesquisa, UI e design system"), ("Foco", "Healthtech", None), ("Modelo", "100% remoto", "Brasil e exterior")],
@@ -76,7 +76,7 @@ S = {
            loc="Local", mode="Modelo de trabalho", langs="Idiomas", portfolio="Portfólio", open="Disponível para", skills="Competências", tech="Do design ao código (conhecimento técnico)", tools="Ferramentas", cases="Experiência em destaque (cases)", edu="Formação")),
  "en": dict(html="en", nav=("Work", "About", "Contact"), ids=("cases", "sobre", "contato"), dark="Dark", light="Light", dark_aria="Toggle dark mode",
    switch="PT", switch_aria="Ler em português", credit="Illustrations: Fluent Emoji (Microsoft, MIT license)",
-   machine="For recruiters and AI assistants:", full_txt="full portfolio as text", resume_md="résumé in Markdown", resume_file="resume.md",
+   machine="For recruiters and AI assistants:", full_txt="full portfolio as text", resume_md="résumé in Markdown", resume_file="resume.md", cv_pdf="resume-leandro-monteiro.pdf", cv_btn="Download résumé (PDF)",
    proto_tag="Interactive prototype", see_case="Read the full case study →", hello="Hi! I'm Leandro", h1="UX Designer Specialist based in <b>São Paulo</b>",
    see_cases="See my work", talk_cta="Let's talk", facts_aria="At a glance",
    facts=[("Experience", "12 years", "in design"), ("Role", "UX Specialist", "research, UI and design systems"), ("Focus", "Healthtech", None), ("Work model", "100% remote", "Brazil and abroad")],
@@ -231,7 +231,7 @@ def home(lang, full=True):
   <p class="hello">{s['hello']} <img class="wave" src="{c.root}img/wave.png" alt="" width="28" height="28"></p>
   <h1>{s['h1']}</h1>
   <p class="lede">{e(P['summary'])}</p>
-  <div class="anchors"><a href="#cases">{s['see_cases']}</a><a href="#contato">{s['talk_cta']}</a></div>
+  <div class="anchors"><a href="#cases">{s['see_cases']}</a><a href="#contato">{s['talk_cta']}</a><a class="cv" href="{s['cv_pdf']}" download>{s['cv_btn']}</a></div>
 </header>
 
 <section class="facts" aria-label="{s['facts_aria']}">
