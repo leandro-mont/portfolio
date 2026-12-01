@@ -13,7 +13,7 @@
 ## Results in numbers
 
 - **1 design system**: for 3 brands (Víssimo, Grand Cru and Evino) in light and dark, with AA contrast in all 6 combinations
-- **14 plugins**: in the internal AI skills marketplace: per-brand design systems, product analysis and tools
+- **9 plugins**: I built for the internal AI skills marketplace: design system, product analysis, benchmarking and product knowledge
 - **10 analyses**: of usage and heuristics done with AI in one month, across Evino and Grand Cru sites and apps
 - **46 components**: in React generated from Figma, ready for the web and for Lovable
 
@@ -31,7 +31,7 @@ Much of the team's time went into repetitive work: consolidating test findings, 
 - A single, AI-first design system: one system for all three brands, in light and dark themes. Four token layers (primitives, brand, theme and dimension), a shadcn/ui component base and WCAG AA contrast in every combination. Switching brand and theme on the root frame is enough for the whole screen to adapt, without touching components.
 - Docs for people and for agents: a usage guide for designers and developers, plus written rules so AI generates screens and code using tokens only, never loose colors or spacing.
 - Design to code: the Figma library exports a package that a script turns into CSS variables, a Tailwind theme and React components. The same code feeds three Lovable projects, one per brand, that update on their own with every change.
-- AI skills marketplace: I organized the team's skills as Claude Code plugins anyone can install with one command. I built each brand's design system as a skill and a chain of product analysis skills (usage analysis, usage patterns, heuristics, voice of the customer, A/B tests and improvement insights) that share findings in a common format and have automated tests.
+- AI skills in the internal marketplace (Claude Code plugins anyone on the team installs with one command): I built 9 plugins, including the multi-brand design system skill, bench-maker (UX benchmarks in FigJam), a product guru (answers questions only from the product knowledge base, with sources) and a chain of product analysis skills (usage analysis, usage patterns, heuristics, voice of the customer, A/B tests and improvement insights) that share findings in a common format and have automated tests.
 - AI-assisted usability analysis: the skills combine Microsoft Clarity and Google Analytics data with what customers say, and deliver reports where every number is tied to a period, sample and source. Automated routines collect data daily and produce the analysis every two weeks.
 
 ## Decisions and trade-offs
@@ -42,7 +42,7 @@ Much of the team's time went into repetitive work: consolidating test findings, 
 ## Results
 
 - One design system for 3 brands and 2 themes, with 46 React components generated from Figma.
-- 14 plugins in the internal AI skills marketplace.
+- 9 AI plugins built for the internal skills marketplace.
 - 10 usage and heuristic analyses in November 2026, covering Evino and Grand Cru sites, apps and wine clubs.
 
 ## What I bring to the next team
