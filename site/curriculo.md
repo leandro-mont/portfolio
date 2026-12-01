@@ -1,6 +1,6 @@
 # Leandro Monteiro: UX Designer Specialist
 
-> UX Designer Specialist com mais de 7 anos em produto digital, com foco em healthtech, design systems e pesquisa com usuários. Trabalhou em marketplace de saúde, telemedicina, benefícios, e-commerce e games. Desde 2026 aplica IA no processo de design: skills de IA para automatizar tarefas, análise de usabilidade com IA, design system AI first e design to code.
+> UX Designer Specialist com mais de 7 anos de experiência em design, com foco em healthtech, design systems e pesquisa com usuários. Trabalhou em marketplace de saúde, telemedicina, benefícios, e-commerce e games. Desde 2026 aplica IA no processo de design: skills de IA para automatizar tarefas, análise de usabilidade com IA, design system AI first e design to code.
 
 - Local: São Paulo, Brasil
 - Modelo de trabalho: 100% remoto (Brasil e exterior)

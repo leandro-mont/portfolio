@@ -21,8 +21,13 @@ def _scrub(mod):
 for _m in (PT, EN): _scrub(_m)
 try:
     from figs import FIGS
+    try:
+        from figs import COVERS
+    except ImportError:
+        COVERS = {}
 except ImportError:
     FIGS = {}
+    COVERS = {}
 try:
     from figs import FIG_ALT_EN
 except ImportError:
@@ -42,7 +47,7 @@ S = {
    machine="Para recrutadores e assistentes de IA:", full_txt="portfólio completo em texto", resume_md="currículo em Markdown", resume_file="curriculo.md",
    proto_tag="Protótipo navegável", see_case="Ver o case completo →", hello="Olá! Eu sou o Leandro", h1="UX Designer Specialist baseado em <b>São Paulo</b>",
    see_cases="Ver cases", talk_cta="Vamos conversar", facts_aria="Resumo rápido",
-   facts=[("Experiência", "7+ anos", "em produto digital"), ("Cargo", "UX Specialist", "pesquisa, UI e design system"), ("Foco", "Healthtech", None), ("Modelo", "100% remoto", "Brasil e exterior")],
+   facts=[("Experiência", "7+ anos", "em design"), ("Cargo", "UX Specialist", "pesquisa, UI e design system"), ("Foco", "Healthtech", None), ("Modelo", "100% remoto", "Brasil e exterior")],
    others="Outros projetos", hi="Oi!", note="prazer, Leandro :)",
    about=["Sou formado em Design Digital pela Anhembi Morumbi e tenho formação em UX pela Mergo. Passei por healthtechs, telemedicina, benefícios, e-commerce e games, sempre perto de pesquisa e de design system.",
           "Gosto de transformar processos complicados em jornadas simples, e de automatizar o que é repetitivo para sobrar tempo para o que importa."],
@@ -58,7 +63,7 @@ S = {
    machine="For recruiters and AI assistants:", full_txt="full portfolio as text", resume_md="résumé in Markdown", resume_file="resume.md",
    proto_tag="Interactive prototype", see_case="Read the full case study →", hello="Hi! I'm Leandro", h1="UX Designer Specialist based in <b>São Paulo</b>",
    see_cases="See my work", talk_cta="Let's talk", facts_aria="At a glance",
-   facts=[("Experience", "7+ years", "in digital product"), ("Role", "UX Specialist", "research, UI and design systems"), ("Focus", "Healthtech", None), ("Work model", "100% remote", "Brazil and abroad")],
+   facts=[("Experience", "7+ years", "in design"), ("Role", "UX Specialist", "research, UI and design systems"), ("Focus", "Healthtech", None), ("Work model", "100% remote", "Brazil and abroad")],
    others="Other projects", hi="Hey!", note="nice to meet you :)",
    about=["I hold a BA in Digital Design from Anhembi Morumbi and completed the UX Design program at Mergo. I've worked in healthtech, telemedicine, employee benefits, e-commerce and games, always close to research and design systems.",
           "I like turning complicated processes into simple journeys, and automating repetitive work so there's more time for what matters."],
@@ -183,8 +188,11 @@ def home(lang, full=True):
         tags = "".join(f'<span class="tag">{e(t)}</span>' for t in k["tags"][:3])
         if k["proto"]:
             tags = f'<span class="tag proto">{s["proto_tag"]}</span>' + tags
+        cv = COVERS.get(k["slug"])
+        art = (f'<div class="art cover"><img src="{c.root}img/cases/{cv[0]}" alt="" width="{cv[1]}" height="{cv[2]}" loading="lazy" decoding="async"></div>'
+               if cv else f'<div class="art"><img src="{c.root}img/{k["img"]}" alt="" width="256" height="256" loading="lazy"></div>')
         cards.append(f'''<article class="card">
-    <div class="art"><img src="{c.root}img/{k['img']}" alt="" width="256" height="256" loading="lazy"></div>
+    {art}
     <div class="txt">
       <span class="label">{e(k['year'])} · {e(k['company'])}</span>
       <h2><a class="stretch" href="cases/{k['slug']}.html">{e(k['title'])}</a></h2>

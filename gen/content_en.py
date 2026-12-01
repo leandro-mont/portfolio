@@ -10,7 +10,7 @@ PERSON.update({
     "languages": "Portuguese (native), English: advanced (fluent reading and listening; advanced speaking and writing)",
     "email": "contato@leandro-monteiro.com",
     "summary": (
-        "UX Designer Specialist with 7+ years in digital product, focused on healthtech, design systems "
+        "UX Designer Specialist with 7+ years of design experience, focused on healthtech, design systems "
         "and user research. Worked on a health marketplace, telemedicine, employee benefits, e-commerce and games. "
         "Since 2026 he applies AI to the design process: AI skills that automate tasks, AI-assisted usability analysis, "
         "an AI-first design system and design-to-code workflows."

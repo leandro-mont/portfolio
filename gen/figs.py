@@ -58,3 +58,11 @@ FIG_ALT_EN = {
  "duo-agenda.webp": "Medical calendar in day view",
  "duo-quiron.webp": "Quíron, the design system that unified the platforms",
 }
+
+
+# Capas dos cards da home (mockups do Figma recortados de img/cases/). Case sem capa usa a ilustração 3D.
+COVERS = {
+ "ticket": ("cover-ticket.webp", 800, 642),
+ "saude-id": ("cover-saude.webp", 800, 589),
+ "duosystem": ("cover-duo.webp", 619, 497),
+}
