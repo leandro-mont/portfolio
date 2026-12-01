@@ -11,7 +11,7 @@ CV = {
   title="Product Designer Specialist | UX Designer", location="São Paulo - Brasil (100% remoto)",
   h=dict(info="Informação pessoal", contact="Contato", about="Sobre mim", spec="Especialidades", know="Conhecimento", langs="Idiomas", exp="Experiência", edu="Formação"),
   about=["Product Designer e UX Designer com 12 anos de experiência em design de produtos digitais: web, mobile, SaaS e e-commerce. Uno pesquisa com usuários, dados e prototipação para tirar decisões de produto do achismo.",
-         "Desde 2026 uso IA no processo de design: skills que automatizam etapas do trabalho, análise de usabilidade com IA, design system AI first e design to code."],
+         "Desde 2025 uso IA no processo de design: skills que automatizam etapas do trabalho, análise de usabilidade com IA, design system AI first e design to code."],
   spec=[("ux", "User Experience"), ("research", "User Research"), ("ui", "User Interface"), ("biz", "Business Planning")],
   know=["IA aplicada a design", "Design Systems", "Design to code", "Prototipação", "Testes A/B", "Jornadas de usuário", "Entrevistas com usuários", "Testes de usabilidade", "Otimização de conversão", "Design Thinking", "Design Ops", "Scrum e Agile", "Gestão de pessoas", "Figma", "HTML, CSS e React"],
   more="e mais...",
@@ -72,7 +72,7 @@ CV = {
   title="Product Designer Specialist | UX Designer", location="São Paulo - Brazil (fully remote)",
   h=dict(info="Personal information", contact="Contact", about="About me", spec="Expertise", know="Knowledge", langs="Languages", exp="Experience", edu="Education"),
   about=["Product Designer and UX Designer with 12 years of experience designing digital products: web, mobile, SaaS and e-commerce. I combine user research, data and prototyping to take product decisions out of guesswork.",
-         "Since 2026 I use AI in my design process: skills that automate design work, AI-assisted usability analysis, an AI-first design system and design-to-code workflows."],
+         "Since 2025 I use AI in my design process: skills that automate design work, AI-assisted usability analysis, an AI-first design system and design-to-code workflows."],
   spec=[("ux", "User Experience"), ("research", "User Research"), ("ui", "User Interface"), ("biz", "Business Planning")],
   know=["AI-augmented design", "Design Systems", "Design to code", "Prototyping", "A/B testing", "User journeys", "User interviews", "Usability testing", "Conversion optimization", "Design Thinking", "Design Ops", "Scrum and Agile", "People management", "Figma", "HTML, CSS and React"],
   more="And more...",
@@ -173,7 +173,7 @@ CL = {
 
 # Versão de 1 página (a usada nos PDFs): textos mais curtos.
 CV["pt"].update(
-  about=["Product Designer e UX Designer com 12 anos em produtos digitais: web, mobile, SaaS e e-commerce. Uno pesquisa, dados e prototipação, e desde 2026 uso IA no processo de design."],
+  about=["Product Designer e UX Designer com 12 anos em produtos digitais: web, mobile, SaaS e e-commerce. Uno pesquisa, dados e prototipação, e desde 2025 uso IA no processo de design."],
   know=["IA aplicada a design", "Design Systems", "Design to code", "Prototipação", "Testes A/B", "Testes de usabilidade", "Entrevistas com usuários", "Jornadas de usuário", "Design Thinking", "Scrum e Agile", "Figma", "HTML, CSS e React"],
   exp=[
     ("Víssimo (Grand Cru e Evino)", "Product Designer Specialist, consultor", "mai 2026 - nov 2026",
@@ -203,7 +203,7 @@ CV["pt"].update(
      "Sistemas web, apps, portais e intranets em times Scrum e Waterfall.", []),
   ])
 CV["en"].update(
-  about=["Product Designer and UX Designer with 12 years in digital products: web, mobile, SaaS and e-commerce. I combine research, data and prototyping, and since 2026 I use AI in my design process."],
+  about=["Product Designer and UX Designer with 12 years in digital products: web, mobile, SaaS and e-commerce. I combine research, data and prototyping, and since 2025 I use AI in my design process."],
   know=["AI-augmented design", "Design Systems", "Design to code", "Prototyping", "A/B testing", "Usability testing", "User interviews", "User journeys", "Design Thinking", "Scrum and Agile", "Figma", "HTML, CSS and React"],
   exp=[
     ("Víssimo (Grand Cru and Evino)", "Product Designer Specialist, consultant", "May 2026 - Nov 2026",
@@ -232,3 +232,64 @@ CV["en"].update(
     ("Iteris", "UX Designer", "Nov 2014 - Oct 2018",
      "Web systems, apps, portals and intranets in Scrum and Waterfall teams.", []),
   ])
+
+# Ajuste 01/12 (dicas aplicadas): últimas 3 detalhadas, antigas em uma linha, link para cada case.
+CASE_URL = "https://leandro-monteiro.com/{lang}cases/{slug}.html"
+CV["pt"].update(
+  about=["Product Designer e UX Designer com 12 anos em produtos digitais (web, mobile, SaaS e e-commerce). Experiência em UX Research, UI Design, design systems, prototipação no Figma, testes de usabilidade e A/B, métricas de produto e liderança de time. Desde 2025 uso IA generativa no processo: agentes, análise de usabilidade e design to code."],
+  case_lbl="ver case",
+  exp=[
+    ("Víssimo (Grand Cru e Evino)", "Product Designer Specialist, consultor", "mai 2026 - nov 2026",
+     "IA no processo de design de e-commerces e apps de vinho (web, iOS e Android).",
+     ["Design system único e AI first para 3 marcas, claro e escuro, com contraste AA.",
+      "9 plugins de IA criados; análises de usabilidade de ~2 dias para ~3 horas (~60 horas economizadas em um mês).",
+      "Design to code: 46 componentes React gerados a partir do Figma."], "vissimo"),
+    ("OSBR", "UX Specialist", "abr 2024 - nov 2025",
+     "UX de ponta a ponta para clientes de vários setores, do diagnóstico à validação.",
+     ["Pesquisas qualitativas e quantitativas, jornadas, wireframes, protótipos e design systems.",
+      "Facilitação com stakeholders e POs; métricas e testes de usabilidade para validar hipóteses."], None),
+    ("Saúde iD", "Senior Product Designer", "jun 2022 - nov 2023",
+     "Jornada de venda de cirurgias em um marketplace de saúde.",
+     ["+32% em vendas com a nova página de produto e 53% menos desistência na compra.",
+      "Resposta ao paciente de 2 dias úteis para 3 horas com chatbot; design system do produto."], "saude-id"),
+    ("Sp4ce Games", "UX Lead", "out 2021 - set 2022",
+     "Liderei o time de um jogo blockchain: meta de captação atingida, throughput +74% e MVP no prazo.", [], "sp4ce"),
+    ("Duosystem", "Senior UX Designer", "out 2020 - out 2021",
+     "Telemedicina para o SUS e hospitais: consultas por médico de 23 para 32 por dia (+39%).", [], "duosystem"),
+    ("OSBR", "Senior UX Designer", "set 2019 - out 2020",
+     "Ticket (Edenred): aquisição de clientes +27% e nota do produto de 3,1 para 4,4.", [], "ticket"),
+    ("Jussi", "Senior UX Designer", "out 2018 - set 2019",
+     "Central de ajuda do Compra Certa (Whirlpool): 41% menos chamados.", [], "compra-certa"),
+    ("Iteris", "UX Designer", "nov 2014 - out 2018",
+     "Sistemas web, apps, portais e intranets em times Scrum e Waterfall.", [], None),
+  ])
+CV["en"].update(
+  about=["Product Designer and UX Designer with 12 years in digital products (web, mobile, SaaS and e-commerce). Experienced in UX research, UI design, design systems, Figma prototyping, usability and A/B testing, product metrics and team leadership. Since 2025 I use generative AI in my process: agents, usability analysis and design to code."],
+  case_lbl="case study",
+  exp=[
+    ("Víssimo (Grand Cru and Evino)", "Product Designer Specialist, consultant", "May 2026 - Nov 2026",
+     "AI in the design process of wine e-commerce sites and apps (web, iOS and Android).",
+     ["Single AI-first design system for 3 brands, light and dark, with AA contrast.",
+      "Built 9 AI plugins; usability analyses cut from ~2 days to ~3 hours (~60 hours saved in one month).",
+      "Design to code: 46 React components generated from Figma."], "vissimo"),
+    ("OSBR", "UX Specialist", "Apr 2024 - Nov 2025",
+     "End-to-end UX for clients across industries, from discovery to validation.",
+     ["Qualitative and quantitative research, journeys, wireframes, prototypes and design systems.",
+      "Facilitation with stakeholders and POs; metrics and usability tests to validate hypotheses."], None),
+    ("Saúde iD", "Senior Product Designer", "Jun 2022 - Nov 2023",
+     "Surgery sales journey on a health marketplace.",
+     ["+32% sales from a new product page and 53% less purchase drop-off.",
+      "Patient response time from 2 business days to 3 hours with a chatbot; product design system."], "saude-id"),
+    ("Sp4ce Games", "UX Lead", "Oct 2021 - Sep 2022",
+     "Led the team behind a blockchain game: fundraising goal reached, throughput +74%, MVP on time.", [], "sp4ce"),
+    ("Duosystem", "Senior UX Designer", "Oct 2020 - Oct 2021",
+     "Telemedicine for public and private health: consultations per doctor from 23 to 32 a day (+39%).", [], "duosystem"),
+    ("OSBR", "Senior UX Designer", "Sep 2019 - Oct 2020",
+     "Ticket (Edenred): customer acquisition +27% and product rating from 3.1 to 4.4.", [], "ticket"),
+    ("Jussi", "Senior UX Designer", "Oct 2018 - Sep 2019",
+     "Help center for Compra Certa (Whirlpool): 41% fewer support tickets.", [], "compra-certa"),
+    ("Iteris", "UX Designer", "Nov 2014 - Oct 2018",
+     "Web systems, apps, portals and intranets in Scrum and Waterfall teams.", [], None),
+  ])
+CV["pt"]["know"] = [k for k in CV["pt"]["know"] if k not in ("Testes A/B", "Testes de usabilidade", "Entrevistas com usuários")]
+CV["en"]["know"] = [k for k in CV["en"]["know"] if k not in ("A/B testing", "Usability testing", "User interviews")]

@@ -17,11 +17,11 @@ h2{font-family:Quicksand,sans-serif;font-weight:400;color:#490e6c;font-size:30px
 CSS_CV = BASE + """
 @page{size:A4;margin:12mm 0}
 .wrap{display:flex;gap:80px;padding:0 80px}
-aside{width:420px;flex:none;background:rgba(246,246,247,.92);border-radius:16px;padding:32px 32px 8px;box-decoration-break:clone;-webkit-box-decoration-break:clone;align-self:stretch}
+aside{width:420px;flex:none;background:rgba(246,246,247,.92);border-radius:16px;padding:30px 32px 4px;box-decoration-break:clone;-webkit-box-decoration-break:clone;align-self:stretch}
 main{width:780px;flex:none}
-.photo{width:250px;display:block;margin:0 auto 18px}
+.photo{width:220px;display:block;margin:0 auto 18px}
 .who{margin:0 0 16px} .who h1{font-family:Quicksand,sans-serif;font-weight:500;font-size:38px;line-height:46px;color:#490e6c;margin:0} .who p{font-size:20px;line-height:30px;margin:6px 0 0!important;color:#494949}
-aside section{margin-bottom:22px;break-inside:avoid} aside p{font-size:20px;line-height:34px;margin:0 0 12px}
+aside section{margin-bottom:22px;break-inside:avoid} aside section:last-child{margin-bottom:0} aside p{font-size:20px;line-height:34px;margin:0 0 12px}
 .name{font-size:20px;line-height:34px;margin:0!important}
 .spec{display:flex;align-items:center;gap:14px;background:#ececee;border-radius:16px;padding:4px 16px;margin-bottom:10px;font-size:20px;color:#494949;break-inside:avoid}
 .spec svg{width:44px;height:44px;flex:none;color:#494949}
@@ -30,11 +30,13 @@ aside section{margin-bottom:22px;break-inside:avoid} aside p{font-size:20px;line
 .chip.more{background:#e2dfe6}
 .lang{font-size:20px;line-height:34px} .lang b{font-weight:500;color:#2c2c2c}
 .title{display:flex;align-items:center;gap:16px;margin:0 0 18px} .title svg{width:44px;height:44px;color:#494949} .title h2{margin:0;font-size:40px;line-height:50px}
-.tl{border-left:2px solid #ececee;margin-left:19px;padding-left:40px;padding-bottom:8px}
+.tl{margin-left:19px;padding-left:42px}
+.job:after{content:"";position:absolute;left:-42px;top:30px;bottom:-26px;width:2px;background:#ececee}
+.job:last-child:after{display:none}
 .job{position:relative;margin-bottom:26px;break-inside:avoid-page}
 .job:before{content:"";position:absolute;left:-54px;top:4px;width:26px;height:26px;border-radius:50%;background:#e3dcec}
 .job h3{font-size:20px;line-height:34px;margin:0 0 6px;font-weight:500;color:#2c2c2c}
-.job h3 span{font-weight:400;color:#6b6b6b}
+.job h3 span{font-weight:400;color:#6b6b6b} .job h3 a.case{font-weight:500;color:#6a3fa0;text-decoration:none;font-size:18px;margin-left:6px}
 .job p{font-size:20px;line-height:34px;margin:0 0 4px}
 .job ul{margin:0;padding-left:28px} .job li{font-size:20px;line-height:34px;margin:0} .job li::marker{color:#494949}
 .edu{margin-bottom:14px;break-inside:avoid} .edu b{display:block;font-weight:500;color:#2c2c2c;font-size:20px;line-height:32px} .edu span{font-size:20px;line-height:30px;color:#6b6b6b}
@@ -45,7 +47,12 @@ def cv_html(d):
     spec = "".join(f'<div class="spec">{icon(k)}<span>{E(t)}</span></div>' for k, t in d["spec"])
     chips = "".join(f'<span class="chip">{E(c)}</span>' for c in d["know"]) + f'<span class="chip more">{E(d["more"])}</span>'
     langs = "".join(f'<div class="lang"><b>{E(a)}</b> - {E(b)}</div>' for a, b in d["langs"])
-    jobs = "".join(f'''<div class="job"><h3>{E(co)} - {E(role)} <span>({E(per)})</span></h3><p>{E(intro)}</p>{"<ul>" + "".join(f"<li>{E(x)}</li>" for x in bl) + "</ul>" if bl else ""}</div>''' for co, role, per, intro, bl in d["exp"])
+    from data import CASE_URL
+    def caselink(slug):
+        if not slug: return ""
+        u = CASE_URL.format(lang="" if d["lang"].startswith("pt") else "en/", slug=slug)
+        return f' <a class="case" href="{u}">{E(d.get("case_lbl","case"))} ↗</a>'
+    jobs = "".join(f'''<div class="job"><h3>{E(co)} - {E(role)} <span>({E(per)})</span>{caselink(j[5] if len(j)>5 else None)}</h3><p>{E(intro)}</p>{"<ul>" + "".join(f"<li>{E(x)}</li>" for x in bl) + "</ul>" if bl else ""}</div>''' for j in d["exp"] for co, role, per, intro, bl in [j[:5]])
     edu = "".join(f'<div class="edu"><b>{E(a)}</b><span>{E(b)}</span></div>' for a, b in d["edu"])
     return f'''<!doctype html><html lang="{d["lang"]}"><head><meta charset="utf-8"><title>{E(d["name"])} - {E(d["title"])}</title><meta name="author" content="Leandro Monteiro"><meta name="keywords" content="{E(", ".join(d["know"]))}">{FONTS}<style>{CSS_CV}</style></head>
 <body class="dots"><div class="wrap">
@@ -53,7 +60,7 @@ def cv_html(d):
  <div class="who"><h1>{E(d["name"])}</h1><p>{E(d["title"])}</p></div>
  <img class="photo" src="data:image/webp;base64,{b64('photo.webp')}" alt="">
  <section><h2>{h["info"]}</h2><p class="name">{E(d["fullname"])}</p><p class="name">{E(d["location"])}</p></section>
- <section><h2>{h["contact"]}</h2><p class="name">{SITE}</p><p class="name">{EMAIL}</p><p class="name">{LINKEDIN}</p></section>
+ <section><h2>{h["contact"]}</h2><p class="name"><a href="https://{SITE}" style="color:inherit;text-decoration:none">{SITE}</a></p><p class="name">{EMAIL}</p><p class="name">{LINKEDIN}</p></section>
  <section><h2>{h["about"]}</h2>{"".join(f"<p>{E(p)}</p>" for p in d["about"])}</section>
  <section><h2>{h["spec"]}</h2>{spec}</section>
  <section><h2>{h["know"]}</h2><div class="chips">{chips}</div></section>

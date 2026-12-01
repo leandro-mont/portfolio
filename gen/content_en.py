@@ -12,7 +12,7 @@ PERSON.update({
     "summary": (
         "UX Designer Specialist with 12 years of design experience, focused on digital products, design systems "
         "and user research. Worked across web, mobile, SaaS and e-commerce, on health, employee benefits, retail and gaming products. "
-        "Since 2026 he applies AI to the design process: AI skills that automate tasks, AI-assisted usability analysis, "
+        "Since 2025 he applies AI to the design process: AI skills that automate tasks, AI-assisted usability analysis, "
         "an AI-first design system and design-to-code workflows."
     ),
     "skills": [
