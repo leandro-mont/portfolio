@@ -67,7 +67,7 @@ S = {
    others="Outros projetos", hi="Oi!", note="prazer, Leandro :)",
    about=["Sou formado em Design Digital pela Anhembi Morumbi e tenho formação em UX pela Mergo. Passei por healthtechs, telemedicina, benefícios, e-commerce e games, sempre perto de pesquisa e de design system.",
           "Gosto de transformar processos complicados em jornadas simples, e de automatizar o que é repetitivo para sobrar tempo para o que importa."],
-   what="O que eu faço", tech="Do design ao código", edu="Formação", photo="[sua foto, como no About antigo]", doodle="esse sou eu!",
+   what="O que eu faço", tech="Do design ao código", edu="Formação", photo="[sua foto, como no About antigo]", doodle="esse sou eu!", skills_for="Aprimorando minhas skills de design há", counting="e contando!", units=["anos","meses","dias"], units1=["ano","mês","dia"],
    talk="Acha que posso ajudar você ou sua empresa?<span>Vamos conversar!</span>", top="Voltar ao topo ↑",
    meta=("Empresa", "Papel", "Período", "Time", "Plataforma"), results="Resultados em números", back="← Todos os cases", next="Próximo case",
    proto_h="Protótipo navegável", proto_p="Clique e navegue pelo fluxo como um usuário faria.", proto_title="Protótipo navegável do case", proto_btn="Abrir o protótipo no Figma ↗",
@@ -83,7 +83,7 @@ S = {
    others="Other projects", hi="Hey!", note="nice to meet you :)",
    about=["I hold a BA in Digital Design from Anhembi Morumbi and completed the UX Design program at Mergo. I've worked in healthtech, telemedicine, employee benefits, e-commerce and games, always close to research and design systems.",
           "I like turning complicated processes into simple journeys, and automating repetitive work so there's more time for what matters."],
-   what="What I do", tech="From design to code", edu="Education", photo="[your photo, as in the old About]", doodle="that's me!",
+   what="What I do", tech="From design to code", edu="Education", photo="[your photo, as in the old About]", doodle="that's me!", skills_for="Improving my design skills for", counting="and counting!", units=["years","months","days"], units1=["year","month","day"],
    talk="Think I can help you or your business?<span>Let's talk!</span>", top="Back to top ↑",
    meta=("Company", "Role", "Period", "Team", "Platform"), results="Results in numbers", back="← All case studies", next="Next case study",
    proto_h="Interactive prototype", proto_p="Click through the flow the way a user would.", proto_title="Interactive prototype for the case", proto_btn="Open the prototype in Figma ↗",
@@ -260,7 +260,20 @@ def home(lang, full=True):
     <h3>{s['edu']}</h3>
     <ul class="list">{"".join(f"<li>{e(x)}</li>" for x in P["education"])}</ul>
   </div>
-  <div class="portrait"><img class="photo" src="{c.root}img/leandro.webp" alt="Leandro Monteiro" width="300" height="300" loading="lazy"><span class="doodle">{s['doodle']}</span></div>
+  <div class="portrait"><div class="collage" data-u='{json.dumps(s["units"], ensure_ascii=False)}' data-u1='{json.dumps(s["units1"], ensure_ascii=False)}'>
+    <img class="c-photo" src="{c.root}img/about/foto.webp" alt="Leandro Monteiro" width="700" height="735" loading="lazy">
+    <img class="c-bubble inv" src="{c.root}img/about/bubble.webp" alt="" aria-hidden="true">
+    <img class="c-dots inv" src="{c.root}img/about/dots.webp" alt="" aria-hidden="true">
+    <img class="c-star" src="{c.root}img/about/star.webp" alt="" aria-hidden="true">
+    <img class="c-fire" src="{c.root}img/about/fire.webp" alt="" aria-hidden="true">
+    <img class="c-arrow" src="{c.root}img/about/arrow.webp" alt="" aria-hidden="true">
+    <p class="c-for">{s['skills_for']}</p>
+    <img class="c-hour" src="{c.root}img/about/hourglass.webp" alt="" aria-hidden="true">
+    <div class="c-count" aria-live="off"><span class="c-hl" aria-hidden="true"></span><div><b data-k="y">12</b><i>{s['units'][0]}</i></div><div><b data-k="m">1</b><i>{s['units'][1]}</i></div><div><b data-k="d">0</b><i>{s['units'][2]}</i></div></div>
+    <img class="c-cal" src="{c.root}img/about/calendar.webp" alt="" aria-hidden="true">
+    <p class="c-and">{s['counting']}</p>
+  </div></div>
+<script>(function(){{var s=new Date(2014,10,1),n=new Date(),y=n.getFullYear()-s.getFullYear(),m=n.getMonth()-s.getMonth(),d=n.getDate()-s.getDate();if(d<0){{m--;d+=new Date(n.getFullYear(),n.getMonth(),0).getDate()}}if(m<0){{y--;m+=12}}var c=document.querySelector('.collage');if(!c)return;var u=JSON.parse(c.dataset.u),u1=JSON.parse(c.dataset.u1),v={{y:y,m:m,d:d}},i=0;c.querySelectorAll('.c-count b').forEach(function(b){{var k=b.dataset.k;b.textContent=v[k];b.nextElementSibling.textContent=(v[k]==1?u1:u)[i++]}})}})()</script>
 </section>
 
 <section class="talk" id="contato">
