@@ -93,6 +93,11 @@ S = {
 }
 
 # Idioma: escolha manual salva (lm-lang) > idioma do navegador. Só redireciona quando há página equivalente.
+CARD_EMO = {  # home cards: collage without the emoji + animated Fluent emoji on top (box in % of the image)
+    "saude-id": ("card-saude.webp", 1010, 737, "saude", 73.63, 5.68, 22.31, 29.41),
+    "compra-certa": ("card-compra.webp", 1010, 807, "compra", 60.84, 0.0, 39.16, 50.33),
+    "vissimo": ("card-vissimo.webp", 1010, 586, "vissimo", 13.61, 14.7, 30.53, 52.68),
+}
 THEME_HEAD_JS = """(function(){try{var s=localStorage.getItem('lm-theme'),d=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';if((s==='dark'||s==='light')&&s!==d)document.documentElement.setAttribute('data-theme',s)}catch(e){}})();"""
 LANG_JS = """(function(){var cur=document.documentElement.getAttribute('data-lang'),alt=document.querySelector('meta[name="lm-alt"]');
 function pref(){try{var s=localStorage.getItem('lm-lang');if(s==='pt'||s==='en')return s}catch(e){}var l=(navigator.languages&&navigator.languages[0])||navigator.language||'pt';return /^pt/i.test(l)?'pt':'en'}
@@ -232,7 +237,12 @@ def home(lang, full=True):
         if k["proto"]:
             tags = f'<span class="tag proto">{s["proto_tag"]}</span>' + tags
         cv = COVERS.get(k["slug"])
-        art = (f'<div class="art cover{" small" if cv[1] < 800 else ""}"><img src="{c.root}img/cases/{cv[0]}" alt="" width="{cv[1]}" height="{cv[2]}" loading="lazy" decoding="async"></div>'
+        ce = CARD_EMO.get(k["slug"])
+        if ce:
+            art = (f'<div class="art cover"><div class="cv-wrap"><img src="{c.root}img/cases/{ce[0]}" alt="" width="{ce[1]}" height="{ce[2]}" loading="lazy" decoding="async">'
+                   f'<picture class="emo" style="left:{ce[4]}%;top:{ce[5]}%;width:{ce[6]}%;height:{ce[7]}%"><source media="(prefers-reduced-motion: no-preference)" srcset="{c.root}img/emo/{ce[3]}-anim.webp">'
+                   f'<img src="{c.root}img/emo/{ce[3]}-static.webp" alt="" loading="lazy" decoding="async"></picture></div></div>')
+        if not ce: art = (f'<div class="art cover{" small" if cv[1] < 800 else ""}"><img src="{c.root}img/cases/{cv[0]}" alt="" width="{cv[1]}" height="{cv[2]}" loading="lazy" decoding="async"></div>'
                if cv else f'<div class="art"><img src="{c.root}img/{k["img"]}" alt="" width="256" height="256" loading="lazy"></div>')
         cards.append(f'''<article class="card">
     {art}

@@ -74,7 +74,7 @@ nav ul a:hover{color:var(--accent-strong)}
 .pill-btn:hover{border-color:var(--accent);color:var(--accent-strong)}
 .theme-btn .ico{width:14px;height:14px;border-radius:50%;background:var(--fg);box-shadow:inset -5px -2px 0 0 var(--bg)}
 
-.hero{text-align:center;padding-block:56px 40px;display:grid;justify-items:center;gap:18px}
+.hero{text-align:center;padding-block:56px 90px;display:grid;justify-items:center;gap:18px}
 .hero h1{font-weight:400;font-size:clamp(32px,4.6vw,56px);line-height:1.15;margin:0;max-width:20ch;position:relative;isolation:isolate}
 .h1-mark{position:absolute;z-index:-1;left:2.7%;top:-5%;width:95%;height:66%;pointer-events:none;user-select:none}
 @media (min-width:761px){.hero h1{max-width:none}.hero h1 .l1{display:block;white-space:nowrap}}
@@ -332,6 +332,15 @@ nav.open .nav-right{opacity:1;visibility:visible;transition:opacity .25s ease}
 .nav-right .toggles .pill-btn{flex:1;min-height:48px;font-size:16px}
 @media (prefers-reduced-motion:no-preference){.nav-right ul li{transform:translateY(12px);opacity:0;transition:transform .35s cubic-bezier(.2,.7,.2,1),opacity .35s}nav.open .nav-right ul li{transform:none;opacity:1}nav.open .nav-right ul li:nth-child(2){transition-delay:.04s}nav.open .nav-right ul li:nth-child(3){transition-delay:.08s}nav.open .nav-right ul li:nth-child(4){transition-delay:.12s}}
 }
+
+/* home cards: animated emoji layered on the collage */
+.cv-wrap{position:relative;width:100%}
+.cv-wrap>img{width:100%;height:auto;display:block}
+.cv-wrap .emo{position:absolute;display:block;pointer-events:none}
+.cv-wrap .emo img{width:100%;height:100%;object-fit:contain;display:block}
+.card .art .cv-wrap{transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.card:hover .art .cv-wrap img{transform:none}
+@media (prefers-reduced-motion:no-preference){.card:hover .art .cv-wrap{transform:scale(1.03) rotate(-.6deg)}}
 </style>
 </head>
 <body>
@@ -367,7 +376,7 @@ nav.open .nav-right{opacity:1;visibility:visible;transition:opacity .25s ease}
 
 <main class="cases" id="cases">
   <article class="card">
-    <div class="art cover"><img src="img/cases/cover-vissimo.webp?v=7cc97469" alt="" width="1010" height="586" loading="lazy" decoding="async"></div>
+    <div class="art cover"><div class="cv-wrap"><img src="img/cases/card-vissimo.webp?v=2e5ea34f" alt="" width="1010" height="586" loading="lazy" decoding="async"><picture class="emo" style="left:13.61%;top:14.7%;width:30.53%;height:52.68%"><source media="(prefers-reduced-motion: no-preference)" srcset="img/emo/vissimo-anim.webp"><img src="img/emo/vissimo-static.webp?v=cbbc0092" alt="" loading="lazy" decoding="async"></picture></div></div>
     <div class="txt">
       <span class="label">2026 · Víssimo</span>
       <h2><a class="stretch" href="cases/vissimo.html">IA no fluxo de design, da análise de usabilidade ao código</a></h2>
@@ -376,7 +385,7 @@ nav.open .nav-right{opacity:1;visibility:visible;transition:opacity .25s ease}
       <span class="more" aria-hidden="true">Ver o case completo →</span>
     </div>
   </article><article class="card">
-    <div class="art cover"><img src="img/cases/cover-saude.webp?v=3f93776e" alt="" width="1010" height="746" loading="lazy" decoding="async"></div>
+    <div class="art cover"><div class="cv-wrap"><img src="img/cases/card-saude.webp?v=fd6f3e17" alt="" width="1010" height="737" loading="lazy" decoding="async"><picture class="emo" style="left:73.63%;top:5.68%;width:22.31%;height:29.41%"><source media="(prefers-reduced-motion: no-preference)" srcset="img/emo/saude-anim.webp"><img src="img/emo/saude-static.webp?v=ac5304f2" alt="" loading="lazy" decoding="async"></picture></div></div>
     <div class="txt">
       <span class="label">2023 · Saúde iD</span>
       <h2><a class="stretch" href="cases/saude-id.html">Aumentando as vendas de cirurgias em um marketplace de saúde</a></h2>
@@ -385,7 +394,7 @@ nav.open .nav-right{opacity:1;visibility:visible;transition:opacity .25s ease}
       <span class="more" aria-hidden="true">Ver o case completo →</span>
     </div>
   </article><article class="card">
-    <div class="art cover small"><img src="img/cases/cover-sp4ce.webp?v=aafa6e98" alt="" width="560" height="465" loading="lazy" decoding="async"></div>
+    <div class="art cover small"><img src="img/cases/cover-sp4ce.webp?v=99d2ee4e" alt="" width="700" height="480" loading="lazy" decoding="async"></div>
     <div class="txt">
       <span class="label">2022 · Sp4ce Games (Boom Boogers)</span>
       <h2><a class="stretch" href="cases/sp4ce.html">Estruturando e liderando o time que criou um jogo blockchain</a></h2>
@@ -412,7 +421,7 @@ nav.open .nav-right{opacity:1;visibility:visible;transition:opacity .25s ease}
       <span class="more" aria-hidden="true">Ver o case completo →</span>
     </div>
   </article><article class="card">
-    <div class="art cover"><img src="img/cases/cover-compra.webp?v=c81e9e69" alt="" width="1010" height="806" loading="lazy" decoding="async"></div>
+    <div class="art cover"><div class="cv-wrap"><img src="img/cases/card-compra.webp?v=60f6bb7f" alt="" width="1010" height="807" loading="lazy" decoding="async"><picture class="emo" style="left:60.84%;top:0.0%;width:39.16%;height:50.33%"><source media="(prefers-reduced-motion: no-preference)" srcset="img/emo/compra-anim.webp"><img src="img/emo/compra-static.webp?v=151f3bc8" alt="" loading="lazy" decoding="async"></picture></div></div>
     <div class="txt">
       <span class="label">2019 · Compra Certa (Whirlpool), via Jussi</span>
       <h2><a class="stretch" href="cases/compra-certa.html">Redesenhando a central de ajuda para reduzir chamados</a></h2>
