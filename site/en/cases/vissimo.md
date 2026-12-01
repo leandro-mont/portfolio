@@ -7,15 +7,20 @@
 - Role: UX Designer Specialist (consultant)
 - Period: May 2026 to Nov 2026
 - Team: 
-- Platform: 
+- Platform: Wine e-commerce sites and apps (web, iOS and Android) and internal systems
 - Topics: AI applied to design, AI-first design system, Design to code, Automation
 
 ## Results in numbers
 
+- **1 design system**: for 3 brands (Víssimo, Grand Cru and Evino) in light and dark, with AA contrast in all 6 combinations
+- **14 plugins**: in the internal AI skills marketplace: per-brand design systems, product analysis and tools
+- **10 analyses**: of usage and heuristics done with AI in one month, across Evino and Grand Cru sites and apps
+- **46 components**: in React generated from Figma, ready for the web and for Lovable
 
 ## Context
 
-At Víssimo I worked as a UX consultant with one clear goal: use AI so the design team could ship faster without losing quality or its research foundation.
+- At Víssimo I worked as a UX consultant with one clear goal: use AI so the design team could ship faster without losing quality or its research foundation.
+- Víssimo is the group behind Grand Cru and Evino, with e-commerce sites, apps and internal systems. Each brand had its own component library, and the design team produced analyses and specs by hand.
 
 ## The problem
 
@@ -23,15 +28,22 @@ Much of the team's time went into repetitive work: consolidating test findings, 
 
 ## What I did
 
-- Created AI skills (reusable instructions for agents) that automate steps of the design work.
-- Set up AI-assisted usability analysis: sessions and feedback go through an agent that clusters issues, suggests severity and spots patterns, and I validate and prioritize.
-- Structured an AI-first design system: tokens, components and docs written so both people and agents can read and use them.
-- Designed a design-to-code workflow where an agent reads Figma and generates code aligned with the design system.
+- A single, AI-first design system: one system for all three brands, in light and dark themes. Four token layers (primitives, brand, theme and dimension), a shadcn/ui component base and WCAG AA contrast in every combination. Switching brand and theme on the root frame is enough for the whole screen to adapt, without touching components.
+- Docs for people and for agents: a usage guide for designers and developers, plus written rules so AI generates screens and code using tokens only, never loose colors or spacing.
+- Design to code: the Figma library exports a package that a script turns into CSS variables, a Tailwind theme and React components. The same code feeds three Lovable projects, one per brand, that update on their own with every change.
+- AI skills marketplace: I organized the team's skills as Claude Code plugins anyone can install with one command. I built each brand's design system as a skill and a chain of product analysis skills (usage analysis, usage patterns, heuristics, voice of the customer, A/B tests and improvement insights) that share findings in a common format and have automated tests.
+- AI-assisted usability analysis: the skills combine Microsoft Clarity and Google Analytics data with what customers say, and deliver reports where every number is tied to a period, sample and source. Automated routines collect data daily and produce the analysis every two weeks.
 
 ## Decisions and trade-offs
 
 - AI speeds up synthesis, but decisions stay human. I kept validating findings myself to avoid wrong conclusions.
 - Documenting the design system for agents demanded stricter naming than a traditional one, and that rigor helped the people on the team too.
+
+## Results
+
+- One design system for 3 brands and 2 themes, with 46 React components generated from Figma.
+- 14 plugins in the internal AI skills marketplace.
+- 10 usage and heuristic analyses in November 2026, covering Evino and Grand Cru sites, apps and wine clubs.
 
 ## What I bring to the next team
 
