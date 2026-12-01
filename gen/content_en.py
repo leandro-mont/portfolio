@@ -103,6 +103,18 @@ T = {
    ("Decisions and trade-offs", ["I prioritized the doctor's speed: clinical information lives in side panels so they never lose context during the consultation.", "One design system for several products required flexible components, but it sped up every delivery after it."]),
    ("Results", ["Daily consultations per doctor rose from 23 to 32 (+39%), and team throughput grew 48%.", "Team lead time improved 37%. [CONFIRM]", "Average product rating rose from 7 to 9."]),
   ]),
+ "sp4ce": dict(
+  period="2022", role="UX Lead", team="Game product and engineering team", platform="Play-to-earn blockchain game (web)",
+  tags=["Leadership", "Roadmap", "Prioritization", "Games"],
+  title="Structuring and leading the team that built a blockchain game",
+  one_liner="I structured and managed the Boom Boogers team: roadmap, prioritization by impact and speed, and support for fundraising.",
+  results=[("+74%", "team throughput"), ("MVP", "delivered on schedule"), ("Goal", "investment target reached")],
+  sections=[
+   ("Context", ["Sp4ce was building Boom Boogers, a play-to-earn blockchain game where players earn rewards while they play. I joined as UX Lead with three fronts: structure and manage the team, define features and roadmap, and help the company raise investment."]),
+   ("The challenge", ["Undefined priorities: everything felt urgent and the team didn't know what to ship first.", "Hard internal communication between people with very different profiles and ways of working.", "A need for investment: the product had to show value fast to convince investors."]),
+   ("What I did", ["I mapped the team's profiles (more rational or emotional, more process-oriented or creative, more optimistic or critical) and used that map to assign roles and run discussions, asking each person to wear a different hat at each moment.", "I created a prioritization matrix by business impact and delivery speed, which split the backlog into priority, next in line and can wait, and became the basis of the roadmap.", "I defined the game's audiences (speculators, pro players and fans) to guide features and the story for investors.", "I supported fundraising with the roadmap and the product material used in investor conversations."]),
+   ("Results", ["MVP delivered on schedule.", "Investment goal reached.", "Team throughput up 74% after the new prioritization and team setup."]),
+  ]),
  "compra-certa": dict(
   period="Nov 2018 to 2019 [CONFIRM]", role="UX Designer", team="UX and engineering", platform="E-commerce help center (mobile and desktop)",
   tags=["E-commerce", "Self-service", "Information architecture", "Card sorting"],
@@ -126,7 +138,4 @@ for c in _C:
     n["company"] = c["company"].replace("via OSBR", "through OSBR")
     CASES.append(n)
 
-OTHER = [
-  {"img": "sp4ce.png", "company": "Sp4ce Games (Boom Boogers)", "year": "2022", "role": "UX Lead",
-   "text": "I structured and managed the team that built a blockchain game: roadmap, prioritization by impact and speed, and support for fundraising. MVP delivered on schedule, investment goal reached and team throughput +74%."},
-]
+OTHER = []

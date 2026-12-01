@@ -35,12 +35,12 @@ except ImportError:
 
 SITE = PT.SITE
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-HERO = {"ticket": "hero-ticket.webp", "saude-id": "hero-saude.webp", "duosystem": "hero-duo.webp", "compra-certa": "hero-compra.webp", "vissimo": "hero-vissimo.webp"}
+HERO = {"ticket": "hero-ticket.webp", "saude-id": "hero-saude.webp", "duosystem": "hero-duo.webp", "compra-certa": "hero-compra.webp", "vissimo": "hero-vissimo.webp", "sp4ce": "hero-sp4ce.webp"}
 COMPANY = {"vissimo": ("https://www.vissimo.com.br/", "vissimo.png"), "saude-id": ("https://www.saudeid.com.br/", "saudeid.png"),
            "ticket": ("https://www.ticket.com.br/", "ticket.png"), "duosystem": ("https://duosystem.com.br/", None),
-           "compra-certa": ("https://www.compracerta.com.br/", "compracerta.png")}
+           "compra-certa": ("https://www.compracerta.com.br/", "compracerta.png"), "sp4ce": (None, None)}
 PLATFORMS = {"vissimo": ["web", "ai"], "saude-id": ["web", "mobile", "desktop", "chat"], "ticket": ["web", "mobile"],
-             "duosystem": ["web", "desktop", "video"], "compra-certa": ["web", "mobile", "desktop"]}
+             "duosystem": ["web", "desktop", "video"], "compra-certa": ["web", "mobile", "desktop"], "sp4ce": ["web"]}
 PLAT_LBL = {"pt": {"web": "Web", "mobile": "Mobile", "desktop": "Desktop", "chat": "Atendimento", "video": "Teleconsulta", "ai": "IA"},
             "en": {"web": "Web", "mobile": "Mobile", "desktop": "Desktop", "chat": "Support", "video": "Video calls", "ai": "AI"}}
 _I = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{}</svg>'
@@ -242,10 +242,7 @@ def home(lang, full=True):
   {"".join(cards)}
 </main>
 
-<section>
-  <h2 class="sec-title">{s['others']}</h2>
-  <div class="others">{others}</div>
-</section>
+{f'<section><h2 class="sec-title">{s["others"]}</h2><div class="others">{others}</div></section>' if others else ''}
 
 <section class="about" id="sobre">
   <div>

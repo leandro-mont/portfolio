@@ -41,10 +41,10 @@ Figma, Miro, Maze, Hotjar, Google Analytics, Notion, Loom, Claude e outras ferra
 
 - **Víssimo** (mai/2026 a nov/2026), UX Designer Specialist (consultor): Criei skills de IA que automatizam etapas do design, um design system AI first e um fluxo design to code. [https://leandro-monteiro.com/cases/vissimo.html]
 - **Saúde iD** (2022 a nov/2023), Product Designer (UX/UI): Pesquisa, nova página de produto, chatbot e novos meios de pagamento: +32% em vendas e resposta de 2 dias úteis para 3 horas. [https://leandro-monteiro.com/cases/saude-id.html]
+- **Sp4ce Games (Boom Boogers)** (2022), UX Lead: Estruturei e gerenciei o time do Boom Boogers: roadmap, priorização por impacto e velocidade, e apoio à captação de investimento. [https://leandro-monteiro.com/cases/sp4ce.html]
 - **Ticket (Edenred), via OSBR** (2020), UX Designer: Nova arquitetura baseada no perfil do visitante: acessos orgânicos e aquisição de clientes em alta, e nota do produto de 3,1 para 4,4. [https://leandro-monteiro.com/cases/ticket.html]
 - **Duosystem** (2020 a 2021), UX/UI Designer: Fluxos de atendimento para médicos, enfermeiros e gestores, e o design system Quíron: consultas por médico de 23 para 32 por dia. [https://leandro-monteiro.com/cases/duosystem.html]
 - **Compra Certa (Whirlpool), via OSBR** (nov/2018 a 2019), UX Designer: Nova central de ajuda integrada ao e-commerce, contextual ao momento do cliente e com respostas a até 3 cliques. [https://leandro-monteiro.com/cases/compra-certa.html]
-- **Sp4ce Games (Boom Boogers)** (2022), UX Lead: Estruturei e gerenciei o time que desenvolveu um jogo blockchain: roadmap, priorização por impacto e velocidade, e apoio à captação. MVP entregue no prazo, meta de investimento atingida e throughput do time +74%.
 
 ## Formação
 
@@ -175,6 +175,51 @@ Página: https://leandro-monteiro.com/cases/vissimo.html
 - Ganhar velocidade de carregamento e investir em acessibilidade.
 
 Página: https://leandro-monteiro.com/cases/saude-id.html
+
+---
+
+# Estruturando e liderando o time que criou um jogo blockchain
+
+> Estruturei e gerenciei o time do Boom Boogers: roadmap, priorização por impacto e velocidade, e apoio à captação de investimento.
+
+- Autor: Leandro Monteiro, UX Designer Specialist
+- Empresa: Sp4ce Games (Boom Boogers)
+- Papel: UX Lead
+- Período: 2022
+- Time: Time de produto e desenvolvimento do jogo
+- Plataforma: Jogo blockchain play-to-earn (web)
+- Temas: Liderança, Roadmap, Priorização, Games
+
+## Resultados em números
+
+- **+74%**: de throughput do time
+- **MVP**: entregue no prazo
+- **Meta**: de captação de investimento alcançada
+
+## Contexto
+
+A Sp4ce estava criando o Boom Boogers, um jogo blockchain no modelo play-to-earn, em que o jogador ganha recompensas enquanto joga. Entrei como UX Lead com três frentes: estruturar e gerenciar o time, definir funcionalidades e roadmap, e ajudar a empresa a captar investimento.
+
+## O desafio
+
+- Prioridades indefinidas: tudo parecia urgente e o time não sabia o que entregar primeiro.
+- Comunicação interna difícil entre pessoas com perfis e formas de trabalhar bem diferentes.
+- Necessidade de investimento: o produto precisava mostrar valor rápido para convencer investidores.
+
+## O que eu fiz
+
+- Mapeei os perfis do time (mais racionais ou emocionais, mais focados em processo ou mais criativos, mais otimistas ou mais críticos) e usei esse mapa para distribuir papéis e conduzir as discussões, pedindo que cada pessoa vestisse um chapéu diferente em cada momento.
+- Criei uma matriz de priorização por impacto no negócio e velocidade de entrega, que separou o backlog em prioridade, a seguir e pode esperar, e virou a base do roadmap.
+- Defini os públicos do jogo (especuladores, pró-players e fãs) para orientar funcionalidades e a narrativa para investidores.
+- Apoiei a captação com o roadmap e o material de produto usado nas conversas com investidores.
+
+## Resultados
+
+- MVP entregue no prazo.
+- Meta de captação de investimento alcançada.
+- Throughput do time 74% maior depois da nova priorização e da organização do time.
+
+Página: https://leandro-monteiro.com/cases/sp4ce.html
 
 ---
 

@@ -41,10 +41,10 @@ Figma, Miro, Maze, Hotjar, Google Analytics, Notion, Loom, Claude e outras ferra
 
 - **Víssimo** (mai/2026 a nov/2026), UX Designer Specialist (consultor): Criei skills de IA que automatizam etapas do design, um design system AI first e um fluxo design to code. [https://leandro-monteiro.com/cases/vissimo.html]
 - **Saúde iD** (2022 a nov/2023), Product Designer (UX/UI): Pesquisa, nova página de produto, chatbot e novos meios de pagamento: +32% em vendas e resposta de 2 dias úteis para 3 horas. [https://leandro-monteiro.com/cases/saude-id.html]
+- **Sp4ce Games (Boom Boogers)** (2022), UX Lead: Estruturei e gerenciei o time do Boom Boogers: roadmap, priorização por impacto e velocidade, e apoio à captação de investimento. [https://leandro-monteiro.com/cases/sp4ce.html]
 - **Ticket (Edenred), via OSBR** (2020), UX Designer: Nova arquitetura baseada no perfil do visitante: acessos orgânicos e aquisição de clientes em alta, e nota do produto de 3,1 para 4,4. [https://leandro-monteiro.com/cases/ticket.html]
 - **Duosystem** (2020 a 2021), UX/UI Designer: Fluxos de atendimento para médicos, enfermeiros e gestores, e o design system Quíron: consultas por médico de 23 para 32 por dia. [https://leandro-monteiro.com/cases/duosystem.html]
 - **Compra Certa (Whirlpool), via OSBR** (nov/2018 a 2019), UX Designer: Nova central de ajuda integrada ao e-commerce, contextual ao momento do cliente e com respostas a até 3 cliques. [https://leandro-monteiro.com/cases/compra-certa.html]
-- **Sp4ce Games (Boom Boogers)** (2022), UX Lead: Estruturei e gerenciei o time que desenvolveu um jogo blockchain: roadmap, priorização por impacto e velocidade, e apoio à captação. MVP entregue no prazo, meta de investimento atingida e throughput do time +74%.
 
 ## Formação
 
