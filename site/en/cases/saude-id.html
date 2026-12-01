@@ -142,10 +142,12 @@ footer p{margin:4px 0}
 
 /* página de case */
 .case{padding-bottom:56px}
-.case-hero{position:relative;display:grid;gap:14px;padding-block:24px 32px;padding-right:200px}
-.back{font-weight:700;text-decoration:none;font-size:15px;width:max-content}
-.case-hero h1{font-weight:500;font-size:clamp(30px,4.2vw,48px);line-height:1.15;margin:0}
-.hero-art{position:absolute;right:0;top:40px;width:180px}
+.case-hero{position:relative;display:grid;gap:14px;padding-block:28px 32px}
+.back{display:inline-flex;align-items:center;gap:8px;font-weight:600;text-decoration:underline;text-underline-offset:3px;font-size:15px;width:max-content;color:var(--fg)}
+.hand-arrow{color:var(--accent-strong)}
+.banner{position:relative;border-radius:16px;background-color:var(--card);background-image:radial-gradient(var(--dot) 1.2px,transparent 1.2px);background-size:22px 22px;border:1px solid var(--line);padding:48px 52px;min-height:320px;display:grid;align-content:center;gap:24px;padding-right:min(48%,500px);margin:28px 0 12px}
+.case-hero h1{font-weight:300;font-size:clamp(30px,4vw,46px);line-height:1.3;margin:0;color:var(--head)}
+.hero-art{position:absolute;right:28px;bottom:-34px;width:min(46%,460px);height:auto;pointer-events:none}
 .meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;margin:0 0 8px;background:var(--card-solid);border:1px solid var(--line);border-radius:16px;padding:20px 24px}
 .cs{padding-block:28px 4px}
 .cs h2{font-weight:600;font-size:clamp(22px,2.4vw,28px);margin:0 0 12px}
@@ -160,7 +162,8 @@ footer p{margin:4px 0}
 :root[data-theme="dark"] .fig .dk{display:block}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .fig .lt{display:none}:root:not([data-theme="light"]) .fig .dk{display:block}}
 .cs{max-width:760px;margin-left:auto;margin-right:auto}
-.case-hero,.case>.meta,.case>.next{max-width:900px;margin-left:auto;margin-right:auto}
+.case-hero>.label,.case-hero>.lede,.case-hero>.tags,.case>.meta,.case>.next{max-width:760px;margin-left:auto;margin-right:auto;width:100%}
+.case-hero>.label{margin-top:28px}
 .cs .fig{width:min(900px,calc(100vw - 32px));margin-left:50%;transform:translateX(-50%)}
 .fig+.fig{margin-top:12px}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px}
@@ -185,8 +188,8 @@ footer p{margin:4px 0}
   .art img{width:min(160px,50%)}
   .about{grid-template-columns:1fr;gap:28px}
   .portrait{order:-1}
-  .case-hero{padding-right:0}
-  .hero-art{position:static;width:120px;order:-1}
+  .banner{padding:28px 22px 0;padding-right:22px;min-height:0;gap:16px}
+  .hero-art{position:static;width:min(80%,340px);margin:4px auto -1px}
   .btn{width:100%}
 }
 .art.cover{background:none;border:0;padding:0}
@@ -214,12 +217,14 @@ footer p{margin:4px 0}
 </nav>
 <article class="case">
 <header class="case-hero">
-  <a class="back" href="../../en/index.html#cases">← All case studies</a>
+  <div class="banner">
+    <a class="back" href="../../en/index.html#cases"><svg class="hand-arrow" width="34" height="16" viewBox="0 0 34 16" fill="none" aria-hidden="true"><path d="M33 8.5C24 7.6 13 8.2 2.5 8.6M8.5 2.2C6.3 4.6 4.2 6.5 1.8 8.4c2.4 1.7 4.6 3.4 6.9 5.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>All case studies</a>
+    <h1>Increasing surgery sales on a health marketplace</h1>
+    <img class="hero-art" src="../../img/cases/hero-saude.webp?v=3ce59181" alt="" loading="eager" decoding="async">
+  </div>
   <span class="label">2023 · Saúde iD</span>
-  <h1>Increasing surgery sales on a health marketplace</h1>
   <p class="lede">Research, a new product page, a chatbot and new payment methods: +32% sales and response time down from 2 business days to 3 hours.</p>
   <div class="tags"><span class="tag">Healthtech</span><span class="tag">Marketplace</span><span class="tag">UX Research</span><span class="tag">Conversion</span><span class="tag">Chatbot</span></div>
-  <img class="hero-art" src="../../img/saude.png?v=34f6befc" alt="" width="200" height="200">
 </header>
 <dl class="meta"><div><dt>Company</dt><dd>Saúde iD</dd></div><div><dt>Role</dt><dd>Product Designer (UX/UI)</dd></div><div><dt>Period</dt><dd>2022 to Nov 2023</dd></div><div><dt>Team</dt><dd>Product, sales, support and engineering</dd></div><div><dt>Platform</dt><dd>Web marketplace (mobile and desktop) and customer service</dd></div></dl>
 <section class="cs" aria-label="Results in numbers"><h2>Results in numbers</h2><div class="stats"><div class="stat"><strong>+32%</strong><span>sales increase with the new product page</span></div><div class="stat"><strong>2 days → 3 h</strong><span>patient response time with chatbot and standardized replies</span></div><div class="stat"><strong>53%</strong><span>fewer purchase drop-offs</span></div><div class="stat"><strong>+37%</strong><span>delivery speed with the new payment methods</span></div></div></section>

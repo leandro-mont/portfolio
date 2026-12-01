@@ -35,6 +35,7 @@ except ImportError:
 
 SITE = PT.SITE
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+HERO = {"ticket": "hero-ticket.webp", "saude-id": "hero-saude.webp", "duosystem": "hero-duo.webp", "compra-certa": "hero-compra.webp", "vissimo": "hero-vissimo.webp"}
 LOGO = open(os.path.join(ROOT, "img", "brand", "logo.svg"), encoding="utf-8").read().replace('width="40" height="53"', 'width="27" height="36"')
 OUT = os.path.join(ROOT, "site")
 PREV = os.path.join(ROOT, "preview")
@@ -283,12 +284,14 @@ def case_page(lang, k):
     nxt = CASES[(CASES.index(k) + 1) % len(CASES)]
     body = f'''<article class="case">
 <header class="case-hero">
-  <a class="back" href="{c.home}index.html#cases">{s['back']}</a>
+  <div class="banner">
+    <a class="back" href="{c.home}index.html#cases"><svg class="hand-arrow" width="34" height="16" viewBox="0 0 34 16" fill="none" aria-hidden="true"><path d="M33 8.5C24 7.6 13 8.2 2.5 8.6M8.5 2.2C6.3 4.6 4.2 6.5 1.8 8.4c2.4 1.7 4.6 3.4 6.9 5.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>{s['back'].lstrip('← ').strip()}</a>
+    <h1>{e(k['title'])}</h1>
+    <img class="hero-art" src="{c.root}img/cases/{HERO.get(k['slug'], '')}" alt="" loading="eager" decoding="async">
+  </div>
   <span class="label">{e(k['year'])} · {e(k['company'])}</span>
-  <h1>{e(k['title'])}</h1>
   <p class="lede">{e(k['one_liner'])}</p>
   <div class="tags">{tags}</div>
-  <img class="hero-art" src="{c.root}img/{k['img']}" alt="" width="200" height="200">
 </header>
 <dl class="meta">{meta_html}</dl>
 <section class="cs" aria-label="{s['results']}"><h2>{s['results']}</h2><div class="stats">{stats}</div></section>
