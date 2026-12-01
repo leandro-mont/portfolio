@@ -30,7 +30,9 @@ aside section{margin-bottom:22px;break-inside:avoid} aside p{font-size:20px;line
 .chip.more{background:#e2dfe6}
 .lang{font-size:20px;line-height:34px} .lang b{font-weight:500;color:#2c2c2c}
 .title{display:flex;align-items:center;gap:16px;margin:0 0 18px} .title svg{width:44px;height:44px;color:#494949} .title h2{margin:0;font-size:40px;line-height:50px}
-.tl{border-left:2px solid #ececee;margin-left:19px;padding-left:40px;padding-bottom:8px}
+.tl{margin-left:19px;padding-left:42px}
+.job:after{content:"";position:absolute;left:-42px;top:30px;bottom:-26px;width:2px;background:#ececee}
+.job:last-child:after{display:none}
 .job{position:relative;margin-bottom:26px;break-inside:avoid-page}
 .job:before{content:"";position:absolute;left:-54px;top:4px;width:26px;height:26px;border-radius:50%;background:#e3dcec}
 .job h3{font-size:20px;line-height:34px;margin:0 0 6px;font-weight:500;color:#2c2c2c}
