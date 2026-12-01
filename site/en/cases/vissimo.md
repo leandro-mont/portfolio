@@ -15,7 +15,7 @@
 - **1 design system**: for 3 brands (Víssimo, Grand Cru and Evino) with light and dark themes and accessibility (WCAG AA) built in from the start
 - **9 plugins**: I built for the internal AI skills marketplace: design system, product analysis, benchmarking and product knowledge
 - **10 analyses**: of usage and heuristics done with AI in one month, across Evino and Grand Cru sites and apps
-- **46 components**: in React generated from Figma, ready for the web and for Lovable
+- **46 components**: production-ready React components, generated straight from Figma, covering 3 brands
 
 ## Context
 
@@ -41,7 +41,7 @@ Much of the team's time went into repetitive work: consolidating test findings, 
 
 ## Results
 
-- One design system for 3 brands and 2 themes, with 46 React components generated from Figma.
+- One design system for 3 brands and 2 themes, with 46 production-ready React components generated straight from Figma.
 - 9 AI plugins built for the internal skills marketplace.
 - 10 usage and heuristic analyses in November 2026, covering Evino and Grand Cru sites, apps and wine clubs.
 
