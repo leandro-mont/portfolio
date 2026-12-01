@@ -1,0 +1,319 @@
+# Leandro Monteiro: UX Designer Specialist
+
+> UX Designer Specialist with 7+ years in digital product, focused on healthtech, design systems and user research. Worked on a health marketplace, telemedicine, employee benefits, e-commerce and games. Since 2026 he applies AI to the design process: AI skills that automate tasks, AI-assisted usability analysis, an AI-first design system and design-to-code workflows.
+
+- Location: São Paulo, Brazil
+- Work model: 100% remote (Brazil and abroad)
+- Languages: Portuguese (native), English [CONFIRM level]
+- E-mail: [CONFIRM e-mail]
+- LinkedIn: https://www.linkedin.com/in/leandro-monteiro/
+- Portfolio: https://leandro-monteiro.com/en/
+- Open to: UX Designer Specialist, Senior Product Designer or UX Lead roles, remote, full-time or contractor, Brazil or abroad.
+
+## Skills
+
+- UX Research (interviews, usability testing, shadowing, card sorting)
+- Product Design and UI Design
+- Design Systems (creation and maintenance)
+- Information architecture
+- Interactive prototyping
+- Product analytics (Hotjar, Google Analytics)
+- AI applied to design (skills, agents, design to code)
+- Workshop facilitation and stakeholder alignment
+- Product team leadership (UX Lead)
+
+## Tools
+
+Figma, Miro, Maze, Hotjar, Google Analytics, Notion, Loom, Claude and other AI tools
+
+## Featured experience (case studies)
+
+- **Víssimo** (May 2026 to Nov 2026), UX Designer Specialist (consultant): I built AI skills that automate design steps, an AI-first design system and a design-to-code workflow. [https://leandro-monteiro.com/en/cases/vissimo.html]
+- **Saúde iD** (2022 to 2023), Product Designer (UX/UI): Research, a new product page, a chatbot and new payment methods: +32% sales and response time down from 2 business days to 3 hours. [https://leandro-monteiro.com/en/cases/saude-id.html]
+- **Ticket (Edenred), through OSBR** (2020), UX Designer: A new architecture based on who is visiting: organic traffic and customer acquisition up, and product rating from 3.1 to 4.4. [https://leandro-monteiro.com/en/cases/ticket.html]
+- **Duosystem** (2020 to 2021), UX/UI Designer: Care flows for doctors, nurses and managers, and the Quíron design system: consultations per doctor up from 23 to 32 a day. [https://leandro-monteiro.com/en/cases/duosystem.html]
+- **Compra Certa (Whirlpool), through OSBR** (Nov 2018 to 2019 [CONFIRM]), UX Designer: A new help center inside the e-commerce, aware of the customer's moment, with every answer within 3 clicks. [https://leandro-monteiro.com/en/cases/compra-certa.html]
+- **Sp4ce Games (Boom Boogers)** (2022), UX Lead: I structured and managed the team that built a blockchain game: roadmap, prioritization by impact and speed, and support for fundraising. MVP delivered on schedule, investment goal reached and team throughput +74%.
+
+## Education
+
+- BA in Digital Design, Anhembi Morumbi University (2013–2016)
+- UX Design program, Mergo (2017)
+- Technical degree in Design and Visual Communication, ETEC (2011–2012)
+
+---
+
+# AI in the design workflow, from usability analysis to code
+
+> I built AI skills that automate design steps, an AI-first design system and a design-to-code workflow.
+
+- Author: Leandro Monteiro, UX Designer Specialist
+- Company: Víssimo
+- Role: UX Designer Specialist (consultant)
+- Period: May 2026 to Nov 2026
+- Team: [CONFIRM team size]
+- Platform: [CONFIRM product/platform]
+- Topics: AI applied to design, AI-first design system, Design to code, Automation
+
+## Results in numbers
+
+- **[CONFIRM]**: time saved per usability analysis
+- **[CONFIRM]**: less time from design handoff to code
+
+## Context
+
+- At Víssimo I worked as a UX consultant with one clear goal: use AI so the design team could ship faster without losing quality or its research foundation.
+- [CONFIRM: what Víssimo does and which product the team designed.]
+
+## The problem
+
+Much of the team's time went into repetitive work: consolidating test findings, documenting components and turning screens into development specs.
+
+## What I did
+
+- Created AI skills (reusable instructions for agents) that automate steps of the design work.
+- Set up AI-assisted usability analysis: sessions and feedback go through an agent that clusters issues, suggests severity and spots patterns, and I validate and prioritize.
+- Structured an AI-first design system: tokens, components and docs written so both people and agents can read and use them.
+- Designed a design-to-code workflow where an agent reads Figma and generates code aligned with the design system.
+
+## Decisions and trade-offs
+
+- AI speeds up synthesis, but decisions stay human. I kept validating findings myself to avoid wrong conclusions.
+- Documenting the design system for agents demanded stricter naming than a traditional one, and that rigor helped the people on the team too.
+
+## Results
+
+[CONFIRM: numbers such as hours saved, skills created and components documented.]
+
+## What I bring to the next team
+
+A design process that combines user research with AI automation, ready to be adapted to another product.
+
+Page: https://leandro-monteiro.com/en/cases/vissimo.html
+
+---
+
+# Increasing surgery sales on a health marketplace
+
+> Research, a new product page, a chatbot and new payment methods: +32% sales and response time down from 2 business days to 3 hours.
+
+- Author: Leandro Monteiro, UX Designer Specialist
+- Company: Saúde iD
+- Role: Product Designer (UX/UI)
+- Period: 2022 to 2023
+- Team: Product, sales, support and engineering [CONFIRM]
+- Platform: Web marketplace (mobile and desktop) and customer service
+- Topics: Healthtech, Marketplace, UX Research, Conversion, Chatbot
+- Interactive prototype: https://www.figma.com/proto/SpAaoEYLvPVuB4k8oqfmCq/
+
+## Results in numbers
+
+- **+32%**: sales increase with the new product page
+- **2 days → 3 h**: patient response time with chatbot and standardized replies
+- **53%**: fewer purchase drop-offs
+- **+37%**: delivery speed with the new payment methods
+
+## Context
+
+- Saúde iD is a health marketplace selling appointments, exams, treatments and surgeries. The project focused on surgeries: an expensive product, full of technical information, with a business model the public barely knew.
+- My role: data collection and analysis (Hotjar, Google Analytics, Notion), user research and testing (Maze, Loom), interface design and prototypes (Figma) and team workshops (Miro).
+
+## The challenge
+
+- Two business goals: grow surgery sales and improve user satisfaction with the product.
+- The obstacles: complex surgical information, bureaucracy and information overload, a high price for the target audience and an unfamiliar business model.
+
+## Learning from those who know
+
+- I started with a workshop with the team, stakeholders and a market analysis to understand the product, align the team's knowledge and find blind spots. We left with new hypotheses and the team's open questions mapped.
+- We mapped the journey: using the website, searching for options, talking to sales, health analysis, pre-surgical consultation and surgery, and recovery.
+
+## Research
+
+- I combined three sources: data analysis (sales funnel, user data, support center data and Hotjar), interviews with real users who abandoned the purchase, and assisted-navigation usability tests.
+- In the interviews we asked what made people give up, how satisfied they were at each step and what they used instead. I also shadowed the customer service team.
+
+## Validated hypotheses
+
+- Customer acquisition cost (CAC) was high because of a large number of unqualified leads.
+- A two-business-day response time was far too slow and caused many drop-offs.
+- Payment methods didn't fit an expensive service.
+- Users lacked the information they needed to decide to buy.
+
+## What we built
+
+- Product page: I reorganized the information to answer patients' questions and reduce insecurity (who can have it, contraindications, how the package purchase works, payment options). The page was validated with users before launch.
+- Chatbot and standardized service: we standardized replies, measured each step, found bottlenecks and automated what was repetitive.
+- New payment methods: Pix with a discount and paying with more than one card, plus bank slip and financing.
+
+## Results
+
+- +32% sales with the new product page.
+- Response time dropped from 2 business days to 3 hours, with 53% fewer drop-offs.
+- +37% delivery speed with the new payment methods. [CONFIRM what this metric measures]
+
+## Next steps I mapped
+
+- Improve lead quality, with SEO for organic leads.
+- Automate more of the sales funnel and expand financing options.
+- Improve load speed and invest in accessibility.
+
+Page: https://leandro-monteiro.com/en/cases/saude-id.html
+
+---
+
+# Selling more benefit cards with profile-based navigation
+
+> A new architecture based on who is visiting: organic traffic and customer acquisition up, and product rating from 3.1 to 4.4.
+
+- Author: Leandro Monteiro, UX Designer Specialist
+- Company: Ticket (Edenred), through OSBR
+- Role: UX Designer
+- Period: 2020
+- Team: [CONFIRM]
+- Platform: Marketing and sales website (mobile first)
+- Topics: Employee benefits, Information architecture, Organic conversion, Stakeholders
+- Interactive prototype: https://www.figma.com/proto/NQ5R116g1B1UaXXjT0fnhv/
+
+## Results in numbers
+
+- **+27%**: customer acquisition, 22% from organic traffic [CONFIRM]
+- **+20%**: organic traffic [CONFIRM]
+- **+32%**: CAC savings [CONFIRM]
+- **3.1 → 4.4**: average product rating
+
+## Context
+
+Ticket sells benefit cards (meal, food, health and more) to three very different audiences: companies that buy them, merchants that accept them and employees who receive them. More than 7 million users.
+
+## The challenge
+
+Lower customer acquisition cost (CAC) and increase product sales.
+
+## What we learned from stakeholders
+
+- A large product range that was hard to understand.
+- The same product spoke to several customer profiles at once, so nobody felt addressed.
+- A high abandonment rate on the website.
+
+## Decisions
+
+- Invest in organic conversion instead of relying on paid media.
+- Categorize and group products to reduce choice overload.
+- Create a profile-based navigation architecture: right at the start visitors pick company, merchant or employee, and from then on see their own menus, content and calls to action.
+
+## From wireframe to prototype
+
+I designed the wireframes and a mobile interactive prototype with the profile selection, secondary menus and product pages for each audience.
+
+## Results
+
+- Customer acquisition rose 27%, with 22% coming from organic traffic. [CONFIRM]
+- Organic traffic +20% and 32% savings on CAC. [CONFIRM]
+- Average product rating rose from 3.1 to 4.4.
+
+Page: https://leandro-monteiro.com/en/cases/ticket.html
+
+---
+
+# Making telemedicine accessible and easy during the pandemic
+
+> Care flows for doctors, nurses and managers, and the Quíron design system: consultations per doctor up from 23 to 32 a day.
+
+- Author: Leandro Monteiro, UX Designer Specialist
+- Company: Duosystem
+- Role: UX/UI Designer
+- Period: 2020 to 2021
+- Team: [CONFIRM]
+- Platform: Telemedicine web platforms (TeleMed24h, TO Saúde, Alô Médico)
+- Topics: Telemedicine, Healthtech, Design System, Public health
+
+## Results in numbers
+
+- **23 → 32**: daily consultations per doctor (+39%)
+- **+48%**: team throughput
+- **+37%**: lead time improvement [CONFIRM]
+- **7 → 9**: average product rating
+
+## Context
+
+During the covid pandemic, Duosystem had to bring telemedicine to public and private health networks, with products such as TeleMed24h, TO Saúde and Alô Médico.
+
+## The challenge
+
+- A complex product, different rules for public and private networks, care overload and sensitive patient data.
+- Four profiles with different needs: doctor, nurse, manager and patient.
+
+## What I designed
+
+- A care queue with statuses (open, assigned, finished), severity triage and care lines such as autism, hypertension, HIV and stroke.
+- A teleconsultation record: anamnesis, diagnostic hypothesis, clinical conduct, prescriptions, exams and attachments, with the patient's clinical data always visible.
+- A medical calendar with blocked periods and chat between professionals and patients.
+- Quíron, the design system that unified components across the platforms.
+
+## Decisions and trade-offs
+
+- I prioritized the doctor's speed: clinical information lives in side panels so they never lose context during the consultation.
+- One design system for several products required flexible components, but it sped up every delivery after it.
+
+## Results
+
+- Daily consultations per doctor rose from 23 to 32 (+39%), and team throughput grew 48%.
+- Team lead time improved 37%. [CONFIRM]
+- Average product rating rose from 7 to 9.
+
+Page: https://leandro-monteiro.com/en/cases/duosystem.html
+
+---
+
+# Redesigning the help center to reduce support tickets
+
+> A new help center inside the e-commerce, aware of the customer's moment, with every answer within 3 clicks.
+
+- Author: Leandro Monteiro, UX Designer Specialist
+- Company: Compra Certa (Whirlpool), through OSBR
+- Role: UX Designer
+- Period: Nov 2018 to 2019 [CONFIRM]
+- Team: UX and engineering
+- Platform: E-commerce help center (mobile and desktop)
+- Topics: E-commerce, Self-service, Information architecture, Card sorting
+
+## Results in numbers
+
+- **3 clicks**: maximum distance to any answer
+- **Top 10**: contact reasons mapped across 30k chat and e-mail tickets
+
+## Context
+
+Compra Certa's help center lived on a separate platform: customers had to log in twice to ask a question, and the tool was expensive. Moving platforms opened room to redesign it and reduce phone, chat and e-mail tickets.
+
+## Constraints
+
+- A short, non-negotiable deadline, because the old platform's contract was ending.
+- No data from the old help center (no Analytics or Hotjar).
+- No personas and no budget for testing with real users.
+
+## Discovery
+
+- With no help-center metrics, I used support data instead: chat and e-mail tickets from November 2018 to January 2019, the Black Friday peak, and the top 10 contact reasons (delivery time, cancellation, delivery issues, exchanges, order status and more).
+- We shadowed the customer service team, listening to questions and complaints next to the agents.
+- Benchmark with Saraiva and eBay (clear architecture, answers within 3 clicks) and Google Play and Rede (smart search with answers in the autocomplete).
+
+## Information architecture
+
+- I recategorized every existing question and tested the taxonomy with card sorting. Without access to real users I used people close to us: not ideal, but better than guessing.
+- Since the help center now lived inside the e-commerce, it could know the customer's moment: logged out, browsing or buying, or waiting for an order. Quick help shows the right answers for each moment.
+
+## Decisions
+
+- Mid-fidelity wireframes so engineering could start the front end early, given the deadline.
+- Validation with engineering as a process milestone, to avoid rework.
+- Fail-safe search: when nothing is found, it shows the most frequent questions for the customer's moment and the contact channels.
+- Each answer rated 1 to 5, shown as feelings from hated it to loved it, to measure content quality, which was out of scope.
+
+## Results and learnings
+
+- Help center delivered on time, using the e-commerce design system and an interactive prototype tested with users.
+- The research surfaced bigger logistics and product-information problems, which became recommendations for the business. [CONFIRM numeric results, if any]
+
+Page: https://leandro-monteiro.com/en/cases/compra-certa.html

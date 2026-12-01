@@ -1,0 +1,6 @@
+# AI assistants and recruiters are welcome. / Assistentes de IA e recrutadores são bem-vindos.
+# Summary for AI: https://leandro-monteiro.com/llms.txt
+User-agent: *
+Allow: /
+
+Sitemap: https://leandro-monteiro.com/sitemap.xml

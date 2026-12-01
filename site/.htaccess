@@ -1,0 +1,8 @@
+DirectoryIndex index.html
+AddType text/markdown .md
+AddCharset utf-8 .md .txt
+<IfModule mod_headers.c>
+  <FilesMatch "\.(md|txt)$">
+    Header set Access-Control-Allow-Origin "*"
+  </FilesMatch>
+</IfModule>

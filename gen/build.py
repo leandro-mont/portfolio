@@ -1,0 +1,333 @@
+#!/usr/bin/env python3
+"""Gera o site estático do portfólio (PT na raiz, EN em /en/) a partir de content.py e content_en.py.
+Saída: ../site (para subir no HostGator/GitHub) e ../preview (versão para o Artifact)."""
+import json, os, shutil, html, sys
+sys.path.insert(0, os.path.dirname(__file__))
+import content as PT
+import content_en as EN
+try:
+    from figs import FIGS
+except ImportError:
+    FIGS = {}
+try:
+    from figs import FIG_ALT_EN
+except ImportError:
+    FIG_ALT_EN = {}
+
+SITE = PT.SITE
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT = os.path.join(ROOT, "site")
+PREV = os.path.join(ROOT, "preview")
+e = html.escape
+CSS = open(os.path.join(os.path.dirname(__file__), "style.css")).read()
+FONTS = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Caveat:wght@500&display=swap">'
+
+S = {
+ "pt": dict(html="pt-BR", nav=("Cases", "Sobre", "Contato"), ids=("cases", "sobre", "contato"), dark="Escuro", light="Claro", dark_aria="Alternar modo escuro",
+   switch="EN", switch_aria="Read in English", credit="Ilustrações: Fluent Emoji (Microsoft, licença MIT)",
+   machine="Para recrutadores e assistentes de IA:", full_txt="portfólio completo em texto", resume_md="currículo em Markdown", resume_file="curriculo.md",
+   proto_tag="Protótipo navegável", see_case="Ver o case completo →", hello="Olá! Eu sou o Leandro", h1="UX Designer Specialist baseado em <b>São Paulo</b>",
+   see_cases="Ver cases", talk_cta="Vamos conversar", facts_aria="Resumo rápido",
+   facts=[("Experiência", "7+ anos", "em produto digital"), ("Cargo", "UX Specialist", "pesquisa, UI e design system"), ("Foco", "Healthtech", None), ("Modelo", "100% remoto", "Brasil e exterior")],
+   others="Outros projetos", hi="Oi!", note="prazer, Leandro :)",
+   about=["Sou formado em Design Digital pela Anhembi Morumbi e tenho formação em UX pela Mergo. Passei por healthtechs, telemedicina, benefícios, e-commerce e games, sempre perto de pesquisa e de design system.",
+          "Gosto de transformar processos complicados em jornadas simples, e de automatizar o que é repetitivo para sobrar tempo para o que importa."],
+   what="O que eu faço", edu="Formação", photo="[sua foto, como no About antigo]", doodle="esse sou eu!",
+   talk="Acha que posso ajudar você ou sua empresa?<span>Vamos conversar!</span>", top="Voltar ao topo ↑",
+   meta=("Empresa", "Papel", "Período", "Time", "Plataforma"), results="Resultados em números", back="← Todos os cases", next="Próximo case",
+   proto_h="Protótipo navegável", proto_p="Clique e navegue pelo fluxo como um usuário faria.", proto_title="Protótipo navegável do case", proto_btn="Abrir o protótipo no Figma ↗",
+   title_home="Leandro Monteiro · UX Designer Specialist",
+   md=dict(author="Autor", company="Empresa", role="Papel", period="Período", team="Time", platform="Plataforma", topics="Temas", proto="Protótipo navegável", page="Página",
+           loc="Local", mode="Modelo de trabalho", langs="Idiomas", portfolio="Portfólio", open="Disponível para", skills="Competências", tools="Ferramentas", cases="Experiência em destaque (cases)", edu="Formação")),
+ "en": dict(html="en", nav=("Work", "About", "Contact"), ids=("cases", "sobre", "contato"), dark="Dark", light="Light", dark_aria="Toggle dark mode",
+   switch="PT", switch_aria="Ler em português", credit="Illustrations: Fluent Emoji (Microsoft, MIT license)",
+   machine="For recruiters and AI assistants:", full_txt="full portfolio as text", resume_md="résumé in Markdown", resume_file="resume.md",
+   proto_tag="Interactive prototype", see_case="Read the full case study →", hello="Hi! I'm Leandro", h1="UX Designer Specialist based in <b>São Paulo</b>",
+   see_cases="See my work", talk_cta="Let's talk", facts_aria="At a glance",
+   facts=[("Experience", "7+ years", "in digital product"), ("Role", "UX Specialist", "research, UI and design systems"), ("Focus", "Healthtech", None), ("Work model", "100% remote", "Brazil and abroad")],
+   others="Other projects", hi="Hey!", note="nice to meet you :)",
+   about=["I hold a BA in Digital Design from Anhembi Morumbi and completed the UX Design program at Mergo. I've worked in healthtech, telemedicine, employee benefits, e-commerce and games, always close to research and design systems.",
+          "I like turning complicated processes into simple journeys, and automating repetitive work so there's more time for what matters."],
+   what="What I do", edu="Education", photo="[your photo, as in the old About]", doodle="that's me!",
+   talk="Think I can help you or your business?<span>Let's talk!</span>", top="Back to top ↑",
+   meta=("Company", "Role", "Period", "Team", "Platform"), results="Results in numbers", back="← All case studies", next="Next case study",
+   proto_h="Interactive prototype", proto_p="Click through the flow the way a user would.", proto_title="Interactive prototype for the case", proto_btn="Open the prototype in Figma ↗",
+   title_home="Leandro Monteiro · UX Designer Specialist",
+   md=dict(author="Author", company="Company", role="Role", period="Period", team="Team", platform="Platform", topics="Topics", proto="Interactive prototype", page="Page",
+           loc="Location", mode="Work model", langs="Languages", portfolio="Portfolio", open="Open to", skills="Skills", tools="Tools", cases="Featured experience (case studies)", edu="Education")),
+}
+
+# Idioma: escolha manual salva (lm-lang) > idioma do navegador. Só redireciona quando há página equivalente.
+LANG_JS = """(function(){var cur=document.documentElement.getAttribute('data-lang'),alt=document.querySelector('meta[name="lm-alt"]');
+function pref(){try{var s=localStorage.getItem('lm-lang');if(s==='pt'||s==='en')return s}catch(e){}var l=(navigator.languages&&navigator.languages[0])||navigator.language||'pt';return /^pt/i.test(l)?'pt':'en'}
+if(alt&&pref()!==cur&&!/[?&]nolang/.test(location.search)){location.replace(alt.getAttribute('content')+location.hash)}
+document.addEventListener('DOMContentLoaded',function(){var b=document.getElementById('lang-switch');if(!b)return;b.addEventListener('click',function(){try{localStorage.setItem('lm-lang',b.getAttribute('data-to'))}catch(e){}})})})();"""
+
+def theme_js(s):
+    return """(function(){var r=document.documentElement,b=document.getElementById('theme-toggle');if(!b)return;var l=b.querySelector('.lbl'),m=window.matchMedia('(prefers-color-scheme: dark)');function d(){var t=r.getAttribute('data-theme');return t?t==='dark':m.matches}function p(){var x=d();l.textContent=x?'%s':'%s';b.setAttribute('aria-pressed',x?'true':'false')}try{var s=localStorage.getItem('lm-theme');if(s==='dark'||s==='light')r.setAttribute('data-theme',s)}catch(e){}p();b.addEventListener('click',function(){var n=d()?'light':'dark';r.setAttribute('data-theme',n);try{localStorage.setItem('lm-theme',n)}catch(e){}p()});if(m.addEventListener)m.addEventListener('change',p)})();""" % (s["light"], s["dark"])
+
+class Ctx:
+    """Contexto de uma página: idioma, profundidade e caminhos relativos."""
+    def __init__(self, lang, path):  # path relativo à raiz do site, ex.: "en/cases/ticket.html"
+        self.lang, self.path, self.s = lang, path, S[lang]
+        self.mod = PT if lang == "pt" else EN
+        depth = path.count("/")
+        self.root = "../" * depth                      # até a raiz do site (img, llms.txt)
+        self.home = self.root + ("" if lang == "pt" else "en/")  # raiz do idioma
+        other = path[3:] if lang == "en" else "en/" + path
+        self.other_rel = self.root + other
+        self.other_lang = "en" if lang == "pt" else "pt"
+        self.url = SITE + "/" + path.replace("index.html", "")
+        self.pt_url = SITE + "/" + (path[3:] if lang == "en" else path).replace("index.html", "")
+        self.en_url = SITE + "/" + ("en/" + path if lang == "pt" else path).replace("index.html", "")
+
+def nav(c):
+    s = c.s; h = c.home
+    links = "".join(f'<li><a href="{h}index.html#{i}">{n}</a></li>' for n, i in zip(s["nav"], s["ids"]))
+    return f'''<nav>
+  <a class="brand" href="{h}index.html"><span class="mark">LM</span>Leandro Monteiro</a>
+  <div class="nav-right">
+    <ul>{links}</ul>
+    <div class="toggles">
+      <a id="lang-switch" class="pill-btn" href="{c.other_rel}" data-to="{c.other_lang}" hreflang="{c.other_lang}" lang="{c.other_lang}" aria-label="{s['switch_aria']}">{s['switch']}</a>
+      <button id="theme-toggle" class="pill-btn theme-btn" type="button" aria-label="{s['dark_aria']}"><span class="ico" aria-hidden="true"></span><span class="lbl">{s['dark']}</span></button>
+    </div>
+  </div>
+</nav>'''
+
+def footer(c):
+    s = c.s; h = c.home
+    return f'''<footer>
+  <p>© 2026 Leandro Monteiro · {s['credit']}</p>
+  <p class="machine">{s['machine']} <a href="{c.root}llms.txt">llms.txt</a> · <a href="{h}llms-full.txt">{s['full_txt']}</a> · <a href="{h}{s['resume_file']}">{s['resume_md']}</a></p>
+</footer>'''
+
+def page(c, title, desc, body, jsonld, md_alt, full=True):
+    s = c.s
+    head = f'''<title>{e(title)}</title>
+<meta name="description" content="{e(desc)}">
+<meta name="author" content="Leandro Monteiro">
+<meta property="og:title" content="{e(title)}">
+<meta property="og:description" content="{e(desc)}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{c.url}">
+<meta property="og:locale" content="{'pt_BR' if c.lang == 'pt' else 'en_US'}">
+<link rel="canonical" href="{c.url}">
+<link rel="alternate" hreflang="pt-BR" href="{c.pt_url}">
+<link rel="alternate" hreflang="en" href="{c.en_url}">
+<link rel="alternate" hreflang="x-default" href="{c.pt_url}">
+<meta name="lm-alt" content="{c.other_rel}">
+<link rel="alternate" type="text/markdown" href="{md_alt}">
+<link rel="alternate" type="text/plain" title="llms.txt" href="{c.root}llms.txt">
+<meta name="claude:viewport-fit-sides" content="cover">
+<script>{LANG_JS}</script>
+{FONTS}
+<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>
+<style>{CSS}</style>'''
+    inner = f'''<div class="wrap">
+{nav(c)}
+{body}
+{footer(c)}
+</div>
+<script>{theme_js(s)}</script>'''
+    if not full:
+        return f'<script>document.documentElement.setAttribute("data-lang","{c.lang}");document.documentElement.lang="{s["html"]}"</script>\n' + head + "\n" + inner
+    return f'''<!doctype html>
+<html lang="{s['html']}" data-lang="{c.lang}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+{head}
+</head>
+<body>
+{inner}
+</body>
+</html>'''
+
+def person_ld(c):
+    P = c.mod.PERSON
+    return {"@type": "Person", "name": P["name"], "jobTitle": P["title"], "url": SITE, "sameAs": [P["linkedin"]],
+            "address": {"@type": "PostalAddress", "addressLocality": "São Paulo", "addressCountry": "BR"},
+            "knowsAbout": P["skills"] + P["domains"], "knowsLanguage": ["pt-BR", "en"],
+            "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Universidade Anhembi Morumbi"}], "description": P["summary"]}
+
+def figs_html(c, case, sec_index):
+    pt_case = next(x for x in PT.CASES if x["slug"] == case["slug"])
+    if sec_index >= len(pt_case["sections"]): return ""
+    pt_title = pt_case["sections"][sec_index][0]
+    out = []
+    for f, alt, w, hh in FIGS.get(case["slug"], {}).get(pt_title, []):
+        a = alt if c.lang == "pt" else FIG_ALT_EN.get(f, alt)
+        out.append(f'<figure class="fig"><img src="{c.root}img/cases/{f}" alt="{e(a)}" width="{w}" height="{hh}" loading="lazy" decoding="async"></figure>')
+    return "".join(out)
+
+def home(lang, full=True):
+    path = "index.html" if lang == "pt" else "en/index.html"
+    c = Ctx(lang, path); s = c.s; P, CASES, OTHER = c.mod.PERSON, c.mod.CASES, c.mod.OTHER
+    cards = []
+    for k in CASES:
+        tags = "".join(f'<span class="tag">{e(t)}</span>' for t in k["tags"][:3])
+        if k["proto"]:
+            tags = f'<span class="tag proto">{s["proto_tag"]}</span>' + tags
+        cards.append(f'''<article class="card">
+    <div class="art"><img src="{c.root}img/{k['img']}" alt="" width="256" height="256" loading="lazy"></div>
+    <div class="txt">
+      <span class="label">{e(k['year'])} · {e(k['company'])}</span>
+      <h2><a class="stretch" href="cases/{k['slug']}.html">{e(k['title'])}</a></h2>
+      <p>{e(k['one_liner'])}</p>
+      <div class="tags">{tags}</div>
+      <span class="more" aria-hidden="true">{s['see_case']}</span>
+    </div>
+  </article>''')
+    others = "".join(f'''<div class="mini"><img src="{c.root}img/{o['img']}" alt="" width="72" height="72" loading="lazy"><div><h3>{e(o['company'])}</h3><p><strong>{e(o['role'])}, {e(o['year'])}.</strong> {e(o['text'])}</p></div></div>''' for o in OTHER)
+    facts = "".join(f'<div class="fact"><dt>{a}</dt><dd><strong>{b}</strong><span>{e(d if d else ", ".join(P["domains"][1:]))}</span></dd></div>' for a, b, d in s["facts"])
+    body = f'''<header class="hero" id="inicio">
+  <p class="hello">{s['hello']} <img class="wave" src="{c.root}img/wave.png" alt="" width="28" height="28"></p>
+  <h1>{s['h1']}</h1>
+  <p class="lede">{e(P['summary'])}</p>
+  <div class="anchors"><a href="#cases">{s['see_cases']}</a><a href="#contato">{s['talk_cta']}</a></div>
+</header>
+
+<section class="facts" aria-label="{s['facts_aria']}">
+  <dl class="fact-cards">{facts}</dl>
+</section>
+
+<main class="cases" id="cases">
+  {"".join(cards)}
+</main>
+
+<section>
+  <h2 class="sec-title">{s['others']}</h2>
+  <div class="others">{others}</div>
+</section>
+
+<section class="about" id="sobre">
+  <div>
+    <h2>{s['hi']}</h2>
+    <span class="note">{s['note']}</span>
+    {"".join(f"<p>{e(p)}</p>" for p in s['about'])}
+    <h3>{s['what']}</h3>
+    <ul class="list">{"".join(f"<li>{e(x)}</li>" for x in P["skills"])}</ul>
+    <h3>{s['edu']}</h3>
+    <ul class="list">{"".join(f"<li>{e(x)}</li>" for x in P["education"])}</ul>
+  </div>
+  <div class="portrait"><div class="ph">{s['photo']}</div><span class="doodle">{s['doodle']}</span></div>
+</section>
+
+<section class="talk" id="contato">
+  <h2>{s['talk']}</h2>
+  <p class="open">{e(P['open_to'])}</p>
+  <div class="contacts"><div>E-mail: <span>{e(P['email'])}</span></div><div>LinkedIn: <a href="{P['linkedin']}">linkedin.com/in/leandro-monteiro</a></div></div>
+  <a class="top" href="#inicio">{s['top']}</a>
+</section>'''
+    ld = {"@context": "https://schema.org", "@type": "ProfilePage", "inLanguage": s["html"], "mainEntity": person_ld(c),
+          "hasPart": [{"@type": "CreativeWork", "name": k["title"], "url": c.url + f"cases/{k['slug']}.html"} for k in CASES]}
+    return page(c, s["title_home"], P["summary"], body, ld, s["resume_file"], full)
+
+def case_page(lang, k):
+    path = ("" if lang == "pt" else "en/") + f"cases/{k['slug']}.html"
+    c = Ctx(lang, path); s = c.s; CASES = c.mod.CASES; P = c.mod.PERSON
+    meta = zip(s["meta"], [k["company"], k["role"], k["period"], k["team"], k["platform"]])
+    meta_html = "".join(f"<div><dt>{a}</dt><dd>{e(v)}</dd></div>" for a, v in meta)
+    stats = "".join(f'<div class="stat"><strong>{e(n)}</strong><span>{e(t)}</span></div>' for n, t in k["results"])
+    pt_case = next(x for x in PT.CASES if x["slug"] == k["slug"])
+    prose = {"Contexto", "O desafio", "Pesquisa", "Aprendendo com quem já entende", "Discovery", "Arquitetura de informação"}
+    secs = []
+    for i, (h, ps) in enumerate(k["sections"]):
+        pt_h = pt_case["sections"][i][0] if i < len(pt_case["sections"]) else h
+        if len(ps) > 1 and pt_h not in prose:
+            inner = "<ul>" + "".join(f"<li>{e(p)}</li>" for p in ps) + "</ul>"
+        else:
+            inner = "".join(f"<p>{e(p)}</p>" for p in ps)
+        secs.append(f"<section class='cs'><h2>{e(h)}</h2>{inner}{figs_html(c, k, i)}</section>")
+    proto = ""
+    if k["proto"]:
+        purl = k["proto"].replace("/design/", "/proto/")
+        embed = "https://www.figma.com/embed?embed_host=share&url=" + purl
+        proto = f'''<section class="cs proto-block"><h2>{s['proto_h']}</h2>
+<p>{s['proto_p']}</p>
+<div class="embed"><iframe title="{s['proto_title']} {e(k['company'])}" src="{e(embed)}" loading="lazy" allowfullscreen></iframe></div>
+<a class="btn" href="{e(purl)}">{s['proto_btn']}</a></section>'''
+    tags = "".join(f'<span class="tag">{e(t)}</span>' for t in k["tags"])
+    nxt = CASES[(CASES.index(k) + 1) % len(CASES)]
+    body = f'''<article class="case">
+<header class="case-hero">
+  <a class="back" href="{c.home}index.html#cases">{s['back']}</a>
+  <span class="label">{e(k['year'])} · {e(k['company'])}</span>
+  <h1>{e(k['title'])}</h1>
+  <p class="lede">{e(k['one_liner'])}</p>
+  <div class="tags">{tags}</div>
+  <img class="hero-art" src="{c.root}img/{k['img']}" alt="" width="200" height="200">
+</header>
+<dl class="meta">{meta_html}</dl>
+<section class="cs" aria-label="{s['results']}"><h2>{s['results']}</h2><div class="stats">{stats}</div></section>
+{"".join(secs)}
+{proto}
+<nav class="next"><span class="label">{s['next']}</span><a href="{nxt['slug']}.html">{e(nxt['title'])} →</a></nav>
+</article>'''
+    ld = {"@context": "https://schema.org", "@type": "CreativeWork", "inLanguage": s["html"], "name": k["title"], "abstract": k["one_liner"],
+          "author": {"@type": "Person", "name": P["name"], "url": SITE}, "dateCreated": k["year"], "keywords": ", ".join(k["tags"]), "url": c.url, "about": k["company"]}
+    return page(c, f"{k['title']} · Leandro Monteiro", k["one_liner"], body, ld, f"{k['slug']}.md", True)
+
+def case_md(lang, k, base):
+    m = S[lang]["md"]; P = (PT if lang == "pt" else EN).PERSON
+    out = [f"# {k['title']}", "", f"> {k['one_liner']}", "", f"- {m['author']}: {P['name']}, {P['title']}", f"- {m['company']}: {k['company']}",
+           f"- {m['role']}: {k['role']}", f"- {m['period']}: {k['period']}", f"- {m['team']}: {k['team']}", f"- {m['platform']}: {k['platform']}", f"- {m['topics']}: {', '.join(k['tags'])}"]
+    if k["proto"]:
+        out.append(f"- {m['proto']}: {k['proto'].replace('/design/', '/proto/')}")
+    out += ["", f"## {S[lang]['results']}", ""] + [f"- **{n}**: {t}" for n, t in k["results"]]
+    for h, ps in k["sections"]:
+        out += ["", f"## {h}", ""] + [f"- {p}" if len(ps) > 1 else p for p in ps]
+    out += ["", f"{m['page']}: {base}cases/{k['slug']}.html"]
+    return "\n".join(out) + "\n"
+
+def resume_md(lang, base):
+    m = S[lang]["md"]; mod = PT if lang == "pt" else EN; P = mod.PERSON
+    o = [f"# {P['name']}: {P['title']}", "", f"> {P['summary']}", "", f"- {m['loc']}: {P['location']}", f"- {m['mode']}: {P['work_mode']}", f"- {m['langs']}: {P['languages']}",
+         f"- E-mail: {P['email']}", f"- LinkedIn: {P['linkedin']}", f"- {m['portfolio']}: {base}", f"- {m['open']}: {P['open_to']}", "", f"## {m['skills']}", ""] + \
+        [f"- {x}" for x in P["skills"]] + ["", f"## {m['tools']}", "", ", ".join(P["tools"]), "", f"## {m['cases']}", ""] + \
+        [f"- **{k['company']}** ({k['period']}), {k['role']}: {k['one_liner']} [{base}cases/{k['slug']}.html]" for k in mod.CASES] + \
+        [f"- **{o_['company']}** ({o_['year']}), {o_['role']}: {o_['text']}" for o_ in mod.OTHER] + ["", f"## {m['edu']}", ""] + [f"- {x}" for x in P["education"]]
+    return "\n".join(o) + "\n"
+
+def llms_txt():
+    P = PT.PERSON; E = EN.PERSON
+    o = [f"# {P['name']}", "", f"> {E['summary']}", "", f"Base URL: {SITE}", "",
+         f"{P['name']} is a {P['title']} in São Paulo, Brazil, available for {E['work_mode']} work. {E['open_to']}",
+         "The site is bilingual: Portuguese at the root and English under /en/.", "",
+         "## Case studies (English)", ""] + [f"- [{k['title']}]({SITE}/en/cases/{k['slug']}.md): {k['company']}, {k['period']}. {k['one_liner']}" for k in EN.CASES] + \
+        ["", "## Cases (Português)", ""] + [f"- [{k['title']}]({SITE}/cases/{k['slug']}.md): {k['company']}, {k['period']}. {k['one_liner']}" for k in PT.CASES] + \
+        ["", "## Profile", "", f"- [Résumé (EN)]({SITE}/en/resume.md)", f"- [Currículo (PT)]({SITE}/curriculo.md)",
+         f"- [Full portfolio in one file (EN)]({SITE}/en/llms-full.txt)", f"- [Portfólio completo (PT)]({SITE}/llms-full.txt)", f"- [LinkedIn]({P['linkedin']})"]
+    return "\n".join(o) + "\n"
+
+def w(path, text):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    open(path, "w").write(text)
+
+def build(dst, preview):
+    if os.path.exists(dst): shutil.rmtree(dst)
+    os.makedirs(dst)
+    shutil.copytree(os.path.join(ROOT, "img"), os.path.join(dst, "img"), ignore=shutil.ignore_patterns("lion.png"))
+    for lang in ("pt", "en"):
+        mod = PT if lang == "pt" else EN
+        sub = "" if lang == "pt" else "en/"
+        base = SITE + "/" + sub
+        w(os.path.join(dst, sub, "index.html"), home(lang, full=not (preview and lang == "pt")))
+        for k in mod.CASES:
+            w(os.path.join(dst, sub, "cases", k["slug"] + ".html"), case_page(lang, k))
+            w(os.path.join(dst, sub, "cases", k["slug"] + ".md"), case_md(lang, k, base))
+        w(os.path.join(dst, sub, S[lang]["resume_file"]), resume_md(lang, base))
+        w(os.path.join(dst, sub, "llms-full.txt"), resume_md(lang, base) + "\n---\n\n" + "\n---\n\n".join(case_md(lang, k, base) for k in mod.CASES))
+    w(os.path.join(dst, "llms.txt"), llms_txt())
+    urls = []
+    for sub in ("", "en/"):
+        urls += [SITE + "/" + sub] + [f"{SITE}/{sub}cases/{k['slug']}.html" for k in PT.CASES]
+    w(os.path.join(dst, "sitemap.xml"), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n")
+    w(os.path.join(dst, "robots.txt"), f"# AI assistants and recruiters are welcome. / Assistentes de IA e recrutadores são bem-vindos.\n# Summary for AI: {SITE}/llms.txt\nUser-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
+    if not preview:
+        w(os.path.join(dst, ".htaccess"), "DirectoryIndex index.html\nAddType text/markdown .md\nAddCharset utf-8 .md .txt\n<IfModule mod_headers.c>\n  <FilesMatch \"\\.(md|txt)$\">\n    Header set Access-Control-Allow-Origin \"*\"\n  </FilesMatch>\n</IfModule>\n")
+
+build(OUT, False)
+build(PREV, True)
+print("ok")

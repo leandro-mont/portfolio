@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Redesigning the help center to reduce support tickets · Leandro Monteiro</title>
+<meta name="description" content="A new help center inside the e-commerce, aware of the customer&#x27;s moment, with every answer within 3 clicks.">
+<meta name="author" content="Leandro Monteiro">
+<meta property="og:title" content="Redesigning the help center to reduce support tickets · Leandro Monteiro">
+<meta property="og:description" content="A new help center inside the e-commerce, aware of the customer&#x27;s moment, with every answer within 3 clicks.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://leandro-monteiro.com/en/cases/compra-certa.html">
+<meta property="og:locale" content="en_US">
+<link rel="canonical" href="https://leandro-monteiro.com/en/cases/compra-certa.html">
+<link rel="alternate" hreflang="pt-BR" href="https://leandro-monteiro.com/cases/compra-certa.html">
+<link rel="alternate" hreflang="en" href="https://leandro-monteiro.com/en/cases/compra-certa.html">
+<link rel="alternate" hreflang="x-default" href="https://leandro-monteiro.com/cases/compra-certa.html">
+<meta name="lm-alt" content="../../cases/compra-certa.html">
+<link rel="alternate" type="text/markdown" href="compra-certa.md">
+<link rel="alternate" type="text/plain" title="llms.txt" href="../../llms.txt">
+<meta name="claude:viewport-fit-sides" content="cover">
+<script>(function(){var cur=document.documentElement.getAttribute('data-lang'),alt=document.querySelector('meta[name="lm-alt"]');
+function pref(){try{var s=localStorage.getItem('lm-lang');if(s==='pt'||s==='en')return s}catch(e){}var l=(navigator.languages&&navigator.languages[0])||navigator.language||'pt';return /^pt/i.test(l)?'pt':'en'}
+if(alt&&pref()!==cur&&!/[?&]nolang/.test(location.search)){location.replace(alt.getAttribute('content')+location.hash)}
+document.addEventListener('DOMContentLoaded',function(){var b=document.getElementById('lang-switch');if(!b)return;b.addEventListener('click',function(){try{localStorage.setItem('lm-lang',b.getAttribute('data-to'))}catch(e){}})})})();</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Caveat:wght@500&display=swap">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "inLanguage": "en", "name": "Redesigning the help center to reduce support tickets", "abstract": "A new help center inside the e-commerce, aware of the customer's moment, with every answer within 3 clicks.", "author": {"@type": "Person", "name": "Leandro Monteiro", "url": "https://leandro-monteiro.com"}, "dateCreated": "2019", "keywords": "E-commerce, Self-service, Information architecture, Card sorting", "url": "https://leandro-monteiro.com/en/cases/compra-certa.html", "about": "Compra Certa (Whirlpool), through OSBR"}</script>
+<style>/* Estilo do portfólio antigo (Figma "Site"): fundo branco pontilhado, Quicksand, lilás #827CD2, cards translúcidos */
+/* Branding: violeta profundo. Claro = branco com violeta; escuro = quase preto roxo, brilhos violeta e cards de vidro (refs do Leandro) */
+:root{
+  --bg:#ffffff; --dot:#e6e1fa; --fg:#1d1830; --muted:#5f5a73; --accent:#7c5cff; --accent-strong:#5a3fd8;
+  --card:rgba(124,92,255,.06); --card-solid:#f6f3ff; --line:#e7e2fb; --btn-fg:#ffffff; --head:#15112a;
+  --glow:rgba(124,92,255,.10); --glow2:rgba(167,139,250,.08); --fig-bg:#f6f3ff;
+  --font:"Quicksand",ui-rounded,"Nunito",system-ui,sans-serif; --hand:"Caveat","Segoe Print",cursive;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0b0815; --dot:#1c1530; --fg:#ddd8ee; --muted:#a49cbf; --accent:#8b6cff; --accent-strong:#b9a4ff;
+  --card:rgba(255,255,255,.035); --card-solid:#140f24; --line:rgba(167,139,250,.18); --btn-fg:#ffffff; --head:#ffffff;
+  --glow:rgba(124,92,255,.28); --glow2:rgba(167,139,250,.14); --fig-bg:#efeaff; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0b0815; --dot:#1c1530; --fg:#ddd8ee; --muted:#a49cbf; --accent:#8b6cff; --accent-strong:#b9a4ff;
+  --card:rgba(255,255,255,.035); --card-solid:#140f24; --line:rgba(167,139,250,.18); --btn-fg:#ffffff; --head:#ffffff;
+  --glow:rgba(124,92,255,.28); --glow2:rgba(167,139,250,.14); --fig-bg:#efeaff; color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background-color:var(--bg);background-image:radial-gradient(60rem 36rem at 15% -8rem,var(--glow),transparent 70%),radial-gradient(50rem 30rem at 95% 20rem,var(--glow2),transparent 70%),radial-gradient(var(--dot) 1.2px,transparent 1.2px);background-size:auto,auto,24px 24px;background-repeat:no-repeat,no-repeat,repeat;color:var(--fg);font:500 17px/1.65 var(--font)}
+@media (prefers-reduced-motion:no-preference){body{transition:background-color .2s,color .2s}}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+a{color:var(--accent-strong)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{text-wrap:balance;color:var(--head)}
+.card,.mini,.fact,.stat,.next,.meta{backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.card,.mini,.stat,.next{border:1px solid var(--line)}
+
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:22px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--fg);text-decoration:none}
+.mark{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--accent),#5a3fd8);box-shadow:0 0 20px -4px var(--accent);color:var(--btn-fg);display:grid;place-items:center;font-weight:700;font-size:14px}
+.nav-right{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
+nav ul a{color:var(--fg);text-decoration:none;font-weight:600}
+nav ul a:hover{color:var(--accent-strong)}
+.toggles{display:flex;gap:8px}
+.pill-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;min-width:44px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:700 14px var(--font);cursor:pointer;text-decoration:none}
+.pill-btn:hover{border-color:var(--accent);color:var(--accent-strong)}
+.theme-btn .ico{width:14px;height:14px;border-radius:50%;background:var(--fg);box-shadow:inset -5px -2px 0 0 var(--bg)}
+
+.hero{text-align:center;padding-block:56px 40px;display:grid;justify-items:center;gap:18px}
+.hero h1{font-weight:400;font-size:clamp(32px,4.6vw,56px);line-height:1.15;margin:0;max-width:20ch}
+.hero h1 b{font-weight:600;color:var(--accent-strong);text-shadow:0 0 32px var(--glow)}
+.hello{font-size:19px;margin:0;display:flex;align-items:center;gap:8px}
+.lede{color:var(--muted);max-width:62ch;margin:0}
+.anchors{display:flex;gap:24px;flex-wrap:wrap;justify-content:center;font-weight:600}
+.anchors a{color:var(--fg);text-decoration:none;border-bottom:2px solid var(--accent);padding-bottom:2px}
+
+.facts{padding-bottom:48px}
+.fact-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:0}
+.fact{position:relative;overflow:hidden;border-radius:20px;padding:22px 22px 24px;display:grid;gap:10px;align-content:start;background:var(--card-solid);border:1px solid var(--line);transition:transform .2s}
+.fact::after{content:"";position:absolute;right:-28px;top:-28px;width:96px;height:96px;border-radius:50%;background:var(--accent);opacity:.14}
+.fact:first-child{background:linear-gradient(135deg,var(--accent),#5a3fd8);border-color:transparent;box-shadow:0 12px 40px -12px var(--accent)}
+.fact:first-child dt,.fact:first-child dd strong,.fact:first-child dd span{color:var(--btn-fg)}
+.fact:first-child::after{background:var(--btn-fg);opacity:.18}
+.fact:hover{transform:translateY(-3px)}
+@media (prefers-reduced-motion:reduce){.fact,.fact:hover{transition:none;transform:none}}
+.fact dt{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.fact dd{margin:0;display:grid;gap:4px}
+.fact strong{font-size:clamp(24px,2.4vw,30px);line-height:1.1;font-weight:700;color:var(--accent-strong)}
+.fact span{font-size:15px;color:var(--muted);line-height:1.4}
+.meta dt{font-size:13px;font-weight:700;color:var(--muted);letter-spacing:.04em;text-transform:uppercase}
+.facts dd,.meta dd{margin:2px 0 0;font-weight:600}
+
+.cases{display:grid;gap:28px;padding-block:8px 72px}
+.card{position:relative;background:var(--card);border-radius:16px;padding:40px 48px;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;transition:transform .2s}
+.card:hover{transform:translateY(-2px)}
+@media (prefers-reduced-motion:reduce){.card,.card:hover{transition:none;transform:none}}
+.card:nth-child(even) .art{order:2}
+.art{display:grid;place-items:center;min-width:0}
+.art img{width:min(260px,70%)}
+.txt{display:grid;gap:12px;min-width:0}
+.label{font-size:14px;font-weight:700;color:var(--muted);letter-spacing:.02em}
+.card h2{font-weight:500;font-size:clamp(24px,2.4vw,32px);line-height:1.25;margin:0}
+.card h2 a{color:var(--head);text-decoration:none}
+.stretch::after{content:"";position:absolute;inset:0;border-radius:16px}
+.card p{margin:0;color:var(--muted);max-width:52ch}
+.tags{display:flex;gap:8px;flex-wrap:wrap}
+.tag{font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--bg);border:1px solid var(--line)}
+.tag.proto{border-color:var(--accent);color:var(--accent-strong)}
+.more{font-weight:700;color:var(--accent-strong)}
+
+.sec-title{font-weight:500;font-size:clamp(24px,2.6vw,32px);margin:0 0 20px;text-align:center}
+.others{display:grid;grid-template-columns:1fr;gap:20px;padding-bottom:72px;max-width:820px;margin:0 auto}
+.mini{background:var(--card);border-radius:16px;padding:24px;display:flex;gap:18px;align-items:center}
+.mini img{width:72px;flex:none}
+.mini div{min-width:0}
+.mini h3{margin:0;font-weight:600;font-size:19px}
+.mini p{margin:4px 0 0;color:var(--muted);font-size:15px}
+
+.about{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding-block:56px 72px;border-top:1px solid var(--line)}
+.about h2{font-weight:500;font-size:clamp(28px,3vw,40px);margin:0 0 6px}
+.about h3{font-weight:600;font-size:18px;margin:20px 0 6px}
+.note{font-family:var(--hand);font-size:24px;color:var(--accent-strong);margin:0 0 16px;transform:rotate(-2deg);display:inline-block}
+.about p{margin:0 0 12px;max-width:56ch}
+.list{margin:0;padding-left:20px;color:var(--muted)}
+.portrait{position:relative;display:grid;place-items:center}
+.portrait .ph{width:min(300px,80%);aspect-ratio:1;border-radius:50%;background:var(--card);border:2px dashed var(--accent);display:grid;place-items:center;text-align:center;color:var(--muted);font-size:14px;padding:24px}
+.portrait .doodle{position:absolute;right:4%;top:6%;font-family:var(--hand);font-size:22px;color:var(--accent-strong);transform:rotate(8deg)}
+
+.talk{text-align:center;padding-block:56px 40px;display:grid;gap:16px;justify-items:center;border-top:1px solid var(--line)}
+.talk h2{font-weight:400;font-size:clamp(26px,3vw,38px);margin:0;line-height:1.3}
+.talk h2 span{display:block;color:var(--accent-strong);font-weight:600}
+.open{color:var(--muted);margin:0;max-width:60ch}
+.contacts{display:flex;gap:16px 32px;flex-wrap:wrap;justify-content:center;font-weight:600}
+.contacts span{user-select:all}
+.top{font-weight:700;color:var(--muted);text-decoration:none;font-size:14px}
+footer{padding-block:24px 32px;text-align:center;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+footer p{margin:4px 0}
+
+/* página de case */
+.case{max-width:860px;margin:0 auto;padding-bottom:56px}
+.case-hero{position:relative;display:grid;gap:14px;padding-block:24px 32px;padding-right:200px}
+.back{font-weight:700;text-decoration:none;font-size:15px;width:max-content}
+.case-hero h1{font-weight:500;font-size:clamp(30px,4.2vw,48px);line-height:1.15;margin:0}
+.hero-art{position:absolute;right:0;top:40px;width:180px}
+.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;margin:0 0 8px;background:var(--card-solid);border:1px solid var(--line);border-radius:16px;padding:20px 24px}
+.cs{padding-block:28px 4px}
+.cs h2{font-weight:600;font-size:clamp(22px,2.4vw,28px);margin:0 0 12px}
+.cs p{margin:0 0 12px;max-width:68ch}
+.cs ul{margin:0;padding-left:22px;max-width:68ch}
+.cs li+li{margin-top:8px}
+.fig{margin:20px 0 8px;padding:clamp(12px,3vw,28px);border-radius:16px;background:var(--fig-bg);border:1px solid var(--line)}
+.fig img{display:block;width:100%;max-width:680px;height:auto;margin:0 auto}
+.fig+.fig{margin-top:12px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px}
+.stat{background:var(--card);border-radius:14px;padding:18px;display:grid;gap:4px}
+.stat strong{font-size:30px;font-weight:700;color:var(--accent-strong);line-height:1.1;font-variant-numeric:tabular-nums}
+.stat span{color:var(--muted);font-size:15px}
+.embed{position:relative;aspect-ratio:9/16;max-height:80vh;max-width:100%;margin:8px auto 16px;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--card-solid)}
+.embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.btn{box-shadow:0 8px 28px -10px var(--accent);display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 18px;border-radius:999px;background:var(--accent);color:var(--btn-fg);font-weight:700;text-decoration:none}
+.next{display:grid;gap:6px;margin-top:40px;padding:24px;border-radius:16px;background:var(--card)}
+.next a{font-weight:600;font-size:20px;text-decoration:none}
+
+@media (max-width:760px){
+  nav{padding-block:14px}
+  nav ul{gap:16px}
+  nav ul a{display:inline-block;padding-block:8px}
+  .hero{padding-block:32px 32px}
+  .fact-cards{grid-template-columns:1fr 1fr;gap:12px}
+  .fact{padding:18px}
+  .card{grid-template-columns:1fr;padding:28px 22px;gap:18px}
+  .card:nth-child(even) .art{order:0}
+  .art img{width:min(160px,50%)}
+  .about{grid-template-columns:1fr;gap:28px}
+  .portrait{order:-1}
+  .case-hero{padding-right:0}
+  .hero-art{position:static;width:120px;order:-1}
+  .btn{width:100%}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+  <a class="brand" href="../../en/index.html"><span class="mark">LM</span>Leandro Monteiro</a>
+  <div class="nav-right">
+    <ul><li><a href="../../en/index.html#cases">Work</a></li><li><a href="../../en/index.html#sobre">About</a></li><li><a href="../../en/index.html#contato">Contact</a></li></ul>
+    <div class="toggles">
+      <a id="lang-switch" class="pill-btn" href="../../cases/compra-certa.html" data-to="pt" hreflang="pt" lang="pt" aria-label="Ler em português">PT</a>
+      <button id="theme-toggle" class="pill-btn theme-btn" type="button" aria-label="Toggle dark mode"><span class="ico" aria-hidden="true"></span><span class="lbl">Dark</span></button>
+    </div>
+  </div>
+</nav>
+<article class="case">
+<header class="case-hero">
+  <a class="back" href="../../en/index.html#cases">← All case studies</a>
+  <span class="label">2019 · Compra Certa (Whirlpool), through OSBR</span>
+  <h1>Redesigning the help center to reduce support tickets</h1>
+  <p class="lede">A new help center inside the e-commerce, aware of the customer&#x27;s moment, with every answer within 3 clicks.</p>
+  <div class="tags"><span class="tag">E-commerce</span><span class="tag">Self-service</span><span class="tag">Information architecture</span><span class="tag">Card sorting</span></div>
+  <img class="hero-art" src="../../img/compra.png" alt="" width="200" height="200">
+</header>
+<dl class="meta"><div><dt>Company</dt><dd>Compra Certa (Whirlpool), through OSBR</dd></div><div><dt>Role</dt><dd>UX Designer</dd></div><div><dt>Period</dt><dd>Nov 2018 to 2019 [CONFIRM]</dd></div><div><dt>Team</dt><dd>UX and engineering</dd></div><div><dt>Platform</dt><dd>E-commerce help center (mobile and desktop)</dd></div></dl>
+<section class="cs" aria-label="Results in numbers"><h2>Results in numbers</h2><div class="stats"><div class="stat"><strong>3 clicks</strong><span>maximum distance to any answer</span></div><div class="stat"><strong>Top 10</strong><span>contact reasons mapped across 30k chat and e-mail tickets</span></div></div></section>
+<section class='cs'><h2>Context</h2><p>Compra Certa&#x27;s help center lived on a separate platform: customers had to log in twice to ask a question, and the tool was expensive. Moving platforms opened room to redesign it and reduce phone, chat and e-mail tickets.</p></section><section class='cs'><h2>Constraints</h2><ul><li>A short, non-negotiable deadline, because the old platform&#x27;s contract was ending.</li><li>No data from the old help center (no Analytics or Hotjar).</li><li>No personas and no budget for testing with real users.</li></ul></section><section class='cs'><h2>Discovery</h2><p>With no help-center metrics, I used support data instead: chat and e-mail tickets from November 2018 to January 2019, the Black Friday peak, and the top 10 contact reasons (delivery time, cancellation, delivery issues, exchanges, order status and more).</p><p>We shadowed the customer service team, listening to questions and complaints next to the agents.</p><p>Benchmark with Saraiva and eBay (clear architecture, answers within 3 clicks) and Google Play and Rede (smart search with answers in the autocomplete).</p></section><section class='cs'><h2>Information architecture</h2><p>I recategorized every existing question and tested the taxonomy with card sorting. Without access to real users I used people close to us: not ideal, but better than guessing.</p><p>Since the help center now lived inside the e-commerce, it could know the customer&#x27;s moment: logged out, browsing or buying, or waiting for an order. Quick help shows the right answers for each moment.</p></section><section class='cs'><h2>Decisions</h2><ul><li>Mid-fidelity wireframes so engineering could start the front end early, given the deadline.</li><li>Validation with engineering as a process milestone, to avoid rework.</li><li>Fail-safe search: when nothing is found, it shows the most frequent questions for the customer&#x27;s moment and the contact channels.</li><li>Each answer rated 1 to 5, shown as feelings from hated it to loved it, to measure content quality, which was out of scope.</li></ul></section><section class='cs'><h2>Results and learnings</h2><ul><li>Help center delivered on time, using the e-commerce design system and an interactive prototype tested with users.</li><li>The research surfaced bigger logistics and product-information problems, which became recommendations for the business. [CONFIRM numeric results, if any]</li></ul></section>
+
+<nav class="next"><span class="label">Next case study</span><a href="vissimo.html">AI in the design workflow, from usability analysis to code →</a></nav>
+</article>
+<footer>
+  <p>© 2026 Leandro Monteiro · Illustrations: Fluent Emoji (Microsoft, MIT license)</p>
+  <p class="machine">For recruiters and AI assistants: <a href="../../llms.txt">llms.txt</a> · <a href="../../en/llms-full.txt">full portfolio as text</a> · <a href="../../en/resume.md">résumé in Markdown</a></p>
+</footer>
+</div>
+<script>(function(){var r=document.documentElement,b=document.getElementById('theme-toggle');if(!b)return;var l=b.querySelector('.lbl'),m=window.matchMedia('(prefers-color-scheme: dark)');function d(){var t=r.getAttribute('data-theme');return t?t==='dark':m.matches}function p(){var x=d();l.textContent=x?'Light':'Dark';b.setAttribute('aria-pressed',x?'true':'false')}try{var s=localStorage.getItem('lm-theme');if(s==='dark'||s==='light')r.setAttribute('data-theme',s)}catch(e){}p();b.addEventListener('click',function(){var n=d()?'light':'dark';r.setAttribute('data-theme',n);try{localStorage.setItem('lm-theme',n)}catch(e){}p()});if(m.addEventListener)m.addEventListener('change',p)})();</script>
+</body>
+</html>
