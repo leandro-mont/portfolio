@@ -162,6 +162,7 @@ footer p{margin:4px 0}
 .hero-info{display:grid;gap:12px;position:relative;z-index:1}.hero-info .lede{margin:0;font-size:17px}.hero-info .tags{margin:4px 0 0}
 .cs .fig{width:min(900px,calc(100vw - 32px));margin-left:50%;transform:translateX(-50%)}
 .fig+.fig{margin-top:12px}
+.cs .fig.sm{width:min(680px,calc(100vw - 32px))}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));grid-auto-rows:auto auto;gap:14px}
 .stat{background:var(--card);border-radius:14px;padding:20px;display:grid;grid-row:span 2;grid-template-rows:subgrid;row-gap:10px;align-content:start;min-width:0}
 .stat strong{font-size:clamp(24px,2.4vw,30px);overflow-wrap:break-word;hyphens:auto;font-weight:700;color:var(--accent-strong);line-height:1.1;font-variant-numeric:tabular-nums}
