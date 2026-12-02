@@ -2,6 +2,24 @@
 # Arquivos em ../img/cases/. Chave: slug do case -> título da seção (igual ao de content.py) -> lista de (arquivo, alt, largura, altura).
 # Seção que não existir mais em content.py é ignorada sem erro.
 FIGS = {
+ "vissimo": {
+  "Contexto": [
+   ("vissimo-frentes.webp", "Víssimo: Grand Cru, Evino e apps e sistemas, com UX e IA para o time entregar mais rápido", 1360, 861),
+  ],
+  "O problema": [
+   ("vissimo-problema.webp", "Tarefas repetitivas: consolidar achados de testes, documentar componentes e traduzir telas em specs", 1388, 520),
+  ],
+  "O que eu fiz": [
+   ("vissimo-design-system.webp", "Um design system para 3 marcas e 2 temas, com tokens em 4 camadas: primitivos, marca, tema e dimensão", 1360, 840, 0),
+   ("vissimo-design-to-code.webp", "Design to code: do Figma a um script, depois CSS, Tailwind e React, e os projetos no Lovable", 1422, 696, 2),
+   ("vissimo-analises.webp", "Análises com IA cruzando Clarity, Analytics e voz do cliente, com fonte, período e amostra", 1360, 600, 4),
+  ],
+  "Resultados": [
+   ("vissimo-res-ds.webp", "3 marcas, 2 temas e 46 componentes React", 1360, 648, 0),
+   ("vissimo-res-skills.webp", "9 skills: plugins de IA no marketplace interno", 1360, 648, 1),
+   ("vissimo-res-analises.webp", "Cada análise caiu de 2 dias para 3 horas, cerca de 60 horas economizadas no mês", 1360, 648, 2),
+  ],
+ },
  "ticket": {
   "Contexto": [("ticket-publicos.webp", "Os três públicos da Ticket: empresas, estabelecimentos comerciais e usuários do benefício", 1249, 481)],
   "O desafio": [("ticket-objetivos.webp", "Home mobile com entrada por perfil e os dois objetivos: diminuir o CAC e aumentar a venda dos produtos", 1251, 981)],
@@ -82,6 +100,14 @@ FIGS = {
 
 # Textos alternativos em inglês (usados na versão /en/).
 FIG_ALT_EN = {
+ "vissimo-frentes.webp": "Víssimo: Grand Cru, Evino and apps and systems, with UX and AI so the team ships faster",
+ "vissimo-problema.webp": "Repetitive work: consolidating test findings, documenting components and turning screens into specs",
+ "vissimo-design-system.webp": "One design system for 3 brands and 2 themes, with tokens in 4 layers: primitives, brand, theme and dimension",
+ "vissimo-design-to-code.webp": "Design to code: from Figma to a script, then CSS, Tailwind and React, and the Lovable projects",
+ "vissimo-analises.webp": "AI analyses combining Clarity, Analytics and voice of the customer, with source, period and sample",
+ "vissimo-res-ds.webp": "3 brands, 2 themes and 46 React components",
+ "vissimo-res-skills.webp": "9 skills: AI plugins in the internal marketplace",
+ "vissimo-res-analises.webp": "Each analysis went from 2 days to 3 hours, about 60 hours saved per month",
  "sp4ce-frentes.webp": "Leandro as Boom Boogers' UX Lead and his three fronts: structure and manage the team, define features and roadmap, facilitate investment acquisition",
  "sp4ce-desafios.webp": "The three challenges: undefined priorities, internal communication and the need for investment",
  "sp4ce-chapeus.webp": "Wearing the hat of the positive, creative, emotional, rational, negative and process-oriented",
@@ -140,6 +166,7 @@ COVERS = {
 
 
 # Ilustrações que ficam no tamanho natural do Figma (680px) em vez de ocupar a largura toda.
-SMALL_FIGS = {"ticket-decisoes.webp", "ticket-res-aquisicao.webp", "ticket-res-organico.webp", "ticket-res-avaliacao.webp",
+SMALL_FIGS = {"vissimo-frentes.webp", "vissimo-problema.webp", "vissimo-design-system.webp", "vissimo-design-to-code.webp", "vissimo-analises.webp", "vissimo-res-ds.webp", "vissimo-res-skills.webp", "vissimo-res-analises.webp",
+              "ticket-decisoes.webp", "ticket-res-aquisicao.webp", "ticket-res-organico.webp", "ticket-res-avaliacao.webp",
               "sp4ce-frentes.webp", "sp4ce-desafios.webp", "sp4ce-chapeus.webp", "sp4ce-matriz.webp", "sp4ce-publicos.webp",
               "sp4ce-captacao.webp", "sp4ce-throughput.webp", "sp4ce-mvp.webp"}
