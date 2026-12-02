@@ -29,6 +29,10 @@ except ImportError:
     FIGS = {}
     COVERS = {}
 try:
+    from figs import SMALL_FIGS
+except ImportError:
+    SMALL_FIGS = set()
+try:
     from figs import FIG_ALT_EN
 except ImportError:
     FIG_ALT_EN = {}
@@ -205,23 +209,39 @@ def person_ld(c):
             "knowsAbout": P["skills"] + P["domains"], "knowsLanguage": ["pt-BR", "en"],
             "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Universidade Anhembi Morumbi"}], "description": P["summary"]}
 
-def figs_html(c, case, sec_index):
-    pt_case = next(x for x in PT.CASES if x["slug"] == case["slug"])
-    if sec_index >= len(pt_case["sections"]): return ""
-    pt_title = pt_case["sections"][sec_index][0]
-    out = []
-    for f, alt, w, hh in FIGS.get(case["slug"], {}).get(pt_title, []):
-        a = alt if c.lang == "pt" else FIG_ALT_EN.get(f, alt)
-        dk = f.replace(".webp", "-dark.webp")
-        if os.path.exists(os.path.join(ROOT, "img", "cases", dk)):
-            out.append(f'<figure class="fig"><img class="lt" src="{c.root}img/cases/{f}" alt="{e(a)}" width="{w}" height="{hh}" loading="lazy" decoding="async"><img class="dk" src="{c.root}img/cases/{dk}" alt="{e(a)}" width="{w}" height="{hh}" loading="lazy" decoding="async"></figure>')
-        else:
-            out.append(f'<figure class="fig"><img src="{c.root}img/cases/{f}" alt="{e(a)}" width="{w}" height="{hh}" loading="lazy" decoding="async"></figure>')
+def _fig_one(c, f, alt, w, hh):
+    cls = "fig sm" if f in SMALL_FIGS else "fig"
+    a = alt if c.lang == "pt" else FIG_ALT_EN.get(f, alt)
+    if c.lang != "pt" and os.path.exists(os.path.join(ROOT, "img", "cases", f.replace(".webp", "-en.webp"))):
+        f = f.replace(".webp", "-en.webp")
+    dk = f.replace(".webp", "-dark.webp")
+    if os.path.exists(os.path.join(ROOT, "img", "cases", dk)):
+        return f'<figure class="{cls}"><img class="lt" src="{c.root}img/cases/{f}" alt="{e(a)}" width="{w}" height="{hh}" loading="lazy" decoding="async"><img class="dk" src="{c.root}img/cases/{dk}" alt="{e(a)}" width="{w}" height="{hh}" loading="lazy" decoding="async"></figure>'
+    return f'<figure class="{cls}"><img src="{c.root}img/cases/{f}" alt="{e(a)}" width="{w}" height="{hh}" loading="lazy" decoding="async"></figure>'
+
+def _fig_group(c, items):
+    out = [_fig_one(c, *x[:4]) for x in items]
     if len(out) > 1:
         lbl = "Imagens" if c.lang == "pt" else "Images"
         return (f'<div class="carousel" role="region" aria-roledescription="carousel" aria-label="{lbl}"><div class="track" tabindex="0">' + "".join(out) +
                 '</div><div class="cnav"><button class="cp" type="button" aria-label="' + ("Anterior" if c.lang == "pt" else "Previous") + '">‹</button><div class="cdots" aria-hidden="true"></div><button class="cn" type="button" aria-label="' + ("Próxima" if c.lang == "pt" else "Next") + '">›</button></div></div>')
     return "".join(out)
+
+def sec_figs(case, sec_index):
+    """Figuras da seção: (por_paragrafo {indice: [itens]}, fim [itens]). Itens com 5º campo vão logo depois daquele parágrafo;
+    vários itens no mesmo ponto viram carrossel (usar só para layouts e prints de telas)."""
+    pt_case = next(x for x in PT.CASES if x["slug"] == case["slug"])
+    if sec_index >= len(pt_case["sections"]): return {}, []
+    items = FIGS.get(case["slug"], {}).get(pt_case["sections"][sec_index][0], [])
+    after, end = {}, []
+    for x in items:
+        if len(x) > 4: after.setdefault(x[4], []).append(x)
+        else: end.append(x)
+    return after, end
+
+def figs_html(c, case, sec_index):
+    after, end = sec_figs(case, sec_index)
+    return "".join(_fig_group(c, after[k]) for k in sorted(after)) + _fig_group(c, end)
 
 def cv_ver(lang, name):
     import hashlib
@@ -330,11 +350,15 @@ def case_page(lang, k):
     secs = []
     for i, (h, ps) in enumerate(k["sections"]):
         pt_h = pt_case["sections"][i][0] if i < len(pt_case["sections"]) else h
-        if len(ps) > 1 and pt_h not in prose:
+        after, end = sec_figs(k, i)
+        if after:
+            inner = "".join(f"<p>{e(p)}</p>" + (_fig_group(c, after[j]) if j in after else "") for j, p in enumerate(ps))
+            inner += "".join(_fig_group(c, after[j]) for j in sorted(after) if j >= len(ps))
+        elif len(ps) > 1 and pt_h not in prose:
             inner = "<ul>" + "".join(f"<li>{e(p)}</li>" for p in ps) + "</ul>"
         else:
             inner = "".join(f"<p>{e(p)}</p>" for p in ps)
-        secs.append(f"<section class='cs'><h2>{e(h)}</h2>{inner}{figs_html(c, k, i)}</section>")
+        secs.append(f"<section class='cs'><h2>{e(h)}</h2>{inner}{_fig_group(c, end)}</section>")
     proto = ""
     if k["proto"]:
         purl = k["proto"].replace("/design/", "/proto/")
