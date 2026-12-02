@@ -147,7 +147,7 @@ def footer(c):
   <p class="machine">{s['machine']} <a href="{c.root}llms.txt">llms.txt</a> · <a href="{h}llms-full.txt">{s['full_txt']}</a> · <a href="{h}{s['resume_file']}">{s['resume_md']}</a></p>
 </footer>'''
 
-def page(c, title, desc, body, jsonld, md_alt, full=True):
+def page(c, title, desc, body, jsonld, md_alt, full=True, og="og-leandro-v2.jpg"):
     s = c.s
     head = f'''<title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
@@ -156,7 +156,7 @@ def page(c, title, desc, body, jsonld, md_alt, full=True):
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{c.url}">
-<meta property="og:image" content="{SITE}/img/og-leandro-v2.jpg">
+<meta property="og:image" content="{SITE}/img/{og}">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:locale" content="{'pt_BR' if c.lang == 'pt' else 'en_US'}">
@@ -366,7 +366,7 @@ def case_page(lang, k):
 </article>'''
     ld = {"@context": "https://schema.org", "@type": "CreativeWork", "inLanguage": s["html"], "name": k["title"], "abstract": k["one_liner"],
           "author": {"@type": "Person", "name": P["name"], "url": SITE}, "dateCreated": k["year"], "keywords": ", ".join(k["tags"]), "url": c.url, "about": k["company"]}
-    return page(c, f"{k['title']} · Leandro Monteiro", k["one_liner"], body, ld, f"{k['slug']}.md", True)
+    return page(c, f"{k['title']} · Leandro Monteiro", k["one_liner"], body, ld, f"{k['slug']}.md", True, og=f"og/og-{k['slug']}.jpg")
 
 def case_md(lang, k, base):
     m = S[lang]["md"]; P = (PT if lang == "pt" else EN).PERSON
