@@ -1,0 +1,31 @@
+# Publica o site no HostGator a cada push no main (pull do repositório no cPanel + deploy via .cpanel.yml).
+# Precisa do segredo CPANEL_TOKEN (cPanel > Gerenciar tokens de API) em Settings > Secrets and variables > Actions.
+name: Deploy HostGator
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      CP: https://br420.hostgator.com.br:2083/execute
+      AUTH: "cpanel lean4982:${{ secrets.CPANEL_TOKEN }}"
+      REPO: "%2Fhome1%2Flean4982%2Frepositories%2Fportfolio"
+    steps:
+      - name: Atualizar repositório no cPanel
+        run: |
+          r=$(curl -sS -H "Authorization: $AUTH" "$CP/VersionControl/update?repository_root=$REPO&branch=main")
+          echo "$r" | grep -q '"status":1' || { echo "$r"; exit 1; }
+      - name: Esperar o pull terminar
+        run: |
+          for i in $(seq 1 20); do
+            head=$(curl -sS -H "Authorization: $AUTH" "$CP/VersionControl/retrieve" | grep -o '"identifier":"[0-9a-f]*"' | head -1 | cut -d'"' -f4)
+            [ "$head" = "$GITHUB_SHA" ] && exit 0
+            sleep 5
+          done
+          echo "O cPanel ainda não tem o commit $GITHUB_SHA (tem $head)"; exit 1
+      - name: Deploy (copia site/ para public_html)
+        run: |
+          r=$(curl -sS -H "Authorization: $AUTH" "$CP/VersionControlDeployment/create?repository_root=$REPO")
+          echo "$r" | grep -q '"status":1' || { echo "$r"; exit 1; }
