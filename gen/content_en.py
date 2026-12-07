@@ -12,13 +12,13 @@ PERSON.update({
     "email": "contato@leandro-monteiro.com",
     "lede": (
         "For 12 years I've turned complex problems into simple products, always measuring the impact. "
-        "Results include a product page that sold 32% more, a support response time cut from 2 days to 3 hours "
+        "Results include a product page that sold 28% more, a support response time cut from 2 days to 3 hours "
         "and a design system serving 3 brands. Today I apply AI to help design teams deliver faster without giving up research."
     ),
     "summary": (
         "I'm a senior Product Designer Specialist and UX Designer with 12 years of experience in digital products. "
         "I work across UX research, UI design, design systems and AI applied to design, with deep experience in health, "
-        "employee benefits, e-commerce and gaming. Results I've delivered: +32% sales on a health marketplace, support "
+        "employee benefits, e-commerce and gaming. Results I've delivered: +28% sales on a health marketplace, support "
         "response time from 2 business days to 3 hours, daily consultations per doctor from 23 to 32, and one design system "
         "for 3 brands with 46 React components generated from Figma."
     ),
@@ -80,9 +80,9 @@ T = {
  "saude-id": dict(
   period="Jun 2022 to Nov 2023", role="Senior Product Designer (UX/UI)", team="Product, sales, support and engineering [CONFIRM]", platform="Web marketplace (mobile and desktop) and customer service",
   tags=["Marketplace", "UX Research", "Conversion", "Chatbot"],
-  title="Designing the experience of a health marketplace and improving sales", seo_title="Saúde iD case study: UX research and +32% sales on a health marketplace",
-  one_liner="I led research with users who abandoned the purchase, redesigned the product page and helped create the chatbot and new payment methods. Sales grew 32% and response time dropped from 2 business days to 3 hours.",
-  results=[("+32%", "sales with the new product page"), ("2 days → 3 h", "patient response time, with a chatbot and standardized service"), ("-53%", "purchase drop-offs"), ("+37%", "delivery speed for new layouts with the new design system, measured by sprint throughput")],
+  title="Designing the experience of a health marketplace and improving sales", seo_title="Saúde iD case study: UX research and +28% sales on a health marketplace",
+  one_liner="I led research with users who abandoned the purchase, redesigned the product page and helped create the chatbot and new payment methods. Sales grew 28% and response time dropped from 2 business days to 3 hours.",
+  results=[("+28%", "sales with the new product page"), ("2 days → 3 h", "patient response time, with a chatbot and standardized service"), ("-36%", "purchase drop-offs"), ("+37%", "delivery speed for new layouts with the new design system, measured by sprint throughput")],
   sections=[
    ("Context", ["Saúde iD is a marketplace selling appointments, exams, treatments and surgeries. My focus was surgery, the most challenging product: high cost, heavy technical information and a business model few people knew.",
                 "I worked end to end: data analysis with Hotjar, Google Analytics and Notion, user research and testing with Maze and Loom, interfaces and prototypes in Figma and team workshops in Miro."]),
@@ -97,7 +97,7 @@ T = {
                       "Chatbot and standardized service. We standardized replies, measured each step, found the bottlenecks and automated what was repetitive.",
                       "New payment methods: Pix with a discount and paying with more than one card, on top of bank slip and financing.",
                       "Neuron design system: typography, colors and components that sped up the creation of new layouts."]),
-   ("Results", ["+32% sales with the new product page.", "Response time dropped from 2 business days to 3 hours, and drop-offs fell 53%.", "+37% delivery speed for new layouts with the Neuron design system, measured by sprint throughput."]),
+   ("Results", ["+28% sales with the new product page.", "Response time dropped from 2 business days to 3 hours, and drop-offs fell 36%.", "+37% delivery speed for new layouts with the Neuron design system, measured by sprint throughput."]),
    ("Next steps I mapped", ["Improve lead quality, with SEO for organic leads.", "Automate more of the sales funnel and expand financing options.", "Improve load speed and invest in accessibility."]),
   ]),
  "ticket": dict(

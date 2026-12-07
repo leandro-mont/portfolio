@@ -1,6 +1,6 @@
 # Leandro Monteiro: Product Designer Specialist | UX Designer
 
-> I'm a senior Product Designer Specialist and UX Designer with 12 years of experience in digital products. I work across UX research, UI design, design systems and AI applied to design, with deep experience in health, employee benefits, e-commerce and gaming. Results I've delivered: +32% sales on a health marketplace, support response time from 2 business days to 3 hours, daily consultations per doctor from 23 to 32, and one design system for 3 brands with 46 React components generated from Figma.
+> I'm a senior Product Designer Specialist and UX Designer with 12 years of experience in digital products. I work across UX research, UI design, design systems and AI applied to design, with deep experience in health, employee benefits, e-commerce and gaming. Results I've delivered: +28% sales on a health marketplace, support response time from 2 business days to 3 hours, daily consultations per doctor from 23 to 32, and one design system for 3 brands with 46 React components generated from Figma.
 
 - Location: São Paulo, Brazil
 - Work model: 100% remote (Brazil and abroad)
@@ -39,7 +39,7 @@ Figma, Miro, Maze, Hotjar, Google Analytics, Microsoft Clarity, Notion, Loom, Cl
 ## Featured experience (case studies)
 
 - **Víssimo** (May 2026 to Nov 2026), UX Designer Specialist (consultant): I developed 9 AI plugins, an AI-first design system for Víssimo, Grand Cru and Evino, and a design-to-code workflow from Figma to React. Usage analyses alone saved about 60 hours in one month. [https://leandro-monteiro.com/en/cases/vissimo.html]
-- **Saúde iD** (Jun 2022 to Nov 2023), Senior Product Designer (UX/UI): I led research with users who abandoned the purchase, redesigned the product page and helped create the chatbot and new payment methods. Sales grew 32% and response time dropped from 2 business days to 3 hours. [https://leandro-monteiro.com/en/cases/saude-id.html]
+- **Saúde iD** (Jun 2022 to Nov 2023), Senior Product Designer (UX/UI): I led research with users who abandoned the purchase, redesigned the product page and helped create the chatbot and new payment methods. Sales grew 28% and response time dropped from 2 business days to 3 hours. [https://leandro-monteiro.com/en/cases/saude-id.html]
 - **Sp4ce Games (Boom Boogers)** (Oct 2021 to Sep 2022), UX Lead: As UX Lead, I structured the team, created the prioritization matrix that shaped the roadmap and supported the company in reaching its fundraising goal. [https://leandro-monteiro.com/en/cases/sp4ce.html]
 - **Ticket (Edenred), through OSBR** (2020), Senior Product Designer (UX/UI): Three distinct audiences shared a single portal. We created a home page that works as a gateway and a dedicated portal for each profile: +20% organic traffic, +27% new customers, 32% CAC savings and a rating from 3.1 to 4.4. [https://leandro-monteiro.com/en/cases/ticket.html]
 - **Duosystem** (Oct 2020 to Oct 2021), Senior Product Designer (UX/UI): I designed the care flows for doctors, nurses and managers and created Quíron, the design system that unified the platforms. Daily consultations per doctor increased 39%. [https://leandro-monteiro.com/en/cases/duosystem.html]

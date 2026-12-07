@@ -1,6 +1,6 @@
 # Leandro Monteiro: Product Designer Specialist | UX Designer
 
-> Sou Product Designer Specialist e UX Designer sênior, com 12 anos de experiência em produtos digitais. Trabalho com UX research, UI design, design systems e IA aplicada a design, com experiência forte em saúde, benefícios, e-commerce e games. Resultados que entreguei: +32% em vendas num marketplace de saúde, atendimento de 2 dias úteis para 3 horas, consultas por médico de 23 para 32 por dia e um design system para 3 marcas com 46 componentes React gerados do Figma.
+> Sou Product Designer Specialist e UX Designer sênior, com 12 anos de experiência em produtos digitais. Trabalho com UX research, UI design, design systems e IA aplicada a design, com experiência forte em saúde, benefícios, e-commerce e games. Resultados que entreguei: +28% em vendas num marketplace de saúde, atendimento de 2 dias úteis para 3 horas, consultas por médico de 23 para 32 por dia e um design system para 3 marcas com 46 componentes React gerados do Figma.
 
 - Local: São Paulo, Brasil
 - Modelo de trabalho: 100% remoto (Brasil e exterior)
@@ -39,7 +39,7 @@ Figma, Miro, Maze, Hotjar, Google Analytics, Microsoft Clarity, Notion, Loom, Cl
 ## Experiência em destaque (cases)
 
 - **Víssimo** (mai/2026 a nov/2026), UX Designer Specialist (consultor): Desenvolvi 9 plugins de IA, um design system AI first para Víssimo, Grand Cru e Evino e um fluxo de design to code do Figma para React. Somente nas análises de uso, a economia foi de cerca de 60 horas em um mês. [https://leandro-monteiro.com/cases/vissimo.html]
-- **Saúde iD** (jun/2022 a nov/2023), Product Designer Sênior (UX/UI): Conduzi a pesquisa com usuários que desistiram da compra, redesenhei a página de produto e participei da criação do chatbot e dos novos meios de pagamento. As vendas cresceram 32% e o tempo de resposta caiu de 2 dias úteis para 3 horas. [https://leandro-monteiro.com/cases/saude-id.html]
+- **Saúde iD** (jun/2022 a nov/2023), Product Designer Sênior (UX/UI): Conduzi a pesquisa com usuários que desistiram da compra, redesenhei a página de produto e participei da criação do chatbot e dos novos meios de pagamento. As vendas cresceram 28% e o tempo de resposta caiu de 2 dias úteis para 3 horas. [https://leandro-monteiro.com/cases/saude-id.html]
 - **Sp4ce Games (Boom Boogers)** (out/2021 a set/2022), UX Lead: Como UX Lead, estruturei o time, criei a matriz de priorização que deu origem ao roadmap e apoiei a empresa a atingir a meta de captação de investimento. [https://leandro-monteiro.com/cases/sp4ce.html]
 - **Ticket (Edenred), via OSBR** (2020), Product Designer Sênior (UX/UI): Três públicos distintos dividiam um único portal. Criamos uma página inicial que funciona como porteira e um portal para cada perfil: +20% em acessos orgânicos, +27% em novos clientes, 32% de economia com CAC e avaliação de 3,1 para 4,4. [https://leandro-monteiro.com/cases/ticket.html]
 - **Duosystem** (out/2020 a out/2021), Product Designer Sênior (UX/UI): Desenhei os fluxos de atendimento de médicos, enfermeiros e gestores e criei o Quíron, design system que unificou as plataformas. As consultas diárias por médico aumentaram 39%. [https://leandro-monteiro.com/cases/duosystem.html]
@@ -112,9 +112,9 @@ Página: https://leandro-monteiro.com/cases/vissimo.html
 
 # Aumentando as vendas de cirurgias em um marketplace de saúde
 
-_Case Saúde iD: UX research e +32% em vendas num marketplace de saúde_
+_Case Saúde iD: UX research e +28% em vendas num marketplace de saúde_
 
-> Conduzi a pesquisa com usuários que desistiram da compra, redesenhei a página de produto e participei da criação do chatbot e dos novos meios de pagamento. As vendas cresceram 32% e o tempo de resposta caiu de 2 dias úteis para 3 horas.
+> Conduzi a pesquisa com usuários que desistiram da compra, redesenhei a página de produto e participei da criação do chatbot e dos novos meios de pagamento. As vendas cresceram 28% e o tempo de resposta caiu de 2 dias úteis para 3 horas.
 
 - Autor: Leandro Monteiro, Product Designer Specialist | UX Designer
 - Empresa: Saúde iD
@@ -127,9 +127,9 @@ _Case Saúde iD: UX research e +32% em vendas num marketplace de saúde_
 
 ## Resultados em números
 
-- **+32%**: em vendas com a nova página de produto
+- **+28%**: em vendas com a nova página de produto
 - **2 dias → 3 h**: no tempo de resposta ao paciente, com chatbot e atendimento padronizado
-- **-53%**: na desistência da compra
+- **-36%**: na desistência da compra
 - **+37%**: na velocidade de entrega de novos layouts com o novo design system, medida pelo throughput das sprints
 
 ## Contexto
@@ -168,8 +168,8 @@ _Case Saúde iD: UX research e +32% em vendas num marketplace de saúde_
 
 ## Resultados
 
-- +32% em vendas com a nova página de produto.
-- O tempo de resposta caiu de 2 dias úteis para 3 horas, e a desistência foi reduzida em 53%.
+- +28% em vendas com a nova página de produto.
+- O tempo de resposta caiu de 2 dias úteis para 3 horas, e a desistência foi reduzida em 36%.
 - +37% na velocidade de entrega de novos layouts com o design system Neuron, medida pelo throughput das sprints.
 
 ## Próximos passos que deixei mapeados
