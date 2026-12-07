@@ -14,6 +14,7 @@ _Compra Certa case study: self-service help center and information architecture_
 
 ## Results in numbers
 
+- **-28%**: support tickets
 - **3 clicks**: maximum distance to any answer
 - **30k+**: chat and e-mail tickets analyzed to find the top 10 contact reasons
 
@@ -48,6 +49,7 @@ Compra Certa's help center lived on a separate platform. Customers had to log in
 ## Results and learnings
 
 - Help center delivered on time, using the e-commerce design system, with an interactive prototype tested with users.
+- Support tickets dropped 28%.
 - The research surfaced bigger logistics and product-information problems, which became recommendations for the business.
 - One of those findings led to a quick win: many customers didn't know they could pay with more than one card. We added “pay with more than one card” next to the Mercado Pago option and conversion in that payment method went up, without taking sales from the others.
 

@@ -16,7 +16,6 @@ _Case Duosystem: telemedicina e design system, +39% de consultas por médico_
 
 - **23 → 32**: consultas diárias por médico (+39%)
 - **+48%**: de throughput do time
-- **+37%**: de melhora no lead time
 - **7 → 9**: na avaliação média do produto
 
 ## Contexto
@@ -39,11 +38,12 @@ Na pandemia de covid, a Duosystem precisou levar telemedicina para redes públic
 
 - Priorizei a agilidade do médico: as informações clínicas ficam em painéis laterais para que ele não perca o contexto durante a consulta.
 - Um design system para vários produtos exigiu componentes mais flexíveis, mas acelerou significativamente as entregas seguintes.
+- Uma interface por perfil, médico, enfermeiro, gestor e paciente, em vez de uma tela única com permissões. São mais telas para manter, mas cada pessoa vê só o que precisa.
+- Fila ordenada por gravidade em vez de ordem de chegada, porque na pandemia a urgência importava mais do que o horário.
 
 ## Resultados
 
 - As consultas diárias por médico subiram de 23 para 32 (+39%), e o throughput do time cresceu 48%.
-- O lead time do time melhorou 37%.
 - A avaliação média do produto subiu de 7 para 9.
 
 Página: https://leandro-monteiro.com/cases/duosystem.html

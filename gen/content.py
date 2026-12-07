@@ -91,6 +91,9 @@ CASES = [
       "Análise de usabilidade com IA. As skills cruzam dados do Microsoft Clarity e do Google Analytics com o que os clientes dizem, e cada número do relatório vem com período, amostra e fonte. Rotinas automáticas coletam os dados todo dia e geram uma análise nova a cada quinze dias.",
     ]),
     ("Decisões e trade-offs", [
+      "Comecei pelo design system e não pelos plugins. Sem tokens bem nomeados, a IA gerava telas inconsistentes, então a base precisava vir primeiro.",
+      "Um design system único para as três marcas em vez de uma biblioteca por marca. Os tokens em quatro camadas deram mais trabalho no começo, mas qualquer ajuste passou a valer para as três de uma vez.",
+      "Usei o shadcn/ui como base em vez de criar componentes do zero. Abri mão de um pouco de identidade própria e ganhei velocidade e um código que a IA já conhece bem.",
       "A IA acelera a síntese, mas a decisão continua humana. Mantive sob minha responsabilidade a validação dos achados antes de qualquer recomendação.",
       "Documentar o design system para agentes exigiu uma nomenclatura mais rigorosa do que a de um design system tradicional, e esse rigor também beneficiou as pessoas do time.",
     ]),
@@ -152,6 +155,10 @@ CASES = [
       "Chatbot e atendimento padronizado. Padronizamos as respostas, medimos cada etapa, identificamos gargalos e automatizamos o que era repetitivo.",
       "Novos meios de pagamento: Pix com desconto e pagamento com mais de um cartão, além de boleto e financiamento.",
       "Design system Neuron: tipografia, cores e componentes que aceleraram a criação de novos layouts.",
+    ]),
+    ("Decisões e trade-offs", [
+      "Atacar o atendimento junto com a página. A desistência acontecia depois do clique, na espera pela resposta, então melhorar só a interface não resolveria.",
+      "Uma página de produto com mais conteúdo em vez de uma página enxuta. Havia o risco de sobrecarregar o paciente, então organizei tudo pelas dúvidas reais que apareceram nas entrevistas.",
     ]),
     ("Resultados", [
       "+28% em vendas com a nova página de produto.",
@@ -242,7 +249,8 @@ CASES = [
     ("Decisões", [
       "Apostar em conversão orgânica em vez de depender de mídia paga.",
       "Agrupar os produtos em categorias para facilitar a escolha.",
-      "Separar o site por perfil. A página inicial passou a funcionar como uma porteira: o visitante indica se é empresa, estabelecimento ou usuário e entra em um portal próprio, com menus, conteúdos e um tom de comunicação mais claro para o seu perfil.",
+      "Separar o site por perfil. A página inicial passou a funcionar como uma porteira: o visitante indica se é empresa, estabelecimento ou usuário e entra em um portal próprio, com menus, conteúdos e um tom de comunicação mais claro para o seu perfil. Isso acrescenta um clique antes do conteúdo, mas cada pessoa chega ao lugar certo.",
+      "Começar pelo protótipo mobile, porque a maior parte dos acessos vinha do celular.",
     ]),
     ("Do wireframe ao protótipo", [
       "Desenhei os wireframes e um protótipo navegável mobile com a escolha de perfil, os menus secundários e as páginas de produto de cada público.",
@@ -271,7 +279,6 @@ CASES = [
   "results": [
     ("23 → 32", "consultas diárias por médico (+39%)"),
     ("+48%", "de throughput do time"),
-    ("+37%", "de melhora no lead time [CONFIRMAR]"),
     ("7 → 9", "na avaliação média do produto"),
   ],
   "sections": [
@@ -291,10 +298,11 @@ CASES = [
     ("Decisões e trade-offs", [
       "Priorizei a agilidade do médico: as informações clínicas ficam em painéis laterais para que ele não perca o contexto durante a consulta.",
       "Um design system para vários produtos exigiu componentes mais flexíveis, mas acelerou significativamente as entregas seguintes.",
+      "Uma interface por perfil, médico, enfermeiro, gestor e paciente, em vez de uma tela única com permissões. São mais telas para manter, mas cada pessoa vê só o que precisa.",
+      "Fila ordenada por gravidade em vez de ordem de chegada, porque na pandemia a urgência importava mais do que o horário.",
     ]),
     ("Resultados", [
       "As consultas diárias por médico subiram de 23 para 32 (+39%), e o throughput do time cresceu 48%.",
-      "O lead time do time melhorou 37%. [CONFIRMAR]",
       "A avaliação média do produto subiu de 7 para 9.",
     ]),
   ],
@@ -315,6 +323,7 @@ CASES = [
   "one_liner": "Sem dados da central anterior e com prazo curto, analisei mais de 30 mil chamados de chat e e-mail para entender as dúvidas dos clientes. O resultado foi uma central contextual ao momento da compra, com qualquer resposta a até 3 cliques.",
   "proto": None,
   "results": [
+    ("-28%", "de chamados no atendimento"),
     ("3 cliques", "de distância máxima até qualquer resposta"),
     ("30 mil+", "chamados de chat e e-mail analisados para achar os 10 principais motivos de contato"),
   ],
@@ -344,6 +353,7 @@ CASES = [
     ]),
     ("Resultados e aprendizados", [
       "Central entregue no prazo, usando o design system do e-commerce, com protótipo navegável testado com usuários.",
+      "Os chamados no atendimento caíram 28%.",
       "A pesquisa revelou problemas maiores de logística e de informação técnica dos produtos, que se tornaram recomendações para o negócio.",
       "Um desses achados gerou um ganho rápido: muitos clientes não sabiam que era possível pagar com mais de um cartão. Incluímos a frase “pague com mais de um cartão” ao lado da opção do Mercado Pago e a conversão nessa modalidade subiu, sem tirar venda das outras formas de pagamento.",
     ]),

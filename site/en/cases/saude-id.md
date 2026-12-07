@@ -54,6 +54,11 @@ _Saúde iD case study: UX research and +28% sales on a health marketplace_
 - New payment methods: Pix with a discount and paying with more than one card, on top of bank slip and financing.
 - Neuron design system: typography, colors and components that sped up the creation of new layouts.
 
+## Decisions and trade-offs
+
+- Fix customer service together with the page. Drop-offs happened after the click, while people waited for an answer, so improving the interface alone would not solve it.
+- A product page with more content instead of a lean one. There was a risk of overwhelming patients, so I organized everything around the real questions that came up in the interviews.
+
 ## Results
 
 - +28% sales with the new product page.

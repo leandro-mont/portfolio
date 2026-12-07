@@ -38,7 +38,8 @@ Reduzir o custo de aquisição de clientes (CAC) e vender mais, aumentando os ac
 
 - Apostar em conversão orgânica em vez de depender de mídia paga.
 - Agrupar os produtos em categorias para facilitar a escolha.
-- Separar o site por perfil. A página inicial passou a funcionar como uma porteira: o visitante indica se é empresa, estabelecimento ou usuário e entra em um portal próprio, com menus, conteúdos e um tom de comunicação mais claro para o seu perfil.
+- Separar o site por perfil. A página inicial passou a funcionar como uma porteira: o visitante indica se é empresa, estabelecimento ou usuário e entra em um portal próprio, com menus, conteúdos e um tom de comunicação mais claro para o seu perfil. Isso acrescenta um clique antes do conteúdo, mas cada pessoa chega ao lugar certo.
+- Começar pelo protótipo mobile, porque a maior parte dos acessos vinha do celular.
 
 ## Do wireframe ao protótipo
 

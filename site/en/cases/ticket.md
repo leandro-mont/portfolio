@@ -38,7 +38,8 @@ Lower customer acquisition cost (CAC) and sell more by growing organic traffic a
 
 - Bet on organic conversion instead of relying on paid media.
 - Group products into categories to make choosing easier.
-- Split the website by profile. The home page became a gateway: visitors say whether they're a company, a merchant or a cardholder and enter their own portal, with menus, content and a clearer tone of voice for their profile.
+- Split the website by profile. The home page became a gateway: visitors say whether they're a company, a merchant or a cardholder and enter their own portal, with menus, content and a clearer tone of voice for their profile. It adds one click before the content, but everyone lands in the right place.
+- Start with the mobile prototype, because most visits came from phones.
 
 ## From wireframe to prototype
 

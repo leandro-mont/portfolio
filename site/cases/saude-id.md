@@ -54,6 +54,11 @@ _Case Saúde iD: UX research e +28% em vendas num marketplace de saúde_
 - Novos meios de pagamento: Pix com desconto e pagamento com mais de um cartão, além de boleto e financiamento.
 - Design system Neuron: tipografia, cores e componentes que aceleraram a criação de novos layouts.
 
+## Decisões e trade-offs
+
+- Atacar o atendimento junto com a página. A desistência acontecia depois do clique, na espera pela resposta, então melhorar só a interface não resolveria.
+- Uma página de produto com mais conteúdo em vez de uma página enxuta. Havia o risco de sobrecarregar o paciente, então organizei tudo pelas dúvidas reais que apareceram nas entrevistas.
+
 ## Resultados
 
 - +28% em vendas com a nova página de produto.

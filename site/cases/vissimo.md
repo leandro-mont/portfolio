@@ -38,6 +38,9 @@ Grande parte do tempo do time era consumida por tarefas repetitivas: consolidar 
 
 ## Decisões e trade-offs
 
+- Comecei pelo design system e não pelos plugins. Sem tokens bem nomeados, a IA gerava telas inconsistentes, então a base precisava vir primeiro.
+- Um design system único para as três marcas em vez de uma biblioteca por marca. Os tokens em quatro camadas deram mais trabalho no começo, mas qualquer ajuste passou a valer para as três de uma vez.
+- Usei o shadcn/ui como base em vez de criar componentes do zero. Abri mão de um pouco de identidade própria e ganhei velocidade e um código que a IA já conhece bem.
 - A IA acelera a síntese, mas a decisão continua humana. Mantive sob minha responsabilidade a validação dos achados antes de qualquer recomendação.
 - Documentar o design system para agentes exigiu uma nomenclatura mais rigorosa do que a de um design system tradicional, e esse rigor também beneficiou as pessoas do time.
 

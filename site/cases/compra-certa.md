@@ -14,6 +14,7 @@ _Case Compra Certa: central de ajuda self-service e arquitetura de informação_
 
 ## Resultados em números
 
+- **-28%**: de chamados no atendimento
 - **3 cliques**: de distância máxima até qualquer resposta
 - **30 mil+**: chamados de chat e e-mail analisados para achar os 10 principais motivos de contato
 
@@ -48,6 +49,7 @@ A central de ajuda do Compra Certa ficava em outra plataforma. O cliente precisa
 ## Resultados e aprendizados
 
 - Central entregue no prazo, usando o design system do e-commerce, com protótipo navegável testado com usuários.
+- Os chamados no atendimento caíram 28%.
 - A pesquisa revelou problemas maiores de logística e de informação técnica dos produtos, que se tornaram recomendações para o negócio.
 - Um desses achados gerou um ganho rápido: muitos clientes não sabiam que era possível pagar com mais de um cartão. Incluímos a frase “pague com mais de um cartão” ao lado da opção do Mercado Pago e a conversão nessa modalidade subiu, sem tirar venda das outras formas de pagamento.
 

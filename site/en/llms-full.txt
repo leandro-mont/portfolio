@@ -93,6 +93,9 @@ Much of the team's time was consumed by repetitive tasks: consolidating test fin
 
 ## Decisions and trade-offs
 
+- I started with the design system, not the plugins. Without well-named tokens, AI produced inconsistent screens, so the foundation had to come first.
+- One design system for all three brands instead of one library per brand. Four-layer tokens took more work up front, but any change now applies to all three at once.
+- I used shadcn/ui as the base instead of building components from scratch. I gave up a little visual identity and gained speed and code that AI already knows well.
 - AI speeds up synthesis, but decisions stay human. I remained responsible for validating findings before any recommendation.
 - Documenting the design system for agents required stricter naming than a traditional one, and that rigor benefited the people on the team as well.
 
@@ -165,6 +168,11 @@ _Saúde iD case study: UX research and +28% sales on a health marketplace_
 - Chatbot and standardized service. We standardized replies, measured each step, found the bottlenecks and automated what was repetitive.
 - New payment methods: Pix with a discount and paying with more than one card, on top of bank slip and financing.
 - Neuron design system: typography, colors and components that sped up the creation of new layouts.
+
+## Decisions and trade-offs
+
+- Fix customer service together with the page. Drop-offs happened after the click, while people waited for an answer, so improving the interface alone would not solve it.
+- A product page with more content instead of a lean one. There was a risk of overwhelming patients, so I organized everything around the real questions that came up in the interviews.
 
 ## Results
 
@@ -269,7 +277,8 @@ Lower customer acquisition cost (CAC) and sell more by growing organic traffic a
 
 - Bet on organic conversion instead of relying on paid media.
 - Group products into categories to make choosing easier.
-- Split the website by profile. The home page became a gateway: visitors say whether they're a company, a merchant or a cardholder and enter their own portal, with menus, content and a clearer tone of voice for their profile.
+- Split the website by profile. The home page became a gateway: visitors say whether they're a company, a merchant or a cardholder and enter their own portal, with menus, content and a clearer tone of voice for their profile. It adds one click before the content, but everyone lands in the right place.
+- Start with the mobile prototype, because most visits came from phones.
 
 ## From wireframe to prototype
 
@@ -303,7 +312,6 @@ _Duosystem case study: telemedicine and design system, +39% consultations per do
 
 - **23 → 32**: daily consultations per doctor (+39%)
 - **+48%**: team throughput
-- **+37%**: lead time improvement
 - **7 → 9**: average product rating
 
 ## Context
@@ -326,11 +334,12 @@ During the covid pandemic, Duosystem had to bring telemedicine to public and pri
 
 - I prioritized the doctor's speed: clinical information sits in side panels so they never lose context during the consultation.
 - One design system for several products required more flexible components, but significantly sped up every delivery that followed.
+- One interface per profile, doctor, nurse, manager and patient, instead of a single screen with permissions. More screens to maintain, but each person sees only what they need.
+- A queue sorted by severity instead of arrival order, because during the pandemic urgency mattered more than time of arrival.
 
 ## Results
 
 - Daily consultations per doctor rose from 23 to 32 (+39%), and team throughput grew 48%.
-- Team lead time improved 37%.
 - Average product rating rose from 7 to 9.
 
 Page: https://leandro-monteiro.com/en/cases/duosystem.html
@@ -353,6 +362,7 @@ _Compra Certa case study: self-service help center and information architecture_
 
 ## Results in numbers
 
+- **-28%**: support tickets
 - **3 clicks**: maximum distance to any answer
 - **30k+**: chat and e-mail tickets analyzed to find the top 10 contact reasons
 
@@ -387,6 +397,7 @@ Compra Certa's help center lived on a separate platform. Customers had to log in
 ## Results and learnings
 
 - Help center delivered on time, using the e-commerce design system, with an interactive prototype tested with users.
+- Support tickets dropped 28%.
 - The research surfaced bigger logistics and product-information problems, which became recommendations for the business.
 - One of those findings led to a quick win: many customers didn't know they could pay with more than one card. We added “pay with more than one card” next to the Mercado Pago option and conversion in that payment method went up, without taking sales from the others.
 

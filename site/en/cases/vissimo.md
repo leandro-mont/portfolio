@@ -38,6 +38,9 @@ Much of the team's time was consumed by repetitive tasks: consolidating test fin
 
 ## Decisions and trade-offs
 
+- I started with the design system, not the plugins. Without well-named tokens, AI produced inconsistent screens, so the foundation had to come first.
+- One design system for all three brands instead of one library per brand. Four-layer tokens took more work up front, but any change now applies to all three at once.
+- I used shadcn/ui as the base instead of building components from scratch. I gave up a little visual identity and gained speed and code that AI already knows well.
 - AI speeds up synthesis, but decisions stay human. I remained responsible for validating findings before any recommendation.
 - Documenting the design system for agents required stricter naming than a traditional one, and that rigor benefited the people on the team as well.
 
