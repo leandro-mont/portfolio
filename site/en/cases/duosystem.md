@@ -1,8 +1,8 @@
-# Doctors should look at the patient, not the system
+# More time with the patient, less time in the system
 
 _Duosystem case study: telemedicine and design system, +39% consultations per doctor_
 
-> I designed the care flows for doctors, nurses and managers and created Quíron, the design system that unified the platforms. Each doctor went on to do 39% more consultations a day.
+> I designed the care flows for doctors, nurses and managers and created Quíron, the design system that unified the platforms. Daily consultations per doctor increased 39%.
 
 - Author: Leandro Monteiro, Product Designer Specialist | UX Designer
 - Company: Duosystem
@@ -37,8 +37,8 @@ During the covid pandemic, Duosystem had to bring telemedicine to public and pri
 
 ## Decisions and trade-offs
 
-- The doctor's speed came first. Clinical information lives in side panels so they never lose context mid-consultation.
-- One design system for several products called for more flexible components, but it made every delivery after it much faster.
+- I prioritized the doctor's speed: clinical information sits in side panels so they never lose context during the consultation.
+- One design system for several products required more flexible components, but significantly sped up every delivery that followed.
 
 ## Results
 

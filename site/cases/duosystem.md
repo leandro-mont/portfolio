@@ -1,8 +1,8 @@
-# O médico tem que olhar para o paciente, não para o sistema
+# Mais tempo para o paciente, menos tempo no sistema
 
 _Case Duosystem: telemedicina e design system, +39% de consultas por médico_
 
-> Desenhei os fluxos de atendimento de médicos, enfermeiros e gestores e criei o Quíron, design system que unificou as plataformas. Cada médico passou a fazer 39% mais consultas por dia.
+> Desenhei os fluxos de atendimento de médicos, enfermeiros e gestores e criei o Quíron, design system que unificou as plataformas. As consultas diárias por médico aumentaram 39%.
 
 - Autor: Leandro Monteiro, Product Designer Specialist | UX Designer
 - Empresa: Duosystem
@@ -37,8 +37,8 @@ Na pandemia de covid, a Duosystem precisou levar telemedicina para redes públic
 
 ## Decisões e trade-offs
 
-- A velocidade do médico veio primeiro. As informações clínicas ficam em painéis laterais para ele não perder o contexto no meio da consulta.
-- Um design system para vários produtos pediu componentes mais flexíveis, mas deixou todas as entregas seguintes muito mais rápidas.
+- Priorizei a agilidade do médico: as informações clínicas ficam em painéis laterais para que ele não perca o contexto durante a consulta.
+- Um design system para vários produtos exigiu componentes mais flexíveis, mas acelerou significativamente as entregas seguintes.
 
 ## Resultados
 

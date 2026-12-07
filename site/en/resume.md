@@ -23,7 +23,7 @@
 
 ## From design to code (technical knowledge)
 
-I'm not a developer, but I speak engineering's language. It makes handoff smoother, prototypes more realistic, and it's what lets me take design straight to code with AI.
+I don't work as a developer, but I'm fluent in engineering's language. It makes handoff smoother, prototypes more realistic, and underpins my design-to-code and AI work.
 
 - HTML, CSS and JavaScript
 - Tailwind CSS
@@ -38,12 +38,12 @@ Figma, Miro, Maze, Hotjar, Google Analytics, Microsoft Clarity, Notion, Loom, Cl
 
 ## Featured experience (case studies)
 
-- **Víssimo** (May 2026 to Nov 2026), UX Designer Specialist (consultant): I built 9 AI plugins, an AI-first design system for Víssimo, Grand Cru and Evino, and a workflow that takes Figma straight to React. Usage analyses alone saved about 60 hours in one month. [https://leandro-monteiro.com/en/cases/vissimo.html]
-- **Saúde iD** (Jun 2022 to Nov 2023), Senior Product Designer (UX/UI): I listened to people who gave up on buying, redesigned the product page and helped create the chatbot and new payment options. Sales grew 32% and patients got answers in 3 hours instead of 2 business days. [https://leandro-monteiro.com/en/cases/saude-id.html]
-- **Sp4ce Games (Boom Boogers)** (Oct 2021 to Sep 2022), UX Lead: I joined as UX Lead on a team where everything was urgent. I organized the people, created the prioritization matrix that became the roadmap and helped the company hit its fundraising goal. [https://leandro-monteiro.com/en/cases/sp4ce.html]
-- **Ticket (Edenred), through OSBR** (2020), Senior Product Designer (UX/UI): Three audiences were fighting over the same website. I split the navigation by profile right at the entrance, organic traffic and customer acquisition went up, and the product rating went from 3.1 to 4.4. [https://leandro-monteiro.com/en/cases/ticket.html]
-- **Duosystem** (Oct 2020 to Oct 2021), Senior Product Designer (UX/UI): I designed the care flows for doctors, nurses and managers and created Quíron, the design system that unified the platforms. Each doctor went on to do 39% more consultations a day. [https://leandro-monteiro.com/en/cases/duosystem.html]
-- **Compra Certa (Whirlpool), through Jussi** (Nov 2018 to 2019), Senior Product Designer (UX/UI): With no data from the old help center and a tight deadline, I dug into more than 30k chat and e-mail tickets to learn what customers were asking. The result was a help center that knows where the customer is in the purchase and answers within 3 clicks. [https://leandro-monteiro.com/en/cases/compra-certa.html]
+- **Víssimo** (May 2026 to Nov 2026), UX Designer Specialist (consultant): I developed 9 AI plugins, an AI-first design system for Víssimo, Grand Cru and Evino, and a design-to-code workflow from Figma to React. Usage analyses alone saved about 60 hours in one month. [https://leandro-monteiro.com/en/cases/vissimo.html]
+- **Saúde iD** (Jun 2022 to Nov 2023), Senior Product Designer (UX/UI): I led research with users who abandoned the purchase, redesigned the product page and helped create the chatbot and new payment methods. Sales grew 32% and response time dropped from 2 business days to 3 hours. [https://leandro-monteiro.com/en/cases/saude-id.html]
+- **Sp4ce Games (Boom Boogers)** (Oct 2021 to Sep 2022), UX Lead: As UX Lead, I structured the team, created the prioritization matrix that shaped the roadmap and supported the company in reaching its fundraising goal. [https://leandro-monteiro.com/en/cases/sp4ce.html]
+- **Ticket (Edenred), through OSBR** (2020), Senior Product Designer (UX/UI): Three distinct audiences shared the same navigation. I proposed a profile-based architecture that increased organic traffic and customer acquisition and raised the product rating from 3.1 to 4.4. [https://leandro-monteiro.com/en/cases/ticket.html]
+- **Duosystem** (Oct 2020 to Oct 2021), Senior Product Designer (UX/UI): I designed the care flows for doctors, nurses and managers and created Quíron, the design system that unified the platforms. Daily consultations per doctor increased 39%. [https://leandro-monteiro.com/en/cases/duosystem.html]
+- **Compra Certa (Whirlpool), through Jussi** (Nov 2018 to 2019), Senior Product Designer (UX/UI): With no data from the previous help center and a tight deadline, I analyzed more than 30k chat and e-mail tickets to understand customer questions. The result was a help center tailored to each stage of the purchase, with every answer within 3 clicks. [https://leandro-monteiro.com/en/cases/compra-certa.html]
 
 ## Education
 

@@ -1,8 +1,8 @@
-# One website, three audiences, and none of them felt at home
+# One website, three audiences, none of them well served
 
 _Ticket case study: profile-based information architecture for a benefits website_
 
-> Three audiences were fighting over the same website. I split the navigation by profile right at the entrance, organic traffic and customer acquisition went up, and the product rating went from 3.1 to 4.4.
+> Three distinct audiences shared the same navigation. I proposed a profile-based architecture that increased organic traffic and customer acquisition and raised the product rating from 3.1 to 4.4.
 
 - Author: Leandro Monteiro, Product Designer Specialist | UX Designer
 - Company: Ticket (Edenred), through OSBR
@@ -30,9 +30,9 @@ Lower customer acquisition cost (CAC) and sell more.
 
 ## What we learned from stakeholders
 
-- Too many products, and hard to understand.
+- A large product range that was hard to understand.
 - The same product spoke to several profiles at once, so nobody felt addressed.
-- Many people abandoned the website.
+- A high abandonment rate on the website.
 
 ## Decisions
 

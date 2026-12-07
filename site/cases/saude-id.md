@@ -2,7 +2,7 @@
 
 _Case Saúde iD: UX research e +32% em vendas num marketplace de saúde_
 
-> Ouvi quem desistiu da compra, redesenhei a página de produto e ajudei a criar o chatbot e os novos pagamentos. As vendas subiram 32% e o atendimento passou a responder em 3 horas, não em 2 dias úteis.
+> Conduzi a pesquisa com usuários que desistiram da compra, redesenhei a página de produto e participei da criação do chatbot e dos novos meios de pagamento. As vendas cresceram 32% e o tempo de resposta caiu de 2 dias úteis para 3 horas.
 
 - Autor: Leandro Monteiro, Product Designer Specialist | UX Designer
 - Empresa: Saúde iD
@@ -22,43 +22,43 @@ _Case Saúde iD: UX research e +32% em vendas num marketplace de saúde_
 
 ## Contexto
 
-- A Saúde iD é um marketplace que vende consultas, exames, tratamentos e cirurgias. Meu foco foi cirurgia, o produto mais difícil de vender: caro, cheio de informação técnica e com um modelo de negócio que pouca gente conhecia.
-- Meu papel foi de ponta a ponta: análise de dados com Hotjar, Google Analytics e Notion, pesquisas e testes com usuários no Maze e no Loom, interfaces e protótipos no Figma e workshops com o time no Miro.
+- A Saúde iD é um marketplace que vende consultas, exames, tratamentos e cirurgias. Meu foco foi cirurgia, o produto mais desafiador: alto custo, muita informação técnica e um modelo de negócio pouco conhecido pelo público.
+- Atuei de ponta a ponta: análise de dados com Hotjar, Google Analytics e Notion, pesquisas e testes com usuários no Maze e no Loom, interfaces e protótipos no Figma e workshops com o time no Miro.
 
 ## O desafio
 
-- O negócio queria duas coisas: vender mais cirurgias e deixar o usuário mais satisfeito com o produto.
-- No caminho havia quatro obstáculos: informação cirúrgica complexa, burocracia e excesso de informação, um preço alto para o público e um modelo de negócio desconhecido.
+- Eram dois objetivos de negócio: aumentar as vendas de cirurgias e elevar a satisfação do usuário com o produto.
+- Os principais obstáculos eram: informação cirúrgica complexa, burocracia e excesso de informação, um preço alto para o público e um modelo de negócio desconhecido.
 
 ## Aprendendo com quem já entende
 
-- Comecei com um workshop com o time e os stakeholders, junto com uma análise de mercado. O objetivo era alinhar o que cada um sabia e achar os pontos cegos. Saímos com hipóteses novas e com as dúvidas do time mapeadas.
+- Comecei com um workshop com o time e os stakeholders, junto com uma análise de mercado. O objetivo era alinhar o conhecimento do time e identificar pontos cegos. Saímos com hipóteses novas e com as dúvidas do time mapeadas.
 - Depois desenhamos a jornada inteira: usar o site, buscar opções, conversar com vendas, análise de saúde, consulta pré-cirúrgica e cirurgia, e recuperação.
 
 ## Pesquisa
 
-- Cruzei três fontes: os dados, como funil de vendas, perfil dos usuários, central de suporte e Hotjar, entrevistas com pessoas reais que desistiram da compra e testes de usabilidade com navegação assistida.
-- Nas entrevistas eu queria entender o que fez cada pessoa desistir, quanto ela estava satisfeita em cada etapa e o que ela usou no lugar. Também fiz shadowing na central de atendimento.
+- Cruzei três fontes: dados quantitativos, como funil de vendas, perfil dos usuários, central de suporte e Hotjar, entrevistas com pessoas reais que desistiram da compra e testes de usabilidade com navegação assistida.
+- Nas entrevistas, investiguei o motivo da desistência, a satisfação em cada etapa e qual alternativa a pessoa escolheu. Também fiz shadowing na central de atendimento.
 
 ## As hipóteses validadas
 
-- O custo de aquisição (CAC) era alto porque chegavam muitos leads não qualificados.
-- Responder em dois dias úteis era lento demais e fazia muita gente desistir.
-- Os meios de pagamento não combinavam com um serviço caro.
+- O custo de aquisição (CAC) era alto devido ao grande volume de leads não qualificados.
+- O tempo de resposta de dois dias úteis era lento e causava muitas desistências.
+- Os meios de pagamento não eram adequados a um serviço de alto custo.
 - O paciente não tinha a informação de que precisava para decidir a compra.
 
 ## O que construímos
 
-- Página de produto. Reorganizei tudo em torno das dúvidas do paciente: quem pode fazer, contraindicações, como funciona o pacote e como pagar. Validei a página com usuários antes de ela ir para o ar.
-- Chatbot e atendimento padronizado. Padronizamos as respostas, medimos cada etapa, achamos os gargalos e automatizamos o que era repetitivo.
+- Página de produto. Reorganizei o conteúdo em torno das dúvidas do paciente: quem pode fazer, contraindicações, como funciona o pacote e como pagar. Validei a página com usuários antes de ela ir para o ar.
+- Chatbot e atendimento padronizado. Padronizamos as respostas, medimos cada etapa, identificamos gargalos e automatizamos o que era repetitivo.
 - Novos meios de pagamento: Pix com desconto e pagamento com mais de um cartão, além de boleto e financiamento.
-- Design system novo, o Neuron, com tipografia, cores e componentes prontos para o time montar layouts novos bem mais rápido.
+- Design system Neuron: tipografia, cores e componentes que aceleraram a criação de novos layouts.
 
 ## Resultados
 
 - +32% em vendas com a nova página de produto.
-- O tempo de resposta caiu de 2 dias úteis para 3 horas, e a desistência caiu 53%.
-- Novos layouts saindo 37% mais rápido com o design system Neuron, medido pelo throughput das sprints.
+- O tempo de resposta caiu de 2 dias úteis para 3 horas, e a desistência foi reduzida em 53%.
+- +37% na velocidade de entrega de novos layouts com o design system Neuron, medida pelo throughput das sprints.
 
 ## Próximos passos que deixei mapeados
 

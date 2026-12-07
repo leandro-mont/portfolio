@@ -1,8 +1,8 @@
-# Um site para três públicos, e nenhum se sentia em casa
+# Um site, três públicos e nenhum deles bem atendido
 
 _Case Ticket: arquitetura de informação por perfil num site de benefícios_
 
-> Três públicos disputavam o mesmo site. Separei a navegação por perfil logo na entrada, os acessos orgânicos e a aquisição de clientes subiram e a avaliação do produto foi de 3,1 para 4,4.
+> Três públicos distintos compartilhavam a mesma navegação. Propus uma arquitetura baseada em perfil, que aumentou os acessos orgânicos e a aquisição de clientes e elevou a avaliação do produto de 3,1 para 4,4.
 
 - Autor: Leandro Monteiro, Product Designer Specialist | UX Designer
 - Empresa: Ticket (Edenred), via OSBR
@@ -30,15 +30,15 @@ Reduzir o custo de aquisição de clientes (CAC) e vender mais.
 
 ## O que descobrimos com os stakeholders
 
-- Muitos produtos, e difíceis de entender.
+- Um portfólio de produtos extenso e difícil de entender.
 - O mesmo produto falava com vários perfis ao mesmo tempo, então ninguém se sentia atendido.
-- Muita gente abandonava o site.
+- Alta taxa de abandono no site.
 
 ## Decisões
 
 - Apostar em conversão orgânica em vez de depender de mídia paga.
 - Agrupar os produtos em categorias para facilitar a escolha.
-- Criar uma navegação baseada em perfil. Logo na entrada a pessoa diz se é empresa, estabelecimento ou usuário, e a partir daí vê menus, conteúdos e chamadas feitos para ela.
+- Criar uma navegação baseada em perfil. Logo na entrada, o visitante indica se é empresa, estabelecimento ou usuário e passa a ver menus, conteúdos e chamadas específicos para o seu perfil.
 
 ## Do wireframe ao protótipo
 

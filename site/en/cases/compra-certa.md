@@ -1,8 +1,8 @@
-# Redesigning a help center with zero data and a deadline for yesterday
+# Redesigning a help center with no historical data and a tight deadline
 
 _Compra Certa case study: self-service help center and information architecture_
 
-> With no data from the old help center and a tight deadline, I dug into more than 30k chat and e-mail tickets to learn what customers were asking. The result was a help center that knows where the customer is in the purchase and answers within 3 clicks.
+> With no data from the previous help center and a tight deadline, I analyzed more than 30k chat and e-mail tickets to understand customer questions. The result was a help center tailored to each stage of the purchase, with every answer within 3 clicks.
 
 - Author: Leandro Monteiro, Product Designer Specialist | UX Designer
 - Company: Compra Certa (Whirlpool), through Jussi
@@ -19,7 +19,7 @@ _Compra Certa case study: self-service help center and information architecture_
 
 ## Context
 
-Compra Certa's help center lived on a separate platform. Customers had to log in twice just to ask a question, and the tool was expensive. Moving platforms became the chance to redesign it and reduce phone, chat and e-mail tickets.
+Compra Certa's help center lived on a separate platform. Customers had to log in twice to ask a question, and the tool was costly. Moving platforms opened the opportunity to redesign it and reduce phone, chat and e-mail tickets.
 
 ## Constraints
 
@@ -29,13 +29,13 @@ Compra Certa's help center lived on a separate platform. Customers had to log in
 
 ## Discovery
 
-- With no help-center metrics, I went after support data instead: more than 30k chat and e-mail tickets from November 2018 to January 2019, the Black Friday peak, and the top 10 contact reasons, such as delivery time, cancellation, exchanges and order status.
+- With no help-center metrics, I turned to support data instead: more than 30k chat and e-mail tickets from November 2018 to January 2019, the Black Friday peak, and the top 10 contact reasons, such as delivery time, cancellation, exchanges and order status.
 - We shadowed the customer service team, listening to questions and complaints next to the agents.
 - I benchmarked Saraiva and eBay, which have clear architecture and answers within 3 clicks, and Google Play and Rede, which answer right in the search autocomplete.
 
 ## Information architecture
 
-- I recategorized every question and tested the new taxonomy with card sorting. Without access to real users, I tested with people close to us. Not ideal, but better than guessing.
+- I recategorized every question and tested the new taxonomy with card sorting. Without access to real users, I tested with people close to us, a limited alternative but better than deciding without evidence.
 - Since the help center now lived inside the e-commerce, it knows the customer's moment: logged out, browsing or buying, or waiting for an order. Quick help shows the right answers for each moment.
 
 ## Decisions
@@ -49,6 +49,6 @@ Compra Certa's help center lived on a separate platform. Customers had to log in
 
 - Help center delivered on time, using the e-commerce design system, with an interactive prototype tested with users.
 - The research surfaced bigger logistics and product-information problems, which became recommendations for the business.
-- One of those findings became a quick win: many people didn't know they could pay with more than one card. We added “pay with more than one card” next to the Mercado Pago option and conversion in that payment method went up, without taking sales from the others.
+- One of those findings led to a quick win: many customers didn't know they could pay with more than one card. We added “pay with more than one card” next to the Mercado Pago option and conversion in that payment method went up, without taking sales from the others.
 
 Page: https://leandro-monteiro.com/en/cases/compra-certa.html

@@ -23,7 +23,7 @@
 
 ## Do design ao código (conhecimento técnico)
 
-Não sou dev, mas falo a língua da engenharia. Isso deixa o handoff mais tranquilo, os protótipos mais realistas e é o que me permite levar o design direto para o código com IA.
+Não atuo como desenvolvedor, mas domino a linguagem da engenharia. Isso torna o handoff mais fluido, os protótipos mais realistas e sustenta meu trabalho com design to code e IA.
 
 - HTML, CSS e JavaScript
 - Tailwind CSS
@@ -38,12 +38,12 @@ Figma, Miro, Maze, Hotjar, Google Analytics, Microsoft Clarity, Notion, Loom, Cl
 
 ## Experiência em destaque (cases)
 
-- **Víssimo** (mai/2026 a nov/2026), UX Designer Specialist (consultor): Criei 9 plugins de IA, um design system AI first para Víssimo, Grand Cru e Evino e um fluxo que leva o Figma direto para React. Só nas análises de uso, foram cerca de 60 horas economizadas em um mês. [https://leandro-monteiro.com/cases/vissimo.html]
-- **Saúde iD** (jun/2022 a nov/2023), Product Designer Sênior (UX/UI): Ouvi quem desistiu da compra, redesenhei a página de produto e ajudei a criar o chatbot e os novos pagamentos. As vendas subiram 32% e o atendimento passou a responder em 3 horas, não em 2 dias úteis. [https://leandro-monteiro.com/cases/saude-id.html]
-- **Sp4ce Games (Boom Boogers)** (out/2021 a set/2022), UX Lead: Entrei como UX Lead num time em que tudo era urgente. Organizei as pessoas, criei a matriz de priorização que virou o roadmap e ajudei a empresa a bater a meta de captação. [https://leandro-monteiro.com/cases/sp4ce.html]
-- **Ticket (Edenred), via OSBR** (2020), Product Designer Sênior (UX/UI): Três públicos disputavam o mesmo site. Separei a navegação por perfil logo na entrada, os acessos orgânicos e a aquisição de clientes subiram e a avaliação do produto foi de 3,1 para 4,4. [https://leandro-monteiro.com/cases/ticket.html]
-- **Duosystem** (out/2020 a out/2021), Product Designer Sênior (UX/UI): Desenhei os fluxos de atendimento de médicos, enfermeiros e gestores e criei o Quíron, design system que unificou as plataformas. Cada médico passou a fazer 39% mais consultas por dia. [https://leandro-monteiro.com/cases/duosystem.html]
-- **Compra Certa (Whirlpool), via Jussi** (nov/2018 a 2019), Product Designer Sênior (UX/UI): Sem dados da central antiga e com prazo apertado, fui atrás de mais de 30 mil chamados de chat e e-mail para descobrir o que o cliente perguntava. Daí saiu uma central que entende o momento da compra e responde em até 3 cliques. [https://leandro-monteiro.com/cases/compra-certa.html]
+- **Víssimo** (mai/2026 a nov/2026), UX Designer Specialist (consultor): Desenvolvi 9 plugins de IA, um design system AI first para Víssimo, Grand Cru e Evino e um fluxo de design to code do Figma para React. Somente nas análises de uso, a economia foi de cerca de 60 horas em um mês. [https://leandro-monteiro.com/cases/vissimo.html]
+- **Saúde iD** (jun/2022 a nov/2023), Product Designer Sênior (UX/UI): Conduzi a pesquisa com usuários que desistiram da compra, redesenhei a página de produto e participei da criação do chatbot e dos novos meios de pagamento. As vendas cresceram 32% e o tempo de resposta caiu de 2 dias úteis para 3 horas. [https://leandro-monteiro.com/cases/saude-id.html]
+- **Sp4ce Games (Boom Boogers)** (out/2021 a set/2022), UX Lead: Como UX Lead, estruturei o time, criei a matriz de priorização que deu origem ao roadmap e apoiei a empresa a atingir a meta de captação de investimento. [https://leandro-monteiro.com/cases/sp4ce.html]
+- **Ticket (Edenred), via OSBR** (2020), Product Designer Sênior (UX/UI): Três públicos distintos compartilhavam a mesma navegação. Propus uma arquitetura baseada em perfil, que aumentou os acessos orgânicos e a aquisição de clientes e elevou a avaliação do produto de 3,1 para 4,4. [https://leandro-monteiro.com/cases/ticket.html]
+- **Duosystem** (out/2020 a out/2021), Product Designer Sênior (UX/UI): Desenhei os fluxos de atendimento de médicos, enfermeiros e gestores e criei o Quíron, design system que unificou as plataformas. As consultas diárias por médico aumentaram 39%. [https://leandro-monteiro.com/cases/duosystem.html]
+- **Compra Certa (Whirlpool), via Jussi** (nov/2018 a 2019), Product Designer Sênior (UX/UI): Sem dados da central anterior e com prazo curto, analisei mais de 30 mil chamados de chat e e-mail para entender as dúvidas dos clientes. O resultado foi uma central contextual ao momento da compra, com qualquer resposta a até 3 cliques. [https://leandro-monteiro.com/cases/compra-certa.html]
 
 ## Formação
 

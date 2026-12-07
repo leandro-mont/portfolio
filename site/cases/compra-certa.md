@@ -1,8 +1,8 @@
-# Redesenhar uma central de ajuda sem nenhum dado e com prazo para ontem
+# Uma central de ajuda redesenhada sem dados históricos e com prazo curto
 
 _Case Compra Certa: central de ajuda self-service e arquitetura de informação_
 
-> Sem dados da central antiga e com prazo apertado, fui atrás de mais de 30 mil chamados de chat e e-mail para descobrir o que o cliente perguntava. Daí saiu uma central que entende o momento da compra e responde em até 3 cliques.
+> Sem dados da central anterior e com prazo curto, analisei mais de 30 mil chamados de chat e e-mail para entender as dúvidas dos clientes. O resultado foi uma central contextual ao momento da compra, com qualquer resposta a até 3 cliques.
 
 - Autor: Leandro Monteiro, Product Designer Specialist | UX Designer
 - Empresa: Compra Certa (Whirlpool), via Jussi
@@ -19,7 +19,7 @@ _Case Compra Certa: central de ajuda self-service e arquitetura de informação_
 
 ## Contexto
 
-A central de ajuda do Compra Certa morava em outra plataforma. O cliente fazia login duas vezes só para tirar uma dúvida, e a ferramenta ainda era cara. A troca de plataforma virou a chance de redesenhar a central e reduzir chamados por telefone, chat e e-mail.
+A central de ajuda do Compra Certa ficava em outra plataforma. O cliente precisava fazer login duas vezes para tirar uma dúvida, e a ferramenta tinha custo alto. A mudança de plataforma abriu a oportunidade de redesenhar a central e reduzir chamados por telefone, chat e e-mail.
 
 ## Restrições
 
@@ -29,14 +29,14 @@ A central de ajuda do Compra Certa morava em outra plataforma. O cliente fazia l
 
 ## Discovery
 
-- Sem métricas da central, fui atrás das do atendimento: mais de 30 mil chamados de chat e e-mail entre novembro de 2018 e janeiro de 2019, pico de Black Friday, e os 10 principais motivos de contato, como prazo de entrega, cancelamento, troca e status do pedido.
+- Sem métricas da central, recorri aos dados do atendimento: mais de 30 mil chamados de chat e e-mail entre novembro de 2018 e janeiro de 2019, pico de Black Friday, e os 10 principais motivos de contato, como prazo de entrega, cancelamento, troca e status do pedido.
 - Fizemos shadowing na central de atendimento, ouvindo dúvidas e reclamações ao lado dos atendentes.
 - Fiz benchmark com Saraiva e eBay, que têm arquitetura clara e respostas a 3 cliques, e com Google Play e Rede, que respondem já no autocomplete da busca.
 
 ## Arquitetura de informação
 
-- Recategorizei todas as perguntas e testei a nova taxonomia com card sorting. Sem acesso a usuários reais, testei com pessoas próximas. Não é o ideal, mas é melhor do que decidir no achismo.
-- Como a central passou a viver dentro do e-commerce, ela sabe em que momento o cliente está: não logado, pesquisando ou comprando, ou esperando o pedido. A ajuda rápida mostra as respostas certas para cada momento.
+- Recategorizei todas as perguntas e testei a nova taxonomia com card sorting. Sem acesso a usuários reais, conduzi o teste com pessoas próximas, uma alternativa limitada, mas melhor do que decidir sem evidências.
+- Como a central passou a viver dentro do e-commerce, ela sabe em que momento o cliente está: não logado, pesquisando ou comprando, ou aguardando o pedido. A ajuda rápida mostra as respostas certas para cada momento.
 
 ## Decisões
 
@@ -48,7 +48,7 @@ A central de ajuda do Compra Certa morava em outra plataforma. O cliente fazia l
 ## Resultados e aprendizados
 
 - Central entregue no prazo, usando o design system do e-commerce, com protótipo navegável testado com usuários.
-- A pesquisa revelou problemas maiores de logística e de informação técnica dos produtos, que viraram recomendações para o negócio.
-- Um desses achados virou ganho rápido: muita gente não sabia que dava para pagar com mais de um cartão. Colocamos a frase “pague com mais de um cartão” ao lado da opção do Mercado Pago e a conversão nessa modalidade subiu, sem tirar venda das outras formas de pagamento.
+- A pesquisa revelou problemas maiores de logística e de informação técnica dos produtos, que se tornaram recomendações para o negócio.
+- Um desses achados gerou um ganho rápido: muitos clientes não sabiam que era possível pagar com mais de um cartão. Incluímos a frase “pague com mais de um cartão” ao lado da opção do Mercado Pago e a conversão nessa modalidade subiu, sem tirar venda das outras formas de pagamento.
 
 Página: https://leandro-monteiro.com/cases/compra-certa.html
