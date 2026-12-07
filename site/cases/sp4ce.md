@@ -8,7 +8,7 @@ _Case Sp4ce Games: UX Lead, roadmap e priorização num jogo blockchain_
 - Empresa: Sp4ce Games (Boom Boogers)
 - Papel: UX Lead
 - Período: out/2021 a set/2022
-- Time: Time de produto e desenvolvimento do jogo
+- Time: Liderança do time de produto e desenvolvimento do jogo
 - Plataforma: Jogo blockchain play-to-earn (web)
 - Temas: Liderança, Roadmap, Priorização, Games
 

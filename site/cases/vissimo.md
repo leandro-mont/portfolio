@@ -8,7 +8,7 @@ _Case Víssimo: IA aplicada a design, design system multimarca e design to code_
 - Empresa: Víssimo
 - Papel: UX Designer Specialist (consultor)
 - Período: mai/2026 a nov/2026
-- Time: 
+- Time: Único designer, com produto e desenvolvimento
 - Plataforma: E-commerces e apps de vinho (web, iOS e Android) e sistemas internos
 - Temas: IA aplicada a design, Design System AI first, Design to code, Automação
 
@@ -49,6 +49,10 @@ Grande parte do tempo do time era consumida por tarefas repetitivas: consolidar 
 - Um design system para 3 marcas e 2 temas, com 46 componentes React prontos para produção, gerados direto do Figma.
 - 9 plugins de IA criados para o marketplace interno de skills.
 - 10 análises de uso e heurísticas em novembro de 2026, cobrindo os sites, os apps e os clubes da Evino e da Grand Cru. Com IA, cada análise passou de cerca de 2 dias para 3 horas, uma economia de aproximadamente 60 horas no mês.
+
+## O que eu faria diferente
+
+Envolveria os devs mais cedo na nomenclatura dos tokens, para o pacote exportado do Figma já nascer no formato que o código usa.
 
 ## O que levo para o próximo time
 

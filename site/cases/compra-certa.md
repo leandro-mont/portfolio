@@ -8,7 +8,7 @@ _Case Compra Certa: central de ajuda self-service e arquitetura de informação_
 - Empresa: Compra Certa (Whirlpool), via Jussi
 - Papel: Product Designer Sênior (UX/UI)
 - Período: nov/2018 a 2019
-- Time: UX e desenvolvimento
+- Time: Único designer, com desenvolvimento
 - Plataforma: Central de ajuda do e-commerce (mobile e desktop)
 - Temas: E-commerce, Self-service, Arquitetura de informação, Card sorting
 
@@ -52,5 +52,11 @@ A central de ajuda do Compra Certa ficava em outra plataforma. O cliente precisa
 - Os chamados no atendimento caíram 28%.
 - A pesquisa revelou problemas maiores de logística e de informação técnica dos produtos, que se tornaram recomendações para o negócio.
 - Um desses achados gerou um ganho rápido: muitos clientes não sabiam que era possível pagar com mais de um cartão. Incluímos a frase “pague com mais de um cartão” ao lado da opção do Mercado Pago e a conversão nessa modalidade subiu, sem tirar venda das outras formas de pagamento.
+
+## O que eu faria diferente
+
+- Instalaria Analytics e Hotjar no primeiro dia, para ter um antes e depois.
+- Defenderia um teste com clientes reais, mesmo pequeno, em vez de testar só com pessoas próximas.
+- Trataria o conteúdo das respostas como parte do escopo, porque é ele que resolve a dúvida do cliente.
 
 Página: https://leandro-monteiro.com/cases/compra-certa.html

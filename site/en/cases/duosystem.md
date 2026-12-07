@@ -8,7 +8,7 @@ _Duosystem case study: telemedicine and design system, +39% consultations per do
 - Company: Duosystem
 - Role: Senior Product Designer (UX/UI)
 - Period: Oct 2020 to Oct 2021
-- Team: 
+- Team: Sole designer, with product and engineering
 - Platform: Telemedicine web platforms (TeleMed24h, TO Saúde, Alô Médico)
 - Topics: Telemedicine, Design System, Public health
 
@@ -32,7 +32,7 @@ During the covid pandemic, Duosystem had to bring telemedicine to public and pri
 - A care queue with open, assigned and finished statuses, severity triage and care lines such as autism, hypertension, HIV and stroke.
 - The teleconsultation record: anamnesis, diagnostic hypothesis, clinical conduct, prescriptions, exams and attachments, with the patient's clinical data always in view.
 - A medical calendar with blocked periods and chat between professionals and patients.
-- Quíron, the design system that unified the components of every platform.
+- Quíron, the design system that unified the components of every platform, documented from the very first component.
 
 ## Decisions and trade-offs
 
@@ -45,5 +45,9 @@ During the covid pandemic, Duosystem had to bring telemedicine to public and pri
 
 - Daily consultations per doctor rose from 23 to 32 (+39%), and team throughput grew 48%.
 - Average product rating rose from 7 to 9.
+
+## What I would do differently
+
+I would run more observation sessions with doctors in real consultations, even remotely.
 
 Page: https://leandro-monteiro.com/en/cases/duosystem.html

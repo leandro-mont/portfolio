@@ -53,7 +53,7 @@ PERSON.update({
 
 T = {
  "vissimo": dict(
-  period="May 2026 to Nov 2026", role="UX Designer Specialist (consultant)", team="[CONFIRM team size]", platform="Wine e-commerce sites and apps (web, iOS and Android) and internal systems",
+  period="May 2026 to Nov 2026", role="UX Designer Specialist (consultant)", team="Sole designer, with product and engineering", platform="Wine e-commerce sites and apps (web, iOS and Android) and internal systems",
   tags=["AI applied to design", "AI-first design system", "Design to code", "Automation"],
   title="AI in the design workflow, from usability analysis to code", seo_title="Víssimo case study: AI applied to design, multi-brand design system and design to code",
   one_liner="I developed 9 AI plugins, an AI-first design system for Víssimo, Grand Cru and Evino, and a design-to-code workflow from Figma to React. Usage analyses alone saved about 60 hours in one month.",
@@ -78,10 +78,11 @@ T = {
    ("Results", ["One design system for 3 brands and 2 themes, with 46 production-ready React components generated straight from Figma.",
                 "9 AI plugins built for the internal skills marketplace.",
                 "10 usage and heuristic analyses in November 2026, covering Evino and Grand Cru sites, apps and wine clubs. With AI, each one went from about 2 days to 3 hours, around 60 hours saved that month."]),
+   ("What I would do differently", ["I would involve engineers earlier in token naming, so the package exported from Figma would already match the format the code uses."]),
    ("What I bring to the next team", ["A design process that combines user research with AI automation, ready to be adapted to other products. Reducing repetitive work so the team can focus on product decisions is the kind of challenge that motivates me most."]),
   ]),
  "saude-id": dict(
-  period="Jun 2022 to Nov 2023", role="Senior Product Designer (UX/UI)", team="Product, sales, support and engineering [CONFIRM]", platform="Web marketplace (mobile and desktop) and customer service",
+  period="Jun 2022 to Nov 2023", role="Senior Product Designer (UX/UI)", team="Sole designer, with product, sales, support and engineering", platform="Web marketplace (mobile and desktop) and customer service",
   tags=["Marketplace", "UX Research", "Conversion", "Chatbot"],
   title="Designing the experience of a health marketplace and improving sales", seo_title="Saúde iD case study: UX research and +28% sales on a health marketplace",
   one_liner="I led research with users who abandoned the purchase, redesigned the product page and helped create the chatbot and new payment methods. Sales grew 28% and response time dropped from 2 business days to 3 hours.",
@@ -103,10 +104,11 @@ T = {
    ("Decisions and trade-offs", ["Fix customer service together with the page. Drop-offs happened after the click, while people waited for an answer, so improving the interface alone would not solve it.",
                                  "A product page with more content instead of a lean one. There was a risk of overwhelming patients, so I organized everything around the real questions that came up in the interviews."]),
    ("Results", ["+28% sales with the new product page.", "Response time dropped from 2 business days to 3 hours, and drop-offs fell 36%.", "+37% delivery speed for new layouts with the Neuron design system, measured by sprint throughput."]),
+   ("What I would do differently", ["I would look at lead quality from the start. The high CAC came from unqualified leads, and that ended up being left for later.", "I would measure patient satisfaction at each step of the journey from the beginning, for a fuller before and after."]),
    ("Next steps I mapped", ["Improve lead quality, with SEO for organic leads.", "Automate more of the sales funnel and expand financing options.", "Improve load speed and invest in accessibility."]),
   ]),
  "ticket": dict(
-  period="2020", role="Senior Product Designer (UX/UI)", team="[CONFIRM]", platform="Marketing and sales website (mobile first)",
+  period="2020", role="Senior Product Designer (UX/UI)", team="Sole designer, with product and engineering", platform="Marketing and sales website (mobile first)",
   tags=["Employee benefits", "Information architecture", "Organic conversion", "Stakeholders"],
   title="Increasing benefit card sales through deep stakeholder understanding", seo_title="Ticket case study: profile-based information architecture for a benefits website",
   one_liner="Three distinct audiences shared a single portal. We created a home page that works as a gateway and a dedicated portal for each profile: +20% organic traffic, +27% new customers, 32% CAC savings and a rating from 3.1 to 4.4.",
@@ -116,11 +118,12 @@ T = {
    ("The challenge", ["Lower customer acquisition cost (CAC) and sell more by growing organic traffic and new customers. Until then, every audience was mixed into a single portal."]),
    ("What we learned from stakeholders", ["A large product range that was hard to understand.", "The same product spoke to several profiles at once, so nobody felt addressed.", "A high abandonment rate on the website."]),
    ("Decisions", ["Bet on organic conversion instead of relying on paid media.", "Group products into categories to make choosing easier.", "Split the website by profile. The home page became a gateway: visitors say whether they're a company, a merchant or a cardholder and enter their own portal, with menus, content and a clearer tone of voice for their profile. It adds one click before the content, but everyone lands in the right place.", "Start with the mobile prototype, because most visits came from phones."]),
-   ("From wireframe to prototype", ["I designed the wireframes and a mobile interactive prototype with profile selection, secondary menus and product pages for each audience."]),
+   ("From wireframe to prototype", ["I designed the wireframes and a mobile interactive prototype with profile selection, secondary menus and product pages for each audience.", "SEO and content were involved from the wireframes onward, which was key to the organic growth."]),
    ("Results", ["New customer acquisition rose 27%, with 22% coming from organic traffic.", "Organic traffic grew 20%, with 32% savings on CAC.", "Average product rating rose from 3.1 to 4.4."]),
+   ("What I would do differently", ["I would test with users from all three profiles, not only with stakeholders.", "I would measure drop-off for each profile right after the gateway, to know which portal needed more work."]),
   ]),
  "duosystem": dict(
-  period="Oct 2020 to Oct 2021", role="Senior Product Designer (UX/UI)", team="[CONFIRM]", platform="Telemedicine web platforms (TeleMed24h, TO Saúde, Alô Médico)",
+  period="Oct 2020 to Oct 2021", role="Senior Product Designer (UX/UI)", team="Sole designer, with product and engineering", platform="Telemedicine web platforms (TeleMed24h, TO Saúde, Alô Médico)",
   tags=["Telemedicine", "Design System", "Public health"],
   title="Making telemedicine accessible and easy during the covid pandemic", seo_title="Duosystem case study: telemedicine and design system, +39% consultations per doctor",
   one_liner="I designed the care flows for doctors, nurses and managers and created Quíron, the design system that unified the platforms. Daily consultations per doctor increased 39%.",
@@ -131,12 +134,13 @@ T = {
    ("What I designed", ["A care queue with open, assigned and finished statuses, severity triage and care lines such as autism, hypertension, HIV and stroke.",
                         "The teleconsultation record: anamnesis, diagnostic hypothesis, clinical conduct, prescriptions, exams and attachments, with the patient's clinical data always in view.",
                         "A medical calendar with blocked periods and chat between professionals and patients.",
-                        "Quíron, the design system that unified the components of every platform."]),
+                        "Quíron, the design system that unified the components of every platform, documented from the very first component."]),
    ("Decisions and trade-offs", ["I prioritized the doctor's speed: clinical information sits in side panels so they never lose context during the consultation.", "One design system for several products required more flexible components, but significantly sped up every delivery that followed.", "One interface per profile, doctor, nurse, manager and patient, instead of a single screen with permissions. More screens to maintain, but each person sees only what they need.", "A queue sorted by severity instead of arrival order, because during the pandemic urgency mattered more than time of arrival."]),
    ("Results", ["Daily consultations per doctor rose from 23 to 32 (+39%), and team throughput grew 48%.", "Average product rating rose from 7 to 9."]),
+   ("What I would do differently", ["I would run more observation sessions with doctors in real consultations, even remotely."]),
   ]),
  "sp4ce": dict(
-  period="Oct 2021 to Sep 2022", role="UX Lead", team="Game product and engineering team", platform="Play-to-earn blockchain game (web)",
+  period="Oct 2021 to Sep 2022", role="UX Lead", team="Leading the game's product and engineering team", platform="Play-to-earn blockchain game (web)",
   tags=["Leadership", "Roadmap", "Prioritization", "Games"],
   title="Structuring and managing a team to develop a blockchain game", seo_title="Sp4ce Games case study: UX Lead, roadmap and prioritization for a blockchain game",
   one_liner="As UX Lead, I structured the team, created the prioritization matrix that shaped the roadmap and supported the company in reaching its fundraising goal.",
@@ -151,7 +155,7 @@ T = {
    ("Results", ["MVP delivered on schedule.", "Investment goal reached.", "Team throughput up 74% after the new prioritization and team setup."]),
   ]),
  "compra-certa": dict(
-  period="Nov 2018 to 2019 [CONFIRM]", role="Senior Product Designer (UX/UI)", team="UX and engineering", platform="E-commerce help center (mobile and desktop)",
+  period="Nov 2018 to 2019 [CONFIRM]", role="Senior Product Designer (UX/UI)", team="Sole designer, with engineering", platform="E-commerce help center (mobile and desktop)",
   tags=["E-commerce", "Self-service", "Information architecture", "Card sorting"],
   title="Reducing costs and improving the customer experience through a Self-Service Help Center", seo_title="Compra Certa case study: self-service help center and information architecture",
   one_liner="With no data from the previous help center and a tight deadline, I analyzed more than 30k chat and e-mail tickets to understand customer questions. The result was a help center tailored to each stage of the purchase, with every answer within 3 clicks.",
@@ -169,6 +173,7 @@ T = {
                               "Support tickets dropped 28%.",
                               "The research surfaced bigger logistics and product-information problems, which became recommendations for the business.",
                               "One of those findings led to a quick win: many customers didn't know they could pay with more than one card. We added “pay with more than one card” next to the Mercado Pago option and conversion in that payment method went up, without taking sales from the others."]),
+   ("What I would do differently", ["I would install Analytics and Hotjar on day one, to have a before and after.", "I would push for a test with real customers, even a small one, instead of testing only with people close to us.", "I would treat answer content as part of the scope, because that is what actually solves the customer's question."]),
   ]),
 }
 

@@ -8,7 +8,7 @@ _Compra Certa case study: self-service help center and information architecture_
 - Company: Compra Certa (Whirlpool), through Jussi
 - Role: Senior Product Designer (UX/UI)
 - Period: Nov 2018 to 2019
-- Team: UX and engineering
+- Team: Sole designer, with engineering
 - Platform: E-commerce help center (mobile and desktop)
 - Topics: E-commerce, Self-service, Information architecture, Card sorting
 
@@ -52,5 +52,11 @@ Compra Certa's help center lived on a separate platform. Customers had to log in
 - Support tickets dropped 28%.
 - The research surfaced bigger logistics and product-information problems, which became recommendations for the business.
 - One of those findings led to a quick win: many customers didn't know they could pay with more than one card. We added “pay with more than one card” next to the Mercado Pago option and conversion in that payment method went up, without taking sales from the others.
+
+## What I would do differently
+
+- I would install Analytics and Hotjar on day one, to have a before and after.
+- I would push for a test with real customers, even a small one, instead of testing only with people close to us.
+- I would treat answer content as part of the scope, because that is what actually solves the customer's question.
 
 Page: https://leandro-monteiro.com/en/cases/compra-certa.html

@@ -63,7 +63,7 @@ _Case Víssimo: IA aplicada a design, design system multimarca e design to code_
 - Empresa: Víssimo
 - Papel: UX Designer Specialist (consultor)
 - Período: mai/2026 a nov/2026
-- Time: 
+- Time: Único designer, com produto e desenvolvimento
 - Plataforma: E-commerces e apps de vinho (web, iOS e Android) e sistemas internos
 - Temas: IA aplicada a design, Design System AI first, Design to code, Automação
 
@@ -105,6 +105,10 @@ Grande parte do tempo do time era consumida por tarefas repetitivas: consolidar 
 - 9 plugins de IA criados para o marketplace interno de skills.
 - 10 análises de uso e heurísticas em novembro de 2026, cobrindo os sites, os apps e os clubes da Evino e da Grand Cru. Com IA, cada análise passou de cerca de 2 dias para 3 horas, uma economia de aproximadamente 60 horas no mês.
 
+## O que eu faria diferente
+
+Envolveria os devs mais cedo na nomenclatura dos tokens, para o pacote exportado do Figma já nascer no formato que o código usa.
+
 ## O que levo para o próximo time
 
 Um processo de design que combina pesquisa com usuários e automação com IA, pronto para ser adaptado a outros produtos. Reduzir o trabalho repetitivo para que o time foque em decisões de produto é o tipo de desafio que mais me motiva.
@@ -123,7 +127,7 @@ _Case Saúde iD: UX research e +28% em vendas num marketplace de saúde_
 - Empresa: Saúde iD
 - Papel: Product Designer Sênior (UX/UI)
 - Período: jun/2022 a nov/2023
-- Time: Produto, vendas, atendimento e desenvolvimento
+- Time: Único designer, com produto, vendas, atendimento e desenvolvimento
 - Plataforma: Marketplace web (mobile e desktop) e atendimento
 - Temas: Marketplace, UX Research, Conversão, Chatbot
 - Protótipo navegável: https://www.figma.com/proto/SpAaoEYLvPVuB4k8oqfmCq/
@@ -180,6 +184,11 @@ _Case Saúde iD: UX research e +28% em vendas num marketplace de saúde_
 - O tempo de resposta caiu de 2 dias úteis para 3 horas, e a desistência foi reduzida em 36%.
 - +37% na velocidade de entrega de novos layouts com o design system Neuron, medida pelo throughput das sprints.
 
+## O que eu faria diferente
+
+- Olharia a qualidade dos leads desde o começo. O CAC alto vinha de leads não qualificados, e esse ponto acabou ficando para depois.
+- Mediria a satisfação do paciente em cada etapa da jornada desde o início, para ter um antes e depois mais completo.
+
 ## Próximos passos que deixei mapeados
 
 - Melhorar a qualidade dos leads, com foco em SEO para leads orgânicos.
@@ -200,7 +209,7 @@ _Case Sp4ce Games: UX Lead, roadmap e priorização num jogo blockchain_
 - Empresa: Sp4ce Games (Boom Boogers)
 - Papel: UX Lead
 - Período: out/2021 a set/2022
-- Time: Time de produto e desenvolvimento do jogo
+- Time: Liderança do time de produto e desenvolvimento do jogo
 - Plataforma: Jogo blockchain play-to-earn (web)
 - Temas: Liderança, Roadmap, Priorização, Games
 
@@ -247,7 +256,7 @@ _Case Ticket: arquitetura de informação por perfil num site de benefícios_
 - Empresa: Ticket (Edenred), via OSBR
 - Papel: Product Designer Sênior (UX/UI)
 - Período: 2020
-- Time: 
+- Time: Único designer, com produto e desenvolvimento
 - Plataforma: Site institucional e de vendas (mobile first)
 - Temas: Benefícios, Arquitetura de informação, Conversão orgânica, Stakeholders
 - Protótipo navegável: https://www.figma.com/proto/NQ5R116g1B1UaXXjT0fnhv/
@@ -282,13 +291,19 @@ Reduzir o custo de aquisição de clientes (CAC) e vender mais, aumentando os ac
 
 ## Do wireframe ao protótipo
 
-Desenhei os wireframes e um protótipo navegável mobile com a escolha de perfil, os menus secundários e as páginas de produto de cada público.
+- Desenhei os wireframes e um protótipo navegável mobile com a escolha de perfil, os menus secundários e as páginas de produto de cada público.
+- SEO e conteúdo participaram desde os wireframes, o que foi muito importante para o crescimento orgânico.
 
 ## Resultados
 
 - A aquisição de novos clientes subiu 27%, e 22% veio de acessos orgânicos.
 - Os acessos orgânicos cresceram 20%, com economia de 32% no CAC.
 - A avaliação média do produto subiu de 3,1 para 4,4.
+
+## O que eu faria diferente
+
+- Testaria com usuários dos três perfis, e não só com stakeholders.
+- Mediria o abandono de cada perfil logo depois da porteira, para saber qual portal precisava de mais ajuste.
 
 Página: https://leandro-monteiro.com/cases/ticket.html
 
@@ -304,7 +319,7 @@ _Case Duosystem: telemedicina e design system, +39% de consultas por médico_
 - Empresa: Duosystem
 - Papel: Product Designer Sênior (UX/UI)
 - Período: out/2020 a out/2021
-- Time: 
+- Time: Único designer, com produto e desenvolvimento
 - Plataforma: Plataformas web de telemedicina (TeleMed24h, TO Saúde, Alô Médico)
 - Temas: Telemedicina, Design System, Saúde pública
 
@@ -328,7 +343,7 @@ Na pandemia de covid, a Duosystem precisou levar telemedicina para redes públic
 - Uma fila de atendimentos com status de aberto, assumido e finalizado, classificação por gravidade e linhas de cuidado como TEA, hipertensão, HIV e AVC.
 - O prontuário da teleconsulta: anamnese, hipótese diagnóstica, conduta clínica, prescrições, exames e anexos, com os dados clínicos do paciente sempre à vista.
 - Agenda médica com bloqueio de períodos e chat entre profissionais e pacientes.
-- O Quíron, design system que unificou os componentes de todas as plataformas.
+- O Quíron, design system que unificou os componentes de todas as plataformas, documentado desde o primeiro componente.
 
 ## Decisões e trade-offs
 
@@ -341,6 +356,10 @@ Na pandemia de covid, a Duosystem precisou levar telemedicina para redes públic
 
 - As consultas diárias por médico subiram de 23 para 32 (+39%), e o throughput do time cresceu 48%.
 - A avaliação média do produto subiu de 7 para 9.
+
+## O que eu faria diferente
+
+Faria mais sessões de observação com médicos em consultas reais, mesmo remotas.
 
 Página: https://leandro-monteiro.com/cases/duosystem.html
 
@@ -356,7 +375,7 @@ _Case Compra Certa: central de ajuda self-service e arquitetura de informação_
 - Empresa: Compra Certa (Whirlpool), via Jussi
 - Papel: Product Designer Sênior (UX/UI)
 - Período: nov/2018 a 2019
-- Time: UX e desenvolvimento
+- Time: Único designer, com desenvolvimento
 - Plataforma: Central de ajuda do e-commerce (mobile e desktop)
 - Temas: E-commerce, Self-service, Arquitetura de informação, Card sorting
 
@@ -400,5 +419,11 @@ A central de ajuda do Compra Certa ficava em outra plataforma. O cliente precisa
 - Os chamados no atendimento caíram 28%.
 - A pesquisa revelou problemas maiores de logística e de informação técnica dos produtos, que se tornaram recomendações para o negócio.
 - Um desses achados gerou um ganho rápido: muitos clientes não sabiam que era possível pagar com mais de um cartão. Incluímos a frase “pague com mais de um cartão” ao lado da opção do Mercado Pago e a conversão nessa modalidade subiu, sem tirar venda das outras formas de pagamento.
+
+## O que eu faria diferente
+
+- Instalaria Analytics e Hotjar no primeiro dia, para ter um antes e depois.
+- Defenderia um teste com clientes reais, mesmo pequeno, em vez de testar só com pessoas próximas.
+- Trataria o conteúdo das respostas como parte do escopo, porque é ele que resolve a dúvida do cliente.
 
 Página: https://leandro-monteiro.com/cases/compra-certa.html

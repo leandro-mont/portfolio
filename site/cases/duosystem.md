@@ -8,7 +8,7 @@ _Case Duosystem: telemedicina e design system, +39% de consultas por médico_
 - Empresa: Duosystem
 - Papel: Product Designer Sênior (UX/UI)
 - Período: out/2020 a out/2021
-- Time: 
+- Time: Único designer, com produto e desenvolvimento
 - Plataforma: Plataformas web de telemedicina (TeleMed24h, TO Saúde, Alô Médico)
 - Temas: Telemedicina, Design System, Saúde pública
 
@@ -32,7 +32,7 @@ Na pandemia de covid, a Duosystem precisou levar telemedicina para redes públic
 - Uma fila de atendimentos com status de aberto, assumido e finalizado, classificação por gravidade e linhas de cuidado como TEA, hipertensão, HIV e AVC.
 - O prontuário da teleconsulta: anamnese, hipótese diagnóstica, conduta clínica, prescrições, exames e anexos, com os dados clínicos do paciente sempre à vista.
 - Agenda médica com bloqueio de períodos e chat entre profissionais e pacientes.
-- O Quíron, design system que unificou os componentes de todas as plataformas.
+- O Quíron, design system que unificou os componentes de todas as plataformas, documentado desde o primeiro componente.
 
 ## Decisões e trade-offs
 
@@ -45,5 +45,9 @@ Na pandemia de covid, a Duosystem precisou levar telemedicina para redes públic
 
 - As consultas diárias por médico subiram de 23 para 32 (+39%), e o throughput do time cresceu 48%.
 - A avaliação média do produto subiu de 7 para 9.
+
+## O que eu faria diferente
+
+Faria mais sessões de observação com médicos em consultas reais, mesmo remotas.
 
 Página: https://leandro-monteiro.com/cases/duosystem.html

@@ -63,7 +63,7 @@ _Víssimo case study: AI applied to design, multi-brand design system and design
 - Company: Víssimo
 - Role: UX Designer Specialist (consultant)
 - Period: May 2026 to Nov 2026
-- Team: 
+- Team: Sole designer, with product and engineering
 - Platform: Wine e-commerce sites and apps (web, iOS and Android) and internal systems
 - Topics: AI applied to design, AI-first design system, Design to code, Automation
 
@@ -105,6 +105,10 @@ Much of the team's time was consumed by repetitive tasks: consolidating test fin
 - 9 AI plugins built for the internal skills marketplace.
 - 10 usage and heuristic analyses in November 2026, covering Evino and Grand Cru sites, apps and wine clubs. With AI, each one went from about 2 days to 3 hours, around 60 hours saved that month.
 
+## What I would do differently
+
+I would involve engineers earlier in token naming, so the package exported from Figma would already match the format the code uses.
+
 ## What I bring to the next team
 
 A design process that combines user research with AI automation, ready to be adapted to other products. Reducing repetitive work so the team can focus on product decisions is the kind of challenge that motivates me most.
@@ -123,7 +127,7 @@ _Saúde iD case study: UX research and +28% sales on a health marketplace_
 - Company: Saúde iD
 - Role: Senior Product Designer (UX/UI)
 - Period: Jun 2022 to Nov 2023
-- Team: Product, sales, support and engineering
+- Team: Sole designer, with product, sales, support and engineering
 - Platform: Web marketplace (mobile and desktop) and customer service
 - Topics: Marketplace, UX Research, Conversion, Chatbot
 - Interactive prototype: https://www.figma.com/proto/SpAaoEYLvPVuB4k8oqfmCq/
@@ -180,6 +184,11 @@ _Saúde iD case study: UX research and +28% sales on a health marketplace_
 - Response time dropped from 2 business days to 3 hours, and drop-offs fell 36%.
 - +37% delivery speed for new layouts with the Neuron design system, measured by sprint throughput.
 
+## What I would do differently
+
+- I would look at lead quality from the start. The high CAC came from unqualified leads, and that ended up being left for later.
+- I would measure patient satisfaction at each step of the journey from the beginning, for a fuller before and after.
+
 ## Next steps I mapped
 
 - Improve lead quality, with SEO for organic leads.
@@ -200,7 +209,7 @@ _Sp4ce Games case study: UX Lead, roadmap and prioritization for a blockchain ga
 - Company: Sp4ce Games (Boom Boogers)
 - Role: UX Lead
 - Period: Oct 2021 to Sep 2022
-- Team: Game product and engineering team
+- Team: Leading the game's product and engineering team
 - Platform: Play-to-earn blockchain game (web)
 - Topics: Leadership, Roadmap, Prioritization, Games
 
@@ -247,7 +256,7 @@ _Ticket case study: profile-based information architecture for a benefits websit
 - Company: Ticket (Edenred), through OSBR
 - Role: Senior Product Designer (UX/UI)
 - Period: 2020
-- Team: 
+- Team: Sole designer, with product and engineering
 - Platform: Marketing and sales website (mobile first)
 - Topics: Employee benefits, Information architecture, Organic conversion, Stakeholders
 - Interactive prototype: https://www.figma.com/proto/NQ5R116g1B1UaXXjT0fnhv/
@@ -282,13 +291,19 @@ Lower customer acquisition cost (CAC) and sell more by growing organic traffic a
 
 ## From wireframe to prototype
 
-I designed the wireframes and a mobile interactive prototype with profile selection, secondary menus and product pages for each audience.
+- I designed the wireframes and a mobile interactive prototype with profile selection, secondary menus and product pages for each audience.
+- SEO and content were involved from the wireframes onward, which was key to the organic growth.
 
 ## Results
 
 - New customer acquisition rose 27%, with 22% coming from organic traffic.
 - Organic traffic grew 20%, with 32% savings on CAC.
 - Average product rating rose from 3.1 to 4.4.
+
+## What I would do differently
+
+- I would test with users from all three profiles, not only with stakeholders.
+- I would measure drop-off for each profile right after the gateway, to know which portal needed more work.
 
 Page: https://leandro-monteiro.com/en/cases/ticket.html
 
@@ -304,7 +319,7 @@ _Duosystem case study: telemedicine and design system, +39% consultations per do
 - Company: Duosystem
 - Role: Senior Product Designer (UX/UI)
 - Period: Oct 2020 to Oct 2021
-- Team: 
+- Team: Sole designer, with product and engineering
 - Platform: Telemedicine web platforms (TeleMed24h, TO Saúde, Alô Médico)
 - Topics: Telemedicine, Design System, Public health
 
@@ -328,7 +343,7 @@ During the covid pandemic, Duosystem had to bring telemedicine to public and pri
 - A care queue with open, assigned and finished statuses, severity triage and care lines such as autism, hypertension, HIV and stroke.
 - The teleconsultation record: anamnesis, diagnostic hypothesis, clinical conduct, prescriptions, exams and attachments, with the patient's clinical data always in view.
 - A medical calendar with blocked periods and chat between professionals and patients.
-- Quíron, the design system that unified the components of every platform.
+- Quíron, the design system that unified the components of every platform, documented from the very first component.
 
 ## Decisions and trade-offs
 
@@ -341,6 +356,10 @@ During the covid pandemic, Duosystem had to bring telemedicine to public and pri
 
 - Daily consultations per doctor rose from 23 to 32 (+39%), and team throughput grew 48%.
 - Average product rating rose from 7 to 9.
+
+## What I would do differently
+
+I would run more observation sessions with doctors in real consultations, even remotely.
 
 Page: https://leandro-monteiro.com/en/cases/duosystem.html
 
@@ -356,7 +375,7 @@ _Compra Certa case study: self-service help center and information architecture_
 - Company: Compra Certa (Whirlpool), through Jussi
 - Role: Senior Product Designer (UX/UI)
 - Period: Nov 2018 to 2019
-- Team: UX and engineering
+- Team: Sole designer, with engineering
 - Platform: E-commerce help center (mobile and desktop)
 - Topics: E-commerce, Self-service, Information architecture, Card sorting
 
@@ -400,5 +419,11 @@ Compra Certa's help center lived on a separate platform. Customers had to log in
 - Support tickets dropped 28%.
 - The research surfaced bigger logistics and product-information problems, which became recommendations for the business.
 - One of those findings led to a quick win: many customers didn't know they could pay with more than one card. We added “pay with more than one card” next to the Mercado Pago option and conversion in that payment method went up, without taking sales from the others.
+
+## What I would do differently
+
+- I would install Analytics and Hotjar on day one, to have a before and after.
+- I would push for a test with real customers, even a small one, instead of testing only with people close to us.
+- I would treat answer content as part of the scope, because that is what actually solves the customer's question.
 
 Page: https://leandro-monteiro.com/en/cases/compra-certa.html

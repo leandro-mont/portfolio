@@ -8,7 +8,7 @@ _Case Ticket: arquitetura de informação por perfil num site de benefícios_
 - Empresa: Ticket (Edenred), via OSBR
 - Papel: Product Designer Sênior (UX/UI)
 - Período: 2020
-- Time: 
+- Time: Único designer, com produto e desenvolvimento
 - Plataforma: Site institucional e de vendas (mobile first)
 - Temas: Benefícios, Arquitetura de informação, Conversão orgânica, Stakeholders
 - Protótipo navegável: https://www.figma.com/proto/NQ5R116g1B1UaXXjT0fnhv/
@@ -43,12 +43,18 @@ Reduzir o custo de aquisição de clientes (CAC) e vender mais, aumentando os ac
 
 ## Do wireframe ao protótipo
 
-Desenhei os wireframes e um protótipo navegável mobile com a escolha de perfil, os menus secundários e as páginas de produto de cada público.
+- Desenhei os wireframes e um protótipo navegável mobile com a escolha de perfil, os menus secundários e as páginas de produto de cada público.
+- SEO e conteúdo participaram desde os wireframes, o que foi muito importante para o crescimento orgânico.
 
 ## Resultados
 
 - A aquisição de novos clientes subiu 27%, e 22% veio de acessos orgânicos.
 - Os acessos orgânicos cresceram 20%, com economia de 32% no CAC.
 - A avaliação média do produto subiu de 3,1 para 4,4.
+
+## O que eu faria diferente
+
+- Testaria com usuários dos três perfis, e não só com stakeholders.
+- Mediria o abandono de cada perfil logo depois da porteira, para saber qual portal precisava de mais ajuste.
 
 Página: https://leandro-monteiro.com/cases/ticket.html
