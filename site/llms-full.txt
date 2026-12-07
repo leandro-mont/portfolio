@@ -53,7 +53,7 @@ Figma, Miro, Maze, Hotjar, Google Analytics, Microsoft Clarity, Notion, Loom, Cl
 
 ---
 
-# Como a IA tirou o trabalho repetitivo do time de design
+# IA no fluxo de design, da análise de usabilidade ao código
 
 _Case Víssimo: IA aplicada a design, design system multimarca e design to code_
 
@@ -110,7 +110,7 @@ Página: https://leandro-monteiro.com/cases/vissimo.html
 
 ---
 
-# Ninguém compra uma cirurgia por impulso
+# Aumentando as vendas de cirurgias em um marketplace de saúde
 
 _Case Saúde iD: UX research e +32% em vendas num marketplace de saúde_
 
@@ -182,7 +182,7 @@ Página: https://leandro-monteiro.com/cases/saude-id.html
 
 ---
 
-# Quando tudo é urgente, nada é prioridade
+# Estruturando e gerenciando um time para desenvolver um jogo blockchain
 
 _Case Sp4ce Games: UX Lead, roadmap e priorização num jogo blockchain_
 
@@ -229,7 +229,7 @@ Página: https://leandro-monteiro.com/cases/sp4ce.html
 
 ---
 
-# Um site, três públicos e nenhum deles bem atendido
+# Aumentando a venda de cartões de benefício com um entendimento profundo dos stakeholders
 
 _Case Ticket: arquitetura de informação por perfil num site de benefícios_
 
@@ -285,7 +285,7 @@ Página: https://leandro-monteiro.com/cases/ticket.html
 
 ---
 
-# Mais tempo para o paciente, menos tempo no sistema
+# Tornando a telemedicina acessível e fácil durante a pandemia de covid
 
 _Case Duosystem: telemedicina e design system, +39% de consultas por médico_
 
@@ -337,7 +337,7 @@ Página: https://leandro-monteiro.com/cases/duosystem.html
 
 ---
 
-# Uma central de ajuda redesenhada sem dados históricos e com prazo curto
+# Reduzindo custos e melhorando a experiência do cliente com uma central de ajuda self-service
 
 _Case Compra Certa: central de ajuda self-service e arquitetura de informação_
 

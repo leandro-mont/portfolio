@@ -1,4 +1,4 @@
-# Mais tempo para o paciente, menos tempo no sistema
+# Tornando a telemedicina acessível e fácil durante a pandemia de covid
 
 _Case Duosystem: telemedicina e design system, +39% de consultas por médico_
 

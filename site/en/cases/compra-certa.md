@@ -1,4 +1,4 @@
-# Redesigning a help center with no historical data and a tight deadline
+# Reducing costs and improving the customer experience through a Self-Service Help Center
 
 _Compra Certa case study: self-service help center and information architecture_
 

@@ -1,4 +1,4 @@
-# Como a IA tirou o trabalho repetitivo do time de design
+# IA no fluxo de design, da análise de usabilidade ao código
 
 _Case Víssimo: IA aplicada a design, design system multimarca e design to code_
 

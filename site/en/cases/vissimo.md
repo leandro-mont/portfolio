@@ -1,4 +1,4 @@
-# How AI took repetitive work off the design team
+# AI in the design workflow, from usability analysis to code
 
 _Víssimo case study: AI applied to design, multi-brand design system and design to code_
 

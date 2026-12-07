@@ -53,7 +53,7 @@ Figma, Miro, Maze, Hotjar, Google Analytics, Microsoft Clarity, Notion, Loom, Cl
 
 ---
 
-# How AI took repetitive work off the design team
+# AI in the design workflow, from usability analysis to code
 
 _Víssimo case study: AI applied to design, multi-brand design system and design to code_
 
@@ -110,7 +110,7 @@ Page: https://leandro-monteiro.com/en/cases/vissimo.html
 
 ---
 
-# Nobody buys surgery on impulse
+# Designing the experience of a health marketplace and improving sales
 
 _Saúde iD case study: UX research and +32% sales on a health marketplace_
 
@@ -182,7 +182,7 @@ Page: https://leandro-monteiro.com/en/cases/saude-id.html
 
 ---
 
-# When everything is urgent, nothing is a priority
+# Structuring and managing a team to develop a blockchain game
 
 _Sp4ce Games case study: UX Lead, roadmap and prioritization for a blockchain game_
 
@@ -229,7 +229,7 @@ Page: https://leandro-monteiro.com/en/cases/sp4ce.html
 
 ---
 
-# One website, three audiences, none of them well served
+# Increasing benefit card sales through deep stakeholder understanding
 
 _Ticket case study: profile-based information architecture for a benefits website_
 
@@ -285,7 +285,7 @@ Page: https://leandro-monteiro.com/en/cases/ticket.html
 
 ---
 
-# More time with the patient, less time in the system
+# Making telemedicine accessible and easy during the covid pandemic
 
 _Duosystem case study: telemedicine and design system, +39% consultations per doctor_
 
@@ -337,7 +337,7 @@ Page: https://leandro-monteiro.com/en/cases/duosystem.html
 
 ---
 
-# Redesigning a help center with no historical data and a tight deadline
+# Reducing costs and improving the customer experience through a Self-Service Help Center
 
 _Compra Certa case study: self-service help center and information architecture_
 

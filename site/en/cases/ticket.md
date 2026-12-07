@@ -1,4 +1,4 @@
-# One website, three audiences, none of them well served
+# Increasing benefit card sales through deep stakeholder understanding
 
 _Ticket case study: profile-based information architecture for a benefits website_
 

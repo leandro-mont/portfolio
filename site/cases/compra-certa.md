@@ -1,4 +1,4 @@
-# Uma central de ajuda redesenhada sem dados históricos e com prazo curto
+# Reduzindo custos e melhorando a experiência do cliente com uma central de ajuda self-service
 
 _Case Compra Certa: central de ajuda self-service e arquitetura de informação_
 

@@ -55,7 +55,7 @@ T = {
  "vissimo": dict(
   period="May 2026 to Nov 2026", role="UX Designer Specialist (consultant)", team="[CONFIRM team size]", platform="Wine e-commerce sites and apps (web, iOS and Android) and internal systems",
   tags=["AI applied to design", "AI-first design system", "Design to code", "Automation"],
-  title="How AI took repetitive work off the design team", seo_title="Víssimo case study: AI applied to design, multi-brand design system and design to code",
+  title="AI in the design workflow, from usability analysis to code", seo_title="Víssimo case study: AI applied to design, multi-brand design system and design to code",
   one_liner="I developed 9 AI plugins, an AI-first design system for Víssimo, Grand Cru and Evino, and a design-to-code workflow from Figma to React. Usage analyses alone saved about 60 hours in one month.",
   results=[("1 design system", "for 3 brands (Víssimo, Grand Cru and Evino), with light and dark themes and WCAG AA accessibility built in"),
            ("9 plugins", "I built for the internal AI skills marketplace: design system, product analysis, benchmarking and product knowledge"),
@@ -80,7 +80,7 @@ T = {
  "saude-id": dict(
   period="Jun 2022 to Nov 2023", role="Senior Product Designer (UX/UI)", team="Product, sales, support and engineering [CONFIRM]", platform="Web marketplace (mobile and desktop) and customer service",
   tags=["Marketplace", "UX Research", "Conversion", "Chatbot"],
-  title="Nobody buys surgery on impulse", seo_title="Saúde iD case study: UX research and +32% sales on a health marketplace",
+  title="Designing the experience of a health marketplace and improving sales", seo_title="Saúde iD case study: UX research and +32% sales on a health marketplace",
   one_liner="I led research with users who abandoned the purchase, redesigned the product page and helped create the chatbot and new payment methods. Sales grew 32% and response time dropped from 2 business days to 3 hours.",
   results=[("+32%", "sales with the new product page"), ("2 days → 3 h", "patient response time, with a chatbot and standardized service"), ("-53%", "purchase drop-offs"), ("+37%", "delivery speed for new layouts with the new design system, measured by sprint throughput")],
   sections=[
@@ -103,7 +103,7 @@ T = {
  "ticket": dict(
   period="2020", role="Senior Product Designer (UX/UI)", team="[CONFIRM]", platform="Marketing and sales website (mobile first)",
   tags=["Employee benefits", "Information architecture", "Organic conversion", "Stakeholders"],
-  title="One website, three audiences, none of them well served", seo_title="Ticket case study: profile-based information architecture for a benefits website",
+  title="Increasing benefit card sales through deep stakeholder understanding", seo_title="Ticket case study: profile-based information architecture for a benefits website",
   one_liner="Three distinct audiences shared the same navigation. I proposed a profile-based architecture that increased organic traffic and customer acquisition and raised the product rating from 3.1 to 4.4.",
   results=[("+27%", "customer acquisition, 22% from organic traffic [CONFIRM]"), ("+20%", "organic traffic [CONFIRM]"), ("+32%", "CAC savings [CONFIRM]"), ("3.1 → 4.4", "average product rating")],
   sections=[
@@ -117,7 +117,7 @@ T = {
  "duosystem": dict(
   period="Oct 2020 to Oct 2021", role="Senior Product Designer (UX/UI)", team="[CONFIRM]", platform="Telemedicine web platforms (TeleMed24h, TO Saúde, Alô Médico)",
   tags=["Telemedicine", "Design System", "Public health"],
-  title="More time with the patient, less time in the system", seo_title="Duosystem case study: telemedicine and design system, +39% consultations per doctor",
+  title="Making telemedicine accessible and easy during the covid pandemic", seo_title="Duosystem case study: telemedicine and design system, +39% consultations per doctor",
   one_liner="I designed the care flows for doctors, nurses and managers and created Quíron, the design system that unified the platforms. Daily consultations per doctor increased 39%.",
   results=[("23 → 32", "daily consultations per doctor (+39%)"), ("+48%", "team throughput"), ("+37%", "lead time improvement [CONFIRM]"), ("7 → 9", "average product rating")],
   sections=[
@@ -133,7 +133,7 @@ T = {
  "sp4ce": dict(
   period="Oct 2021 to Sep 2022", role="UX Lead", team="Game product and engineering team", platform="Play-to-earn blockchain game (web)",
   tags=["Leadership", "Roadmap", "Prioritization", "Games"],
-  title="When everything is urgent, nothing is a priority", seo_title="Sp4ce Games case study: UX Lead, roadmap and prioritization for a blockchain game",
+  title="Structuring and managing a team to develop a blockchain game", seo_title="Sp4ce Games case study: UX Lead, roadmap and prioritization for a blockchain game",
   one_liner="As UX Lead, I structured the team, created the prioritization matrix that shaped the roadmap and supported the company in reaching its fundraising goal.",
   results=[("+74%", "team throughput"), ("MVP", "delivered on schedule"), ("Goal", "investment target reached")],
   sections=[
@@ -148,7 +148,7 @@ T = {
  "compra-certa": dict(
   period="Nov 2018 to 2019 [CONFIRM]", role="Senior Product Designer (UX/UI)", team="UX and engineering", platform="E-commerce help center (mobile and desktop)",
   tags=["E-commerce", "Self-service", "Information architecture", "Card sorting"],
-  title="Redesigning a help center with no historical data and a tight deadline", seo_title="Compra Certa case study: self-service help center and information architecture",
+  title="Reducing costs and improving the customer experience through a Self-Service Help Center", seo_title="Compra Certa case study: self-service help center and information architecture",
   one_liner="With no data from the previous help center and a tight deadline, I analyzed more than 30k chat and e-mail tickets to understand customer questions. The result was a help center tailored to each stage of the purchase, with every answer within 3 clicks.",
   results=[("3 clicks", "maximum distance to any answer"), ("30k+", "chat and e-mail tickets analyzed to find the top 10 contact reasons")],
   sections=[

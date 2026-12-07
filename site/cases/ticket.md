@@ -1,4 +1,4 @@
-# Um site, três públicos e nenhum deles bem atendido
+# Aumentando a venda de cartões de benefício com um entendimento profundo dos stakeholders
 
 _Case Ticket: arquitetura de informação por perfil num site de benefícios_
 

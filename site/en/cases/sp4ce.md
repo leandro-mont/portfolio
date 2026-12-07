@@ -1,4 +1,4 @@
-# When everything is urgent, nothing is a priority
+# Structuring and managing a team to develop a blockchain game
 
 _Sp4ce Games case study: UX Lead, roadmap and prioritization for a blockchain game_
 
