@@ -15,13 +15,13 @@ PERSON = {
     # Texto de abertura da home (pessoas). O summary abaixo vai para meta description, JSON-LD, llms.txt e currículo em Markdown (robôs e IA).
     "lede": (
         "Há 12 anos transformo problemas complexos em produtos simples, sempre medindo o impacto. "
-        "Entre os resultados estão uma página de produto que vendeu 32% mais, um atendimento que passou de 2 dias para 3 horas "
+        "Entre os resultados estão uma página de produto que vendeu 28% mais, um atendimento que passou de 2 dias para 3 horas "
         "e um design system que atende 3 marcas. Hoje aplico IA para que times de design entreguem mais rápido, sem abrir mão da pesquisa."
     ),
     "summary": (
         "Sou Product Designer Specialist e UX Designer sênior, com 12 anos de experiência em produtos digitais. "
         "Trabalho com UX research, UI design, design systems e IA aplicada a design, com experiência forte em saúde, "
-        "benefícios, e-commerce e games. Resultados que entreguei: +32% em vendas num marketplace de saúde, atendimento "
+        "benefícios, e-commerce e games. Resultados que entreguei: +28% em vendas num marketplace de saúde, atendimento "
         "de 2 dias úteis para 3 horas, consultas por médico de 23 para 32 por dia e um design system para 3 marcas com "
         "46 componentes React gerados do Figma."
     ),
@@ -115,13 +115,13 @@ CASES = [
   "platform": "Marketplace web (mobile e desktop) e atendimento",
   "tags": ["Marketplace", "UX Research", "Conversão", "Chatbot"],
   "title": "Aumentando as vendas de cirurgias em um marketplace de saúde",
-  "seo_title": "Case Saúde iD: UX research e +32% em vendas num marketplace de saúde",
-  "one_liner": "Conduzi a pesquisa com usuários que desistiram da compra, redesenhei a página de produto e participei da criação do chatbot e dos novos meios de pagamento. As vendas cresceram 32% e o tempo de resposta caiu de 2 dias úteis para 3 horas.",
+  "seo_title": "Case Saúde iD: UX research e +28% em vendas num marketplace de saúde",
+  "one_liner": "Conduzi a pesquisa com usuários que desistiram da compra, redesenhei a página de produto e participei da criação do chatbot e dos novos meios de pagamento. As vendas cresceram 28% e o tempo de resposta caiu de 2 dias úteis para 3 horas.",
   "proto": "https://www.figma.com/design/SpAaoEYLvPVuB4k8oqfmCq/",
   "results": [
-    ("+32%", "em vendas com a nova página de produto"),
+    ("+28%", "em vendas com a nova página de produto"),
     ("2 dias → 3 h", "no tempo de resposta ao paciente, com chatbot e atendimento padronizado"),
-    ("-53%", "na desistência da compra"),
+    ("-36%", "na desistência da compra"),
     ("+37%", "na velocidade de entrega de novos layouts com o novo design system, medida pelo throughput das sprints"),
   ],
   "sections": [
@@ -154,8 +154,8 @@ CASES = [
       "Design system Neuron: tipografia, cores e componentes que aceleraram a criação de novos layouts.",
     ]),
     ("Resultados", [
-      "+32% em vendas com a nova página de produto.",
-      "O tempo de resposta caiu de 2 dias úteis para 3 horas, e a desistência foi reduzida em 53%.",
+      "+28% em vendas com a nova página de produto.",
+      "O tempo de resposta caiu de 2 dias úteis para 3 horas, e a desistência foi reduzida em 36%.",
       "+37% na velocidade de entrega de novos layouts com o design system Neuron, medida pelo throughput das sprints.",
     ]),
     ("Próximos passos que deixei mapeados", [

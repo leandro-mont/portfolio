@@ -1,8 +1,8 @@
 # Aumentando as vendas de cirurgias em um marketplace de saúde
 
-_Case Saúde iD: UX research e +32% em vendas num marketplace de saúde_
+_Case Saúde iD: UX research e +28% em vendas num marketplace de saúde_
 
-> Conduzi a pesquisa com usuários que desistiram da compra, redesenhei a página de produto e participei da criação do chatbot e dos novos meios de pagamento. As vendas cresceram 32% e o tempo de resposta caiu de 2 dias úteis para 3 horas.
+> Conduzi a pesquisa com usuários que desistiram da compra, redesenhei a página de produto e participei da criação do chatbot e dos novos meios de pagamento. As vendas cresceram 28% e o tempo de resposta caiu de 2 dias úteis para 3 horas.
 
 - Autor: Leandro Monteiro, Product Designer Specialist | UX Designer
 - Empresa: Saúde iD
@@ -15,9 +15,9 @@ _Case Saúde iD: UX research e +32% em vendas num marketplace de saúde_
 
 ## Resultados em números
 
-- **+32%**: em vendas com a nova página de produto
+- **+28%**: em vendas com a nova página de produto
 - **2 dias → 3 h**: no tempo de resposta ao paciente, com chatbot e atendimento padronizado
-- **-53%**: na desistência da compra
+- **-36%**: na desistência da compra
 - **+37%**: na velocidade de entrega de novos layouts com o novo design system, medida pelo throughput das sprints
 
 ## Contexto
@@ -56,8 +56,8 @@ _Case Saúde iD: UX research e +32% em vendas num marketplace de saúde_
 
 ## Resultados
 
-- +32% em vendas com a nova página de produto.
-- O tempo de resposta caiu de 2 dias úteis para 3 horas, e a desistência foi reduzida em 53%.
+- +28% em vendas com a nova página de produto.
+- O tempo de resposta caiu de 2 dias úteis para 3 horas, e a desistência foi reduzida em 36%.
 - +37% na velocidade de entrega de novos layouts com o design system Neuron, medida pelo throughput das sprints.
 
 ## Próximos passos que deixei mapeados

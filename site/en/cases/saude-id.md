@@ -1,8 +1,8 @@
 # Designing the experience of a health marketplace and improving sales
 
-_Saúde iD case study: UX research and +32% sales on a health marketplace_
+_Saúde iD case study: UX research and +28% sales on a health marketplace_
 
-> I led research with users who abandoned the purchase, redesigned the product page and helped create the chatbot and new payment methods. Sales grew 32% and response time dropped from 2 business days to 3 hours.
+> I led research with users who abandoned the purchase, redesigned the product page and helped create the chatbot and new payment methods. Sales grew 28% and response time dropped from 2 business days to 3 hours.
 
 - Author: Leandro Monteiro, Product Designer Specialist | UX Designer
 - Company: Saúde iD
@@ -15,9 +15,9 @@ _Saúde iD case study: UX research and +32% sales on a health marketplace_
 
 ## Results in numbers
 
-- **+32%**: sales with the new product page
+- **+28%**: sales with the new product page
 - **2 days → 3 h**: patient response time, with a chatbot and standardized service
-- **-53%**: purchase drop-offs
+- **-36%**: purchase drop-offs
 - **+37%**: delivery speed for new layouts with the new design system, measured by sprint throughput
 
 ## Context
@@ -56,8 +56,8 @@ _Saúde iD case study: UX research and +32% sales on a health marketplace_
 
 ## Results
 
-- +32% sales with the new product page.
-- Response time dropped from 2 business days to 3 hours, and drop-offs fell 53%.
+- +28% sales with the new product page.
+- Response time dropped from 2 business days to 3 hours, and drop-offs fell 36%.
 - +37% delivery speed for new layouts with the Neuron design system, measured by sprint throughput.
 
 ## Next steps I mapped
