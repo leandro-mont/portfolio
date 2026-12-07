@@ -18,7 +18,7 @@ _Case Saúde iD: UX research e +32% em vendas num marketplace de saúde_
 - **+32%**: em vendas com a nova página de produto
 - **2 dias → 3 h**: no tempo de resposta ao paciente, com chatbot e atendimento padronizado
 - **-53%**: na desistência da compra
-- **+37%**: em velocidade de entrega com os novos meios de pagamento
+- **+37%**: na velocidade de entrega de novos layouts com o novo design system, medida pelo throughput das sprints
 
 ## Contexto
 
@@ -52,12 +52,13 @@ _Case Saúde iD: UX research e +32% em vendas num marketplace de saúde_
 - Página de produto. Reorganizei tudo em torno das dúvidas do paciente: quem pode fazer, contraindicações, como funciona o pacote e como pagar. Validei a página com usuários antes de ela ir para o ar.
 - Chatbot e atendimento padronizado. Padronizamos as respostas, medimos cada etapa, achamos os gargalos e automatizamos o que era repetitivo.
 - Novos meios de pagamento: Pix com desconto e pagamento com mais de um cartão, além de boleto e financiamento.
+- Design system novo, o Neuron, com tipografia, cores e componentes prontos para o time montar layouts novos bem mais rápido.
 
 ## Resultados
 
 - +32% em vendas com a nova página de produto.
 - O tempo de resposta caiu de 2 dias úteis para 3 horas, e a desistência caiu 53%.
-- +37% em velocidade de entrega com os novos meios de pagamento.
+- Novos layouts saindo 37% mais rápido com o design system Neuron, medido pelo throughput das sprints.
 
 ## Próximos passos que deixei mapeados
 

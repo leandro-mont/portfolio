@@ -82,7 +82,7 @@ T = {
   tags=["Marketplace", "UX Research", "Conversion", "Chatbot"],
   title="Nobody buys surgery on impulse", seo_title="Saúde iD case study: UX research and +32% sales on a health marketplace",
   one_liner="I listened to people who gave up on buying, redesigned the product page and helped create the chatbot and new payment options. Sales grew 32% and patients got answers in 3 hours instead of 2 business days.",
-  results=[("+32%", "sales with the new product page"), ("2 days → 3 h", "patient response time, with a chatbot and standardized service"), ("-53%", "purchase drop-offs"), ("+37%", "delivery speed with the new payment methods")],
+  results=[("+32%", "sales with the new product page"), ("2 days → 3 h", "patient response time, with a chatbot and standardized service"), ("-53%", "purchase drop-offs"), ("+37%", "delivery speed for new layouts with the new design system, measured by sprint throughput")],
   sections=[
    ("Context", ["Saúde iD is a marketplace selling appointments, exams, treatments and surgeries. My focus was surgery, the hardest product to sell: expensive, full of technical information and with a business model few people knew.",
                 "My role was end to end: data analysis with Hotjar, Google Analytics and Notion, user research and testing with Maze and Loom, interfaces and prototypes in Figma and team workshops in Miro."]),
@@ -95,8 +95,9 @@ T = {
    ("Validated hypotheses", ["Customer acquisition cost (CAC) was high because too many unqualified leads came in.", "Replying in two business days was far too slow and made many people give up.", "The payment methods didn't fit an expensive service.", "Patients didn't have the information they needed to decide."]),
    ("What we built", ["Product page. I reorganized everything around patients' questions: who can have the surgery, contraindications, how the package works and how to pay. I validated the page with users before launch.",
                       "Chatbot and standardized service. We standardized replies, measured each step, found the bottlenecks and automated what was repetitive.",
-                      "New payment methods: Pix with a discount and paying with more than one card, on top of bank slip and financing."]),
-   ("Results", ["+32% sales with the new product page.", "Response time dropped from 2 business days to 3 hours, and drop-offs fell 53%.", "+37% delivery speed with the new payment methods. [CONFIRM what this metric measures]"]),
+                      "New payment methods: Pix with a discount and paying with more than one card, on top of bank slip and financing.",
+                      "A new design system, Neuron, with typography, colors and components so the team could build new layouts much faster."]),
+   ("Results", ["+32% sales with the new product page.", "Response time dropped from 2 business days to 3 hours, and drop-offs fell 53%.", "New layouts shipped 37% faster with the Neuron design system, measured by sprint throughput."]),
    ("Next steps I mapped", ["Improve lead quality, with SEO for organic leads.", "Automate more of the sales funnel and expand financing options.", "Improve load speed and invest in accessibility."]),
   ]),
  "ticket": dict(

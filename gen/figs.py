@@ -43,7 +43,7 @@ FIGS = {
    ("saude-jornada.webp", "Etapas da jornada do paciente, da busca por opções até a recuperação", 680, 498, 1),
   ],
   "O que construímos": [
-   ("saude-design-system.webp", "Componentes do design system Neuron: tipografia, cores, botões e campos", 718, 468),
+   ("saude-design-system.webp", "Componentes do design system Neuron: tipografia, cores, botões e campos", 718, 468, 3),
    ("saude-pagamentos.webp", "Tela de formas de pagamento com Pix, mais de um cartão e boleto", 680, 481, 2),
   ],
  },

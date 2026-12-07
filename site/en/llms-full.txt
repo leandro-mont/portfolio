@@ -130,7 +130,7 @@ _Saúde iD case study: UX research and +32% sales on a health marketplace_
 - **+32%**: sales with the new product page
 - **2 days → 3 h**: patient response time, with a chatbot and standardized service
 - **-53%**: purchase drop-offs
-- **+37%**: delivery speed with the new payment methods
+- **+37%**: delivery speed for new layouts with the new design system, measured by sprint throughput
 
 ## Context
 
@@ -164,12 +164,13 @@ _Saúde iD case study: UX research and +32% sales on a health marketplace_
 - Product page. I reorganized everything around patients' questions: who can have the surgery, contraindications, how the package works and how to pay. I validated the page with users before launch.
 - Chatbot and standardized service. We standardized replies, measured each step, found the bottlenecks and automated what was repetitive.
 - New payment methods: Pix with a discount and paying with more than one card, on top of bank slip and financing.
+- A new design system, Neuron, with typography, colors and components so the team could build new layouts much faster.
 
 ## Results
 
 - +32% sales with the new product page.
 - Response time dropped from 2 business days to 3 hours, and drop-offs fell 53%.
-- +37% delivery speed with the new payment methods.
+- New layouts shipped 37% faster with the Neuron design system, measured by sprint throughput.
 
 ## Next steps I mapped
 
