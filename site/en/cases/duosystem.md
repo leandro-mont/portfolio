@@ -1,6 +1,8 @@
-# Making telemedicine accessible and easy during the pandemic
+# Making telemedicine accessible and easy during the covid pandemic
 
-> Care flows for doctors, nurses and managers, and the Quíron design system: consultations per doctor up from 23 to 32 a day.
+_Duosystem case study: telemedicine and design system, +39% consultations per doctor_
+
+> I designed the care flows for doctors, nurses and managers and created Quíron, the design system that unified the platforms. Daily consultations per doctor increased 39%.
 
 - Author: Leandro Monteiro, Product Designer Specialist | UX Designer
 - Company: Duosystem
@@ -23,20 +25,20 @@ During the covid pandemic, Duosystem had to bring telemedicine to public and pri
 
 ## The challenge
 
-- A complex product, different rules for public and private networks, care overload and sensitive patient data.
-- Four profiles with different needs: doctor, nurse, manager and patient.
+- A complex product, with different rules for public and private networks, overloaded care teams and sensitive patient data.
+- Four profiles with very different needs: doctor, nurse, manager and patient.
 
 ## What I designed
 
-- A care queue with statuses (open, assigned, finished), severity triage and care lines such as autism, hypertension, HIV and stroke.
-- A teleconsultation record: anamnesis, diagnostic hypothesis, clinical conduct, prescriptions, exams and attachments, with the patient's clinical data always visible.
+- A care queue with open, assigned and finished statuses, severity triage and care lines such as autism, hypertension, HIV and stroke.
+- The teleconsultation record: anamnesis, diagnostic hypothesis, clinical conduct, prescriptions, exams and attachments, with the patient's clinical data always in view.
 - A medical calendar with blocked periods and chat between professionals and patients.
-- Quíron, the design system that unified components across the platforms.
+- Quíron, the design system that unified the components of every platform.
 
 ## Decisions and trade-offs
 
-- I prioritized the doctor's speed: clinical information lives in side panels so they never lose context during the consultation.
-- One design system for several products required flexible components, but it sped up every delivery after it.
+- I prioritized the doctor's speed: clinical information sits in side panels so they never lose context during the consultation.
+- One design system for several products required more flexible components, but significantly sped up every delivery that followed.
 
 ## Results
 

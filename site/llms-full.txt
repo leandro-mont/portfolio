@@ -1,6 +1,6 @@
 # Leandro Monteiro: Product Designer Specialist | UX Designer
 
-> Product Designer Specialist e UX Designer com 12 anos de experiência em design, com foco em produtos digitais, design systems e pesquisa com usuários. Trabalhou com web, mobile, SaaS e e-commerce, em produtos de saúde, benefícios, varejo e games. Desde 2025 aplica IA no processo de design: skills de IA para automatizar tarefas, análise de usabilidade com IA, design system AI first e design to code.
+> Sou Product Designer Specialist e UX Designer sênior, com 12 anos de experiência em produtos digitais. Trabalho com UX research, UI design, design systems e IA aplicada a design, com experiência forte em saúde, benefícios, e-commerce e games. Resultados que entreguei: +32% em vendas num marketplace de saúde, atendimento de 2 dias úteis para 3 horas, consultas por médico de 23 para 32 por dia e um design system para 3 marcas com 46 componentes React gerados do Figma.
 
 - Local: São Paulo, Brasil
 - Modelo de trabalho: 100% remoto (Brasil e exterior)
@@ -8,23 +8,22 @@
 - E-mail: contato@leandro-monteiro.com
 - LinkedIn: https://www.linkedin.com/in/leandro-monteiro/
 - Portfólio: https://leandro-monteiro.com/
-- Disponível para: Vagas de Product Designer Specialist, Senior Product Designer ou UX Lead, remotas, CLT ou PJ, Brasil ou exterior.
+- Disponível para: Estou aberto a vagas remotas de Product Designer Specialist, Senior Product Designer, UX Designer ou UX Lead, CLT ou PJ, no Brasil ou no exterior.
 
 ## Competências
 
-- UX Research (entrevistas, testes de usabilidade, shadowing, card sorting)
-- Product Design e UI Design
-- Design Systems (criação e manutenção)
-- Arquitetura de informação
-- Prototipação navegável
-- Análise de dados de produto (Hotjar, Google Analytics)
-- IA aplicada a design (skills, agentes, design to code)
-- Facilitação de workshops e alinhamento com stakeholders
-- Liderança de time de produto (UX Lead)
+- UX Research: entrevistas, testes de usabilidade, shadowing e card sorting
+- Product Design e UI Design, do wireframe ao protótipo navegável
+- Design systems multimarca, do token ao componente em código
+- Arquitetura de informação e jornadas do usuário
+- Análise de dados de produto com Hotjar, Google Analytics e Microsoft Clarity
+- IA aplicada a design: skills, agentes e design to code
+- Workshops e alinhamento com stakeholders
+- Liderança de time de produto como UX Lead
 
 ## Do design ao código (conhecimento técnico)
 
-Não me vendo como dev, mas falo a língua da engenharia. Isso facilita o handoff, deixa os protótipos mais realistas e é a base do meu trabalho com design to code e IA.
+Não atuo como desenvolvedor, mas domino a linguagem da engenharia. Isso torna o handoff mais fluido, os protótipos mais realistas e sustenta meu trabalho com design to code e IA.
 
 - HTML, CSS e JavaScript
 - Tailwind CSS
@@ -35,16 +34,16 @@ Não me vendo como dev, mas falo a língua da engenharia. Isso facilita o handof
 
 ## Ferramentas
 
-Figma, Miro, Maze, Hotjar, Google Analytics, Notion, Loom, Claude e outras ferramentas de IA
+Figma, Miro, Maze, Hotjar, Google Analytics, Microsoft Clarity, Notion, Loom, Claude e outras ferramentas de IA
 
 ## Experiência em destaque (cases)
 
-- **Víssimo** (mai/2026 a nov/2026), UX Designer Specialist (consultor): Criei skills de IA que automatizam etapas do design, um design system AI first e um fluxo design to code. [https://leandro-monteiro.com/cases/vissimo.html]
-- **Saúde iD** (jun/2022 a nov/2023), Product Designer Sênior (UX/UI): Pesquisa, nova página de produto, chatbot e novos meios de pagamento: +32% em vendas e resposta de 2 dias úteis para 3 horas. [https://leandro-monteiro.com/cases/saude-id.html]
-- **Sp4ce Games (Boom Boogers)** (out/2021 a set/2022), UX Lead: Estruturei e gerenciei o time do Boom Boogers: roadmap, priorização por impacto e velocidade, e apoio à captação de investimento. [https://leandro-monteiro.com/cases/sp4ce.html]
-- **Ticket (Edenred), via OSBR** (2020), Product Designer Sênior (UX/UI): Nova arquitetura baseada no perfil do visitante: acessos orgânicos e aquisição de clientes em alta, e nota do produto de 3,1 para 4,4. [https://leandro-monteiro.com/cases/ticket.html]
-- **Duosystem** (out/2020 a out/2021), Product Designer Sênior (UX/UI): Fluxos de atendimento para médicos, enfermeiros e gestores, e o design system Quíron: consultas por médico de 23 para 32 por dia. [https://leandro-monteiro.com/cases/duosystem.html]
-- **Compra Certa (Whirlpool), via Jussi** (nov/2018 a 2019), Product Designer Sênior (UX/UI): Nova central de ajuda integrada ao e-commerce, contextual ao momento do cliente e com respostas a até 3 cliques. [https://leandro-monteiro.com/cases/compra-certa.html]
+- **Víssimo** (mai/2026 a nov/2026), UX Designer Specialist (consultor): Desenvolvi 9 plugins de IA, um design system AI first para Víssimo, Grand Cru e Evino e um fluxo de design to code do Figma para React. Somente nas análises de uso, a economia foi de cerca de 60 horas em um mês. [https://leandro-monteiro.com/cases/vissimo.html]
+- **Saúde iD** (jun/2022 a nov/2023), Product Designer Sênior (UX/UI): Conduzi a pesquisa com usuários que desistiram da compra, redesenhei a página de produto e participei da criação do chatbot e dos novos meios de pagamento. As vendas cresceram 32% e o tempo de resposta caiu de 2 dias úteis para 3 horas. [https://leandro-monteiro.com/cases/saude-id.html]
+- **Sp4ce Games (Boom Boogers)** (out/2021 a set/2022), UX Lead: Como UX Lead, estruturei o time, criei a matriz de priorização que deu origem ao roadmap e apoiei a empresa a atingir a meta de captação de investimento. [https://leandro-monteiro.com/cases/sp4ce.html]
+- **Ticket (Edenred), via OSBR** (2020), Product Designer Sênior (UX/UI): Três públicos distintos compartilhavam a mesma navegação. Propus uma arquitetura baseada em perfil, que aumentou os acessos orgânicos e a aquisição de clientes e elevou a avaliação do produto de 3,1 para 4,4. [https://leandro-monteiro.com/cases/ticket.html]
+- **Duosystem** (out/2020 a out/2021), Product Designer Sênior (UX/UI): Desenhei os fluxos de atendimento de médicos, enfermeiros e gestores e criei o Quíron, design system que unificou as plataformas. As consultas diárias por médico aumentaram 39%. [https://leandro-monteiro.com/cases/duosystem.html]
+- **Compra Certa (Whirlpool), via Jussi** (nov/2018 a 2019), Product Designer Sênior (UX/UI): Sem dados da central anterior e com prazo curto, analisei mais de 30 mil chamados de chat e e-mail para entender as dúvidas dos clientes. O resultado foi uma central contextual ao momento da compra, com qualquer resposta a até 3 cliques. [https://leandro-monteiro.com/cases/compra-certa.html]
 
 ## Formação
 
@@ -56,7 +55,9 @@ Figma, Miro, Maze, Hotjar, Google Analytics, Notion, Loom, Claude e outras ferra
 
 # IA no fluxo de design, da análise de usabilidade ao código
 
-> Criei skills de IA que automatizam etapas do design, um design system AI first e um fluxo design to code.
+_Case Víssimo: IA aplicada a design, design system multimarca e design to code_
+
+> Desenvolvi 9 plugins de IA, um design system AI first para Víssimo, Grand Cru e Evino e um fluxo de design to code do Figma para React. Somente nas análises de uso, a economia foi de cerca de 60 horas em um mês.
 
 - Autor: Leandro Monteiro, Product Designer Specialist | UX Designer
 - Empresa: Víssimo
@@ -68,42 +69,42 @@ Figma, Miro, Maze, Hotjar, Google Analytics, Notion, Loom, Claude e outras ferra
 
 ## Resultados em números
 
-- **1 design system**: para 3 marcas (Víssimo, Grand Cru e Evino) com temas claro e escuro e acessibilidade (WCAG AA) desde a base
+- **1 design system**: para 3 marcas (Víssimo, Grand Cru e Evino), com temas claro e escuro e acessibilidade WCAG AA desde a base
 - **9 plugins**: de IA que criei para o marketplace interno de skills: design system, análise de produto, benchmark e base de produto
-- **10 análises**: de uso e heurísticas feitas com IA em um mês, cada uma de ~2 dias para ~3 horas (~60 horas economizadas)
-- **46 componentes**: React prontos para produção, gerados direto do Figma, cobrindo 3 marcas
+- **2 dias → 3 h**: por análise de uso e heurística feita com IA. Foram 10 análises em um mês, cerca de 60 horas economizadas
+- **46 componentes**: React prontos para produção, gerados direto do Figma, cobrindo as 3 marcas
 
 ## Contexto
 
-- Na Víssimo atuei como consultor de UX com um objetivo claro: usar IA para que o time de design entregasse mais rápido, sem perder qualidade nem a base em pesquisa.
-- A Víssimo é o grupo dono da Grand Cru e da Evino, com e-commerces, apps e sistemas internos. Cada marca tinha sua própria biblioteca de componentes e o time de design produzia análises e especificações à mão.
+- Entrei na Víssimo como consultor de UX com um objetivo claro: aplicar IA para que o time de design entregasse mais rápido, sem perder qualidade nem a base em pesquisa.
+- A Víssimo é o grupo da Grand Cru e da Evino. São e-commerces, apps e sistemas internos, e cada marca tinha a própria biblioteca de componentes. Análises e especificações eram produzidas manualmente.
 
 ## O problema
 
-Boa parte do tempo do time ia para tarefas repetitivas: consolidar achados de testes, documentar componentes e traduzir telas para especificações de desenvolvimento.
+Grande parte do tempo do time era consumida por tarefas repetitivas: consolidar achados de testes, documentar componentes e traduzir telas em especificações para o desenvolvimento.
 
 ## O que eu fiz
 
-- Design system único e AI first: um só sistema para as três marcas, nos temas claro e escuro. Tokens em quatro camadas (primitivos, marca, tema e dimensão), base de componentes shadcn/ui e contraste WCAG AA em todas as combinações. Trocar a marca e o tema no frame raiz basta para a tela inteira se adaptar, sem mexer nos componentes.
-- Documentação para pessoas e para agentes: um guia de uso para designers e devs e regras escritas para que a IA gere telas e código usando só tokens, nunca cor ou espaçamento solto.
-- Design to code: da biblioteca no Figma sai um pacote que um script converte em variáveis CSS, tema do Tailwind e componentes React. Do mesmo código saem três projetos no Lovable, um por marca, que se atualizam sozinhos a cada mudança.
-- Skills de IA no marketplace interno (plugins do Claude Code que qualquer pessoa do time instala com um comando): criei 9 plugins, entre eles a skill do design system multimarca, o bench-maker (benchmark de UX no FigJam), o guru de produto (responde dúvidas só com a base de produto, com fonte) e uma cadeia de skills de análise de produto (análise de uso, padrões de uso, heurística, voz do cliente, testes A/B e insights de melhorias) que trocam achados num formato comum e têm testes automáticos.
-- Análises de usabilidade com IA: as skills cruzam dados do Microsoft Clarity e do Google Analytics com o que os clientes dizem, e entregam relatórios com cada número ligado a período, amostra e fonte. Rotinas automáticas coletam os dados todo dia e geram a análise a cada quinze dias.
+- Um design system para as três marcas, pensado para IA desde o início. Tokens em quatro camadas, primitivos, marca, tema e dimensão, base de componentes shadcn/ui e contraste WCAG AA em todas as combinações. Basta trocar a marca e o tema no frame raiz para a tela inteira se adaptar, sem alterar nenhum componente.
+- Documentação para pessoas e para agentes. Escrevi um guia de uso para designers e devs e regras para que a IA gere telas e código apenas com tokens, nunca com valores soltos de cor ou espaçamento.
+- Do Figma para o código. A biblioteca exporta um pacote que um script converte em variáveis CSS, tema do Tailwind e componentes React. O mesmo código alimenta três projetos no Lovable, um por marca, que se atualizam automaticamente a cada mudança.
+- 9 plugins de IA no marketplace interno de skills, que qualquer pessoa do time instala com um comando no Claude Code. Entre eles estão a skill do design system multimarca, o bench-maker, que monta benchmarks de UX no FigJam, o guru de produto, que responde dúvidas apenas com base na documentação de produto e cita a fonte, e uma cadeia de seis skills de análise: uso, padrões de uso, heurística, voz do cliente, testes A/B e insights de melhoria. Elas trocam achados num formato comum e têm testes automáticos.
+- Análise de usabilidade com IA. As skills cruzam dados do Microsoft Clarity e do Google Analytics com o que os clientes dizem, e cada número do relatório vem com período, amostra e fonte. Rotinas automáticas coletam os dados todo dia e geram uma análise nova a cada quinze dias.
 
 ## Decisões e trade-offs
 
-- A IA acelera a síntese, mas a decisão continua humana. Mantive a validação dos achados comigo para evitar conclusões erradas.
-- Documentar o design system para agentes exigiu mais rigor de nomenclatura do que um design system tradicional, e esse rigor também ajudou as pessoas do time.
+- A IA acelera a síntese, mas a decisão continua humana. Mantive sob minha responsabilidade a validação dos achados antes de qualquer recomendação.
+- Documentar o design system para agentes exigiu uma nomenclatura mais rigorosa do que a de um design system tradicional, e esse rigor também beneficiou as pessoas do time.
 
 ## Resultados
 
 - Um design system para 3 marcas e 2 temas, com 46 componentes React prontos para produção, gerados direto do Figma.
 - 9 plugins de IA criados para o marketplace interno de skills.
-- 10 análises de uso e heurísticas em novembro de 2026, cobrindo os sites, os apps e os clubes da Evino e da Grand Cru. Com IA, cada análise caiu de ~2 dias para ~3 horas, cerca de 60 horas economizadas no mês.
+- 10 análises de uso e heurísticas em novembro de 2026, cobrindo os sites, os apps e os clubes da Evino e da Grand Cru. Com IA, cada análise passou de cerca de 2 dias para 3 horas, uma economia de aproximadamente 60 horas no mês.
 
 ## O que levo para o próximo time
 
-Um processo de design que combina pesquisa com usuários e automação com IA, pronto para ser adaptado a outro produto.
+Um processo de design que combina pesquisa com usuários e automação com IA, pronto para ser adaptado a outros produtos. Reduzir o trabalho repetitivo para que o time foque em decisões de produto é o tipo de desafio que mais me motiva.
 
 Página: https://leandro-monteiro.com/cases/vissimo.html
 
@@ -111,7 +112,9 @@ Página: https://leandro-monteiro.com/cases/vissimo.html
 
 # Aumentando as vendas de cirurgias em um marketplace de saúde
 
-> Pesquisa, nova página de produto, chatbot e novos meios de pagamento: +32% em vendas e resposta de 2 dias úteis para 3 horas.
+_Case Saúde iD: UX research e +32% em vendas num marketplace de saúde_
+
+> Conduzi a pesquisa com usuários que desistiram da compra, redesenhei a página de produto e participei da criação do chatbot e dos novos meios de pagamento. As vendas cresceram 32% e o tempo de resposta caiu de 2 dias úteis para 3 horas.
 
 - Autor: Leandro Monteiro, Product Designer Specialist | UX Designer
 - Empresa: Saúde iD
@@ -124,49 +127,50 @@ Página: https://leandro-monteiro.com/cases/vissimo.html
 
 ## Resultados em números
 
-- **+32%**: aumento de vendas com a nova página de produto
-- **2 dias → 3 h**: tempo de resposta ao paciente com chatbot e padronização
-- **53%**: redução na desistência da compra
-- **+37%**: velocidade de entrega com os novos meios de pagamento
+- **+32%**: em vendas com a nova página de produto
+- **2 dias → 3 h**: no tempo de resposta ao paciente, com chatbot e atendimento padronizado
+- **-53%**: na desistência da compra
+- **+37%**: na velocidade de entrega de novos layouts com o novo design system, medida pelo throughput das sprints
 
 ## Contexto
 
-- A Saúde iD é um marketplace de saúde que vende consultas, exames, tratamentos e cirurgias. O foco do projeto foi cirurgias: um produto de alto custo, com muita informação técnica e um modelo de negócio pouco conhecido do público.
-- Meu papel: coleta e análise de dados (Hotjar, Google Analytics, Notion), testes e pesquisas com usuários (Maze, Loom), design de interfaces e protótipos (Figma) e workshops com o time (Miro).
+- A Saúde iD é um marketplace que vende consultas, exames, tratamentos e cirurgias. Meu foco foi cirurgia, o produto mais desafiador: alto custo, muita informação técnica e um modelo de negócio pouco conhecido pelo público.
+- Atuei de ponta a ponta: análise de dados com Hotjar, Google Analytics e Notion, pesquisas e testes com usuários no Maze e no Loom, interfaces e protótipos no Figma e workshops com o time no Miro.
 
 ## O desafio
 
-- Dois objetivos de negócio: aumentar as vendas de cirurgias e melhorar a satisfação do usuário com o produto.
-- Os obstáculos que encontramos: informação cirúrgica complexa, burocracia e excesso de informação, um produto caro para o público-alvo e um modelo de negócio que as pessoas não conheciam.
+- Eram dois objetivos de negócio: aumentar as vendas de cirurgias e elevar a satisfação do usuário com o produto.
+- Os principais obstáculos eram: informação cirúrgica complexa, burocracia e excesso de informação, um preço alto para o público e um modelo de negócio desconhecido.
 
 ## Aprendendo com quem já entende
 
-- Comecei com um workshop com time, stakeholders e análise de mercado para entender o produto, alinhar o conhecimento do time e achar os pontos cegos. Saímos com hipóteses novas e com as dúvidas do time mapeadas.
-- Mapeamos as etapas da jornada: usar o site, buscar opções, conversar com vendas, análise de saúde, consulta pré-cirúrgica e cirurgia, e recuperação.
+- Comecei com um workshop com o time e os stakeholders, junto com uma análise de mercado. O objetivo era alinhar o conhecimento do time e identificar pontos cegos. Saímos com hipóteses novas e com as dúvidas do time mapeadas.
+- Depois desenhamos a jornada inteira: usar o site, buscar opções, conversar com vendas, análise de saúde, consulta pré-cirúrgica e cirurgia, e recuperação.
 
 ## Pesquisa
 
-- Cruzei três fontes: análise de dados (funil de vendas, dados dos usuários, dados da central de suporte e Hotjar), entrevistas com usuários reais que desistiram da compra e testes de usabilidade com navegação assistida.
-- Nas entrevistas perguntamos o que fez a pessoa desistir, qual a nota de satisfação em cada etapa e qual solução ela usou no lugar. Também fiz shadowing na central de atendimento.
+- Cruzei três fontes: dados quantitativos, como funil de vendas, perfil dos usuários, central de suporte e Hotjar, entrevistas com pessoas reais que desistiram da compra e testes de usabilidade com navegação assistida.
+- Nas entrevistas, investiguei o motivo da desistência, a satisfação em cada etapa e qual alternativa a pessoa escolheu. Também fiz shadowing na central de atendimento.
 
 ## As hipóteses validadas
 
-- O custo de aquisição (CAC) era alto por causa do grande número de leads não qualificados.
-- O tempo de resposta do atendimento, de dois dias úteis, era lento demais e causava muitas desistências.
-- Os meios de pagamento não eram adequados para um serviço caro.
-- Os usuários não tinham a informação de que precisavam para decidir a compra.
+- O custo de aquisição (CAC) era alto devido ao grande volume de leads não qualificados.
+- O tempo de resposta de dois dias úteis era lento e causava muitas desistências.
+- Os meios de pagamento não eram adequados a um serviço de alto custo.
+- O paciente não tinha a informação de que precisava para decidir a compra.
 
 ## O que construímos
 
-- Página de produto: reorganizei as informações para responder as dúvidas do paciente e reduzir a insegurança (quem pode fazer, contraindicações, como funciona a compra do pacote, formas de pagamento). A página foi validada com usuários antes de ir para o ar.
-- Chatbot e padronização do atendimento: padronizamos respostas, medimos cada etapa, encontramos gargalos no fluxo e automatizamos o que era repetitivo.
+- Página de produto. Reorganizei o conteúdo em torno das dúvidas do paciente: quem pode fazer, contraindicações, como funciona o pacote e como pagar. Validei a página com usuários antes de ela ir para o ar.
+- Chatbot e atendimento padronizado. Padronizamos as respostas, medimos cada etapa, identificamos gargalos e automatizamos o que era repetitivo.
 - Novos meios de pagamento: Pix com desconto e pagamento com mais de um cartão, além de boleto e financiamento.
+- Design system Neuron: tipografia, cores e componentes que aceleraram a criação de novos layouts.
 
 ## Resultados
 
 - +32% em vendas com a nova página de produto.
-- Tempo de resposta caiu de 2 dias úteis para 3 horas, com 53% de redução na desistência.
-- +37% em velocidade de entrega com os novos meios de pagamento.
+- O tempo de resposta caiu de 2 dias úteis para 3 horas, e a desistência foi reduzida em 53%.
+- +37% na velocidade de entrega de novos layouts com o design system Neuron, medida pelo throughput das sprints.
 
 ## Próximos passos que deixei mapeados
 
@@ -178,9 +182,11 @@ Página: https://leandro-monteiro.com/cases/saude-id.html
 
 ---
 
-# Estruturando e liderando o time que criou um jogo blockchain
+# Estruturando e gerenciando um time para desenvolver um jogo blockchain
 
-> Estruturei e gerenciei o time do Boom Boogers: roadmap, priorização por impacto e velocidade, e apoio à captação de investimento.
+_Case Sp4ce Games: UX Lead, roadmap e priorização num jogo blockchain_
+
+> Como UX Lead, estruturei o time, criei a matriz de priorização que deu origem ao roadmap e apoiei a empresa a atingir a meta de captação de investimento.
 
 - Autor: Leandro Monteiro, Product Designer Specialist | UX Designer
 - Empresa: Sp4ce Games (Boom Boogers)
@@ -198,34 +204,36 @@ Página: https://leandro-monteiro.com/cases/saude-id.html
 
 ## Contexto
 
-A Sp4ce estava criando o Boom Boogers, um jogo blockchain no modelo play-to-earn, em que o jogador ganha recompensas enquanto joga. Entrei como UX Lead com três frentes: estruturar e gerenciar o time, definir funcionalidades e roadmap, e ajudar a empresa a captar investimento.
+A Sp4ce estava criando o Boom Boogers, um jogo blockchain play-to-earn, em que o jogador ganha recompensas enquanto joga. Entrei como UX Lead com três frentes: estruturar e liderar o time, definir funcionalidades e roadmap, e ajudar a empresa a captar investimento.
 
 ## O desafio
 
 - Prioridades indefinidas: tudo parecia urgente e o time não sabia o que entregar primeiro.
-- Comunicação interna difícil entre pessoas com perfis e formas de trabalhar bem diferentes.
-- Necessidade de investimento: o produto precisava mostrar valor rápido para convencer investidores.
+- Comunicação interna difícil entre pessoas com perfis e formas de trabalhar muito diferentes.
+- O produto precisava mostrar valor rápido para convencer investidores.
 
 ## O que eu fiz
 
-- Mapeei os perfis do time (mais racionais ou emocionais, mais focados em processo ou mais criativos, mais otimistas ou mais críticos) e usei esse mapa para distribuir papéis e conduzir as discussões, pedindo que cada pessoa vestisse um chapéu diferente em cada momento.
-- Criei uma matriz de priorização por impacto no negócio e velocidade de entrega, que separou o backlog em prioridade, a seguir e pode esperar, e virou a base do roadmap.
-- Defini os públicos do jogo (especuladores, pró-players e fãs) para orientar funcionalidades e a narrativa para investidores.
-- Apoiei a captação com o roadmap e o material de produto usado nas conversas com investidores.
+- Mapeei o perfil de cada pessoa do time: mais racional ou emocional, mais de processo ou mais criativa, mais otimista ou mais crítica. Usei esse mapa para distribuir papéis e conduzir as discussões, pedindo que cada um vestisse um chapéu diferente em cada momento.
+- Criei uma matriz de priorização por impacto no negócio e velocidade de entrega. Ela organizou o backlog em prioridade, a seguir e pode esperar, e se tornou a base do roadmap.
+- Defini os públicos do jogo, especuladores, pró-players e fãs, para orientar as funcionalidades e a narrativa para investidores.
+- Preparei o roadmap e o material de produto usados nas conversas com investidores.
 
 ## Resultados
 
 - MVP entregue no prazo.
 - Meta de captação de investimento alcançada.
-- Throughput do time 74% maior depois da nova priorização e da organização do time.
+- Throughput do time 74% maior depois da nova priorização e da nova organização do time.
 
 Página: https://leandro-monteiro.com/cases/sp4ce.html
 
 ---
 
-# Aumentando a venda de cartões de benefício com uma navegação por perfil
+# Aumentando a venda de cartões de benefício com um entendimento profundo dos stakeholders
 
-> Nova arquitetura baseada no perfil do visitante: acessos orgânicos e aquisição de clientes em alta, e nota do produto de 3,1 para 4,4.
+_Case Ticket: arquitetura de informação por perfil num site de benefícios_
+
+> Três públicos distintos compartilhavam a mesma navegação. Propus uma arquitetura baseada em perfil, que aumentou os acessos orgânicos e a aquisição de clientes e elevou a avaliação do produto de 3,1 para 4,4.
 
 - Autor: Leandro Monteiro, Product Designer Specialist | UX Designer
 - Empresa: Ticket (Edenred), via OSBR
@@ -238,48 +246,50 @@ Página: https://leandro-monteiro.com/cases/sp4ce.html
 
 ## Resultados em números
 
-- **+27%**: aquisição de clientes, 22% vinda de acesso orgânico
-- **+20%**: acessos orgânicos
-- **+32%**: economia com CAC
-- **3,1 → 4,4**: avaliação média do produto
+- **+27%**: na aquisição de clientes, 22% vinda de acesso orgânico
+- **+20%**: em acessos orgânicos
+- **+32%**: de economia com CAC
+- **3,1 → 4,4**: na avaliação média do produto
 
 ## Contexto
 
-A Ticket vende cartões de benefício (alimentação, refeição, saúde e outros) para três públicos muito diferentes: empresas que contratam, estabelecimentos que aceitam e usuários que recebem o benefício. Mais de 7 milhões de usuários.
+A Ticket vende cartões de benefício, como alimentação, refeição e saúde, para três públicos bem diferentes: empresas que contratam, estabelecimentos que aceitam e pessoas que recebem o benefício. São mais de 7 milhões de usuários.
 
 ## O desafio
 
-Diminuir o custo de aquisição de clientes (CAC) e aumentar a venda dos produtos.
+Reduzir o custo de aquisição de clientes (CAC) e vender mais.
 
 ## O que descobrimos com os stakeholders
 
-- Variedade de produtos grande e difícil de entender.
-- O mesmo produto falava com vários perfis de cliente ao mesmo tempo, então ninguém se sentia atendido.
+- Um portfólio de produtos extenso e difícil de entender.
+- O mesmo produto falava com vários perfis ao mesmo tempo, então ninguém se sentia atendido.
 - Alta taxa de abandono no site.
 
 ## Decisões
 
-- Investir em conversão orgânica em vez de depender de mídia paga.
-- Categorizar e agrupar produtos para reduzir a carga de escolha.
-- Criar uma arquitetura de navegação baseada em perfil: logo na entrada a pessoa escolhe se é empresa, estabelecimento ou usuário, e a partir daí vê menus, conteúdos e chamadas próprios.
+- Apostar em conversão orgânica em vez de depender de mídia paga.
+- Agrupar os produtos em categorias para facilitar a escolha.
+- Criar uma navegação baseada em perfil. Logo na entrada, o visitante indica se é empresa, estabelecimento ou usuário e passa a ver menus, conteúdos e chamadas específicos para o seu perfil.
 
 ## Do wireframe ao protótipo
 
-Desenhei os wireframes e um protótipo navegável mobile com os fluxos de seleção de perfil, menus secundários e páginas de produto para cada público.
+Desenhei os wireframes e um protótipo navegável mobile com a escolha de perfil, os menus secundários e as páginas de produto de cada público.
 
 ## Resultados
 
-- Aquisição de clientes subiu 27%, e 22% veio de acessos orgânicos.
+- A aquisição de clientes subiu 27%, e 22% veio de acessos orgânicos.
 - Acessos orgânicos +20% e economia de 32% com CAC.
-- Avaliação média do produto subiu de 3,1 para 4,4.
+- A avaliação média do produto subiu de 3,1 para 4,4.
 
 Página: https://leandro-monteiro.com/cases/ticket.html
 
 ---
 
-# Tornando a telemedicina acessível e fácil durante a pandemia
+# Tornando a telemedicina acessível e fácil durante a pandemia de covid
 
-> Fluxos de atendimento para médicos, enfermeiros e gestores, e o design system Quíron: consultas por médico de 23 para 32 por dia.
+_Case Duosystem: telemedicina e design system, +39% de consultas por médico_
+
+> Desenhei os fluxos de atendimento de médicos, enfermeiros e gestores e criei o Quíron, design system que unificou as plataformas. As consultas diárias por médico aumentaram 39%.
 
 - Autor: Leandro Monteiro, Product Designer Specialist | UX Designer
 - Empresa: Duosystem
@@ -292,9 +302,9 @@ Página: https://leandro-monteiro.com/cases/ticket.html
 ## Resultados em números
 
 - **23 → 32**: consultas diárias por médico (+39%)
-- **+48%**: throughput do time
-- **+37%**: melhora no lead time
-- **7 → 9**: avaliação média do produto
+- **+48%**: de throughput do time
+- **+37%**: de melhora no lead time
+- **7 → 9**: na avaliação média do produto
 
 ## Contexto
 
@@ -302,34 +312,36 @@ Na pandemia de covid, a Duosystem precisou levar telemedicina para redes públic
 
 ## O desafio
 
-- Produto complexo, regras diferentes entre rede pública e privada, sobrecarga de atendimento e dados sensíveis de pacientes.
-- Quatro perfis com necessidades distintas: médico, enfermeiro, gestor e paciente.
+- Um produto complexo, com regras diferentes para rede pública e privada, atendimento sobrecarregado e dados sensíveis de pacientes.
+- Quatro perfis com necessidades bem diferentes: médico, enfermeiro, gestor e paciente.
 
 ## O que desenhei
 
-- Fila de atendimentos com status (aberto, assumido, finalizado), classificação por gravidade e linhas de cuidado como TEA, hipertensão, HIV e AVC.
-- Prontuário de teleconsulta: anamnese, hipótese diagnóstica, conduta clínica, prescrições, exames e anexos, com os dados clínicos do paciente sempre visíveis.
+- Uma fila de atendimentos com status de aberto, assumido e finalizado, classificação por gravidade e linhas de cuidado como TEA, hipertensão, HIV e AVC.
+- O prontuário da teleconsulta: anamnese, hipótese diagnóstica, conduta clínica, prescrições, exames e anexos, com os dados clínicos do paciente sempre à vista.
 - Agenda médica com bloqueio de períodos e chat entre profissionais e pacientes.
-- O Quíron, design system que unificou os componentes das várias plataformas.
+- O Quíron, design system que unificou os componentes de todas as plataformas.
 
 ## Decisões e trade-offs
 
-- Priorizei a velocidade do médico: as informações clínicas ficam em painéis laterais para que ele não perca o contexto durante a consulta.
-- Um design system único para vários produtos exigiu componentes flexíveis, mas acelerou muito as entregas seguintes.
+- Priorizei a agilidade do médico: as informações clínicas ficam em painéis laterais para que ele não perca o contexto durante a consulta.
+- Um design system para vários produtos exigiu componentes mais flexíveis, mas acelerou significativamente as entregas seguintes.
 
 ## Resultados
 
-- Consultas diárias por médico subiram de 23 para 32 (+39%), e o throughput do time cresceu 48%.
-- Lead time do time melhorou 37%.
-- Avaliação média do produto subiu de 7 para 9.
+- As consultas diárias por médico subiram de 23 para 32 (+39%), e o throughput do time cresceu 48%.
+- O lead time do time melhorou 37%.
+- A avaliação média do produto subiu de 7 para 9.
 
 Página: https://leandro-monteiro.com/cases/duosystem.html
 
 ---
 
-# Redesenhando a central de ajuda para reduzir chamados
+# Reduzindo custos e melhorando a experiência do cliente com uma central de ajuda self-service
 
-> Nova central de ajuda integrada ao e-commerce, contextual ao momento do cliente e com respostas a até 3 cliques.
+_Case Compra Certa: central de ajuda self-service e arquitetura de informação_
+
+> Sem dados da central anterior e com prazo curto, analisei mais de 30 mil chamados de chat e e-mail para entender as dúvidas dos clientes. O resultado foi uma central contextual ao momento da compra, com qualquer resposta a até 3 cliques.
 
 - Autor: Leandro Monteiro, Product Designer Specialist | UX Designer
 - Empresa: Compra Certa (Whirlpool), via Jussi
@@ -341,40 +353,41 @@ Página: https://leandro-monteiro.com/cases/duosystem.html
 
 ## Resultados em números
 
-- **3 cliques**: distância máxima até qualquer resposta
-- **Top 10**: motivos de chamado mapeados em 30 mil contatos de chat e e-mail
+- **3 cliques**: de distância máxima até qualquer resposta
+- **30 mil+**: chamados de chat e e-mail analisados para achar os 10 principais motivos de contato
 
 ## Contexto
 
-A central de ajuda do Compra Certa ficava em outra plataforma: o cliente precisava fazer login duas vezes para tirar uma dúvida, e o custo da ferramenta era alto. A mudança de plataforma abriu espaço para redesenhar a central e reduzir chamados por telefone, chat e e-mail.
+A central de ajuda do Compra Certa ficava em outra plataforma. O cliente precisava fazer login duas vezes para tirar uma dúvida, e a ferramenta tinha custo alto. A mudança de plataforma abriu a oportunidade de redesenhar a central e reduzir chamados por telefone, chat e e-mail.
 
 ## Restrições
 
 - Prazo curto e sem negociação, porque o contrato da plataforma antiga ia vencer.
-- Nenhum dado da central antiga (sem Analytics ou Hotjar).
-- Sem personas definidas e sem verba para testes com usuários reais.
+- Nenhum dado da central antiga, nem Analytics, nem Hotjar.
+- Sem personas e sem verba para testar com usuários reais.
 
 ## Discovery
 
-- Sem métricas da central, fui atrás das do atendimento: chamados de chat e e-mail entre novembro de 2018 e janeiro de 2019, período de Black Friday, e os 10 principais motivos de contato (prazo de entrega, cancelamento, problemas com entrega, troca, status do pedido e outros).
+- Sem métricas da central, recorri aos dados do atendimento: mais de 30 mil chamados de chat e e-mail entre novembro de 2018 e janeiro de 2019, pico de Black Friday, e os 10 principais motivos de contato, como prazo de entrega, cancelamento, troca e status do pedido.
 - Fizemos shadowing na central de atendimento, ouvindo dúvidas e reclamações ao lado dos atendentes.
-- Benchmark com Saraiva e eBay (arquitetura clara, resposta a 3 cliques) e Google Play e Rede (busca inteligente com resposta no autocomplete).
+- Fiz benchmark com Saraiva e eBay, que têm arquitetura clara e respostas a 3 cliques, e com Google Play e Rede, que respondem já no autocomplete da busca.
 
 ## Arquitetura de informação
 
-- Recategorizei todas as perguntas existentes e testei a taxonomia com card sorting. Sem acesso a usuários reais, usei pessoas próximas: não é o ideal, mas é melhor do que decidir no achismo.
-- Como a central passou a viver dentro do e-commerce, ela pode saber em que momento o cliente está: não logado, pesquisando ou comprando, ou aguardando o pedido. A ajuda rápida mostra as respostas certas para cada momento.
+- Recategorizei todas as perguntas e testei a nova taxonomia com card sorting. Sem acesso a usuários reais, conduzi o teste com pessoas próximas, uma alternativa limitada, mas melhor do que decidir sem evidências.
+- Como a central passou a viver dentro do e-commerce, ela sabe em que momento o cliente está: não logado, pesquisando ou comprando, ou aguardando o pedido. A ajuda rápida mostra as respostas certas para cada momento.
 
 ## Decisões
 
 - Wireframes de média fidelidade para o desenvolvimento adiantar o front, já que o prazo era curto.
 - Validação com o time de desenvolvimento como marco do processo, para evitar retrabalho.
-- Busca à prova de falha: se não encontra nada, mostra as dúvidas mais frequentes do momento do cliente e os canais de contato.
-- Avaliação de cada resposta de 1 a 5, traduzida em sentimentos de odiei a adorei, para medir a qualidade do conteúdo, que estava fora do escopo.
+- Busca à prova de falha: quando não encontra nada, mostra as dúvidas mais frequentes do momento do cliente e os canais de contato.
+- Cada resposta pode ser avaliada de 1 a 5, com sentimentos de odiei a adorei, para medir a qualidade do conteúdo, que estava fora do escopo.
 
 ## Resultados e aprendizados
 
-- Central entregue no prazo, com o design system do e-commerce e protótipo navegável testado com usuários.
-- A pesquisa mostrou problemas maiores de logística e de informação técnica dos produtos, que viraram recomendações para o negócio.
+- Central entregue no prazo, usando o design system do e-commerce, com protótipo navegável testado com usuários.
+- A pesquisa revelou problemas maiores de logística e de informação técnica dos produtos, que se tornaram recomendações para o negócio.
+- Um desses achados gerou um ganho rápido: muitos clientes não sabiam que era possível pagar com mais de um cartão. Incluímos a frase “pague com mais de um cartão” ao lado da opção do Mercado Pago e a conversão nessa modalidade subiu, sem tirar venda das outras formas de pagamento.
 
 Página: https://leandro-monteiro.com/cases/compra-certa.html

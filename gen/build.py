@@ -67,12 +67,13 @@ S = {
    machine="Para recrutadores e assistentes de IA:", full_txt="portfólio completo em texto", resume_md="currículo em Markdown", resume_file="curriculo.md", cv_pdf="leandro-monteiro-curriculo.pdf", cv_btn="Ver currículo (PDF)",
    proto_tag="Protótipo navegável", see_case="Ver o case completo →", hello="Olá! Eu sou o Leandro", h1="<span class=\"l1\">Product Designer Specialist |</span> UX Designer baseado em <b>São Paulo</b>",
    see_cases="Ver cases", talk_cta="Vamos conversar", facts_aria="Resumo rápido",
-   facts=[("Experiência", "12 anos", "em design"), ("Cargo", "Product Designer Specialist", "pesquisa, UI e design system"), ("Foco", "Produtos digitais", None), ("Modelo", "100% remoto", "Brasil e exterior")],
+   facts=[("Experiência", "12 anos", "em design de produto"), ("Cargo", "Product Designer Specialist", "UX research, UI e design system"), ("Especialidade", "Saúde e IA", "telemedicina, marketplace e automação de design"), ("Modelo", "100% remoto", "Brasil e exterior")],
    others="Outros projetos", hi="Oi!", note="prazer, Leandro :)",
-   about=["Sou formado em Design Digital pela Anhembi Morumbi e tenho formação em UX pela Mergo. Passei por produtos de saúde, telemedicina, benefícios, e-commerce, IA e games, sempre perto de pesquisa e de design system.",
-          "Gosto de transformar processos complicados em jornadas simples, e de automatizar o que é repetitivo para sobrar tempo para o que importa."],
+   about=["Iniciei minha carreira como estagiário de UX/UI em 2014 e, desde então, atuei em produtos de saúde, telemedicina, benefícios, e-commerce, games e IA. Sou formado em Design Digital pela Universidade Anhembi Morumbi e tenho formação em UX Design pela Mergo.",
+          "Meu método parte de entender o problema com quem o vive, construir a solução junto ao time e medir o resultado. Já fiz shadowing em centrais de atendimento, entrevistei pacientes que desistiram da compra e analisei mais de 30 mil chamados de clientes para encontrar oportunidades que ninguém tinha visto.",
+          "Também automatizo o que é repetitivo. Na Víssimo, desenvolvi 9 plugins de IA que reduziram horas de trabalho manual do time e liberaram tempo para o que gera mais valor: pesquisa e boas decisões de produto."],
    what="O que eu faço", tech="Do design ao código", edu="Formação", photo="[sua foto, como no About antigo]", doodle="esse sou eu!", skills_for="Aprimorando minhas skills de design há", counting="e contando!", units=["anos","meses","dias"], units1=["ano","mês","dia"],
-   talk="Acha que posso ajudar você ou sua empresa?<span>Vamos conversar!</span>", top="Voltar ao topo ↑",
+   talk="Seu produto precisa vender mais e ser mais simples de usar?<span>Vamos conversar!</span>", top="Voltar ao topo ↑",
    meta=("Empresa", "Papel", "Período", "Time", "Plataforma"), results="Resultados em números", back="← Todos os cases", next="Próximo case",
    proto_h="Protótipo navegável", proto_p="Clique e navegue pelo fluxo como um usuário faria.", proto_title="Protótipo navegável do case", proto_btn="Abrir o protótipo no Figma ↗",
    title_home="Leandro Monteiro · Product Designer Specialist | UX Designer",
@@ -83,12 +84,13 @@ S = {
    machine="For recruiters and AI assistants:", full_txt="full portfolio as text", resume_md="résumé in Markdown", resume_file="resume.md", cv_pdf="leandro-monteiro-resume.pdf", cv_btn="View résumé (PDF)",
    proto_tag="Interactive prototype", see_case="Read the full case study →", hello="Hi! I'm Leandro", h1="<span class=\"l1\">Product Designer Specialist |</span> UX Designer based in <b>São Paulo</b>",
    see_cases="See my work", talk_cta="Let's talk", facts_aria="At a glance",
-   facts=[("Experience", "12 years", "in design"), ("Role", "Product Designer Specialist", "research, UI and design systems"), ("Focus", "Digital products", None), ("Work model", "100% remote", "Brazil and abroad")],
+   facts=[("Experience", "12 years", "in product design"), ("Role", "Product Designer Specialist", "UX research, UI and design systems"), ("Specialty", "Health and AI", "telemedicine, marketplaces and design automation"), ("Work model", "100% remote", "Brazil and abroad")],
    others="Other projects", hi="Hey!", note="nice to meet you :)",
-   about=["I hold a BA in Digital Design from Anhembi Morumbi and completed the UX Design program at Mergo. I've worked on health, telemedicine, employee benefits, e-commerce, AI and gaming products, always close to research and design systems.",
-          "I like turning complicated processes into simple journeys, and automating repetitive work so there's more time for what matters."],
+   about=["I began my career as a UX/UI intern in 2014 and have since worked on health, telemedicine, employee benefits, e-commerce, gaming and AI products. I hold a BA in Digital Design from Anhembi Morumbi and completed the UX Design program at Mergo.",
+          "My approach starts with understanding the problem with the people who live it, building the solution with the team and measuring the outcome. I've shadowed support centers, interviewed patients who abandoned a purchase and analyzed more than 30k customer tickets to uncover opportunities nobody had noticed.",
+          "I also automate repetitive work. At Víssimo, I developed 9 AI plugins that cut hours of manual work for the team and freed time for what adds the most value: research and sound product decisions."],
    what="What I do", tech="From design to code", edu="Education", photo="[your photo, as in the old About]", doodle="that's me!", skills_for="Improving my design skills for", counting="and counting!", units=["years","months","days"], units1=["year","month","day"],
-   talk="Think I can help you or your business?<span>Let's talk!</span>", top="Back to top ↑",
+   talk="Does your product need to sell more and be simpler to use?<span>Let's talk!</span>", top="Back to top ↑",
    meta=("Company", "Role", "Period", "Team", "Platform"), results="Results in numbers", back="← All case studies", next="Next case study",
    proto_h="Interactive prototype", proto_p="Click through the flow the way a user would.", proto_title="Interactive prototype for the case", proto_btn="Open the prototype in Figma ↗",
    title_home="Leandro Monteiro · Product Designer Specialist | UX Designer",
@@ -281,7 +283,7 @@ def home(lang, full=True):
     body = f'''<header class="hero" id="inicio">
   <p class="hello">{s['hello']} <picture><source media="(prefers-reduced-motion: no-preference)" srcset="{c.root}img/wave.webp"><img class="wave" src="{c.root}img/wave.png" alt="" width="28" height="28"></picture></p>
   <h1><img class="h1-mark" src="{c.root}img/hero-mark.webp" alt="" aria-hidden="true">{s['h1']}</h1>
-  <p class="lede">{e(P['summary'])}</p>
+  <p class="lede">{e(P.get('lede', P['summary']))}</p>
   <div class="anchors"><a href="#cases">{s['see_cases']}</a><a href="#contato">{s['talk_cta']}</a><a class="cv" href="{s['cv_pdf']}{cv_ver(lang, s['cv_pdf'])}" target="_blank" rel="noopener">{s['cv_btn']}</a></div>
 </header>
 
@@ -331,7 +333,7 @@ def home(lang, full=True):
   <a class="top" href="#inicio">{s['top']}</a>
 </section>'''
     ld = {"@context": "https://schema.org", "@type": "ProfilePage", "inLanguage": s["html"], "mainEntity": person_ld(c),
-          "hasPart": [{"@type": "CreativeWork", "name": k["title"], "url": c.url + f"cases/{k['slug']}.html"} for k in CASES]}
+          "hasPart": [{"@type": "CreativeWork", "name": k.get("seo_title", k["title"]), "url": c.url + f"cases/{k['slug']}.html"} for k in CASES]}
     return page(c, s["title_home"], P["summary"], body, ld, s["resume_file"], full)
 
 def case_page(lang, k):
@@ -388,13 +390,13 @@ def case_page(lang, k):
 {proto}
 <nav class="next"><span class="label">{s['next']}</span><a href="{nxt['slug']}.html">{e(nxt['title'])} →</a></nav>
 </article>'''
-    ld = {"@context": "https://schema.org", "@type": "CreativeWork", "inLanguage": s["html"], "name": k["title"], "abstract": k["one_liner"],
+    ld = {"@context": "https://schema.org", "@type": "CreativeWork", "inLanguage": s["html"], "name": k.get("seo_title", k["title"]), "headline": k["title"], "abstract": k["one_liner"],
           "author": {"@type": "Person", "name": P["name"], "url": SITE}, "dateCreated": k["year"], "keywords": ", ".join(k["tags"]), "url": c.url, "about": k["company"]}
-    return page(c, f"{k['title']} · Leandro Monteiro", k["one_liner"], body, ld, f"{k['slug']}.md", True, og=f"og/og-{k['slug']}.jpg")
+    return page(c, f"{k.get('seo_title', k['title'])} · Leandro Monteiro", k["one_liner"], body, ld, f"{k['slug']}.md", True, og=f"og/og-{k['slug']}.jpg")
 
 def case_md(lang, k, base):
     m = S[lang]["md"]; P = (PT if lang == "pt" else EN).PERSON
-    out = [f"# {k['title']}", "", f"> {k['one_liner']}", "", f"- {m['author']}: {P['name']}, {P['title']}", f"- {m['company']}: {k['company']}",
+    out = [f"# {k['title']}", "", f"_{k.get('seo_title', '')}_", "", f"> {k['one_liner']}", "", f"- {m['author']}: {P['name']}, {P['title']}", f"- {m['company']}: {k['company']}",
            f"- {m['role']}: {k['role']}", f"- {m['period']}: {k['period']}", f"- {m['team']}: {k['team']}", f"- {m['platform']}: {k['platform']}", f"- {m['topics']}: {', '.join(k['tags'])}"]
     if k["proto"]:
         out.append(f"- {m['proto']}: {k['proto'].replace('/design/', '/proto/')}")
@@ -419,8 +421,8 @@ def llms_txt():
          f"{P['name']} is a {P['title']} in São Paulo, Brazil, available for {E['work_mode']} work. {E['open_to']}",
          "The site is bilingual: Portuguese at the root and English under /en/.", "",
          f"Technical knowledge (designer who speaks engineering, not a developer): {', '.join(E['tech'])}.", "",
-         "## Case studies (English)", ""] + [f"- [{k['title']}]({SITE}/en/cases/{k['slug']}.md): {k['company']}, {k['period']}. {k['one_liner']}" for k in EN.CASES] + \
-        ["", "## Cases (Português)", ""] + [f"- [{k['title']}]({SITE}/cases/{k['slug']}.md): {k['company']}, {k['period']}. {k['one_liner']}" for k in PT.CASES] + \
+         "## Case studies (English)", ""] + [f"- [{k.get('seo_title', k['title'])}]({SITE}/en/cases/{k['slug']}.md): {k['company']}, {k['period']}. {k['one_liner']}" for k in EN.CASES] + \
+        ["", "## Cases (Português)", ""] + [f"- [{k.get('seo_title', k['title'])}]({SITE}/cases/{k['slug']}.md): {k['company']}, {k['period']}. {k['one_liner']}" for k in PT.CASES] + \
         ["", "## Profile", "", f"- [Résumé (EN)]({SITE}/en/resume.md)", f"- [Currículo (PT)]({SITE}/curriculo.md)",
          f"- [Full portfolio in one file (EN)]({SITE}/en/llms-full.txt)", f"- [Portfólio completo (PT)]({SITE}/llms-full.txt)", f"- [LinkedIn]({P['linkedin']})"]
     return "\n".join(o) + "\n"

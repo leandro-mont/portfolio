@@ -1,6 +1,8 @@
-# Increasing surgery sales on a health marketplace
+# Designing the experience of a health marketplace and improving sales
 
-> Research, a new product page, a chatbot and new payment methods: +32% sales and response time down from 2 business days to 3 hours.
+_Saúde iD case study: UX research and +32% sales on a health marketplace_
+
+> I led research with users who abandoned the purchase, redesigned the product page and helped create the chatbot and new payment methods. Sales grew 32% and response time dropped from 2 business days to 3 hours.
 
 - Author: Leandro Monteiro, Product Designer Specialist | UX Designer
 - Company: Saúde iD
@@ -13,49 +15,50 @@
 
 ## Results in numbers
 
-- **+32%**: sales increase with the new product page
-- **2 days → 3 h**: patient response time with chatbot and standardized replies
-- **53%**: fewer purchase drop-offs
-- **+37%**: delivery speed with the new payment methods
+- **+32%**: sales with the new product page
+- **2 days → 3 h**: patient response time, with a chatbot and standardized service
+- **-53%**: purchase drop-offs
+- **+37%**: delivery speed for new layouts with the new design system, measured by sprint throughput
 
 ## Context
 
-- Saúde iD is a health marketplace selling appointments, exams, treatments and surgeries. The project focused on surgeries: an expensive product, full of technical information, with a business model the public barely knew.
-- My role: data collection and analysis (Hotjar, Google Analytics, Notion), user research and testing (Maze, Loom), interface design and prototypes (Figma) and team workshops (Miro).
+- Saúde iD is a marketplace selling appointments, exams, treatments and surgeries. My focus was surgery, the most challenging product: high cost, heavy technical information and a business model few people knew.
+- I worked end to end: data analysis with Hotjar, Google Analytics and Notion, user research and testing with Maze and Loom, interfaces and prototypes in Figma and team workshops in Miro.
 
 ## The challenge
 
-- Two business goals: grow surgery sales and improve user satisfaction with the product.
-- The obstacles: complex surgical information, bureaucracy and information overload, a high price for the target audience and an unfamiliar business model.
+- There were two business goals: increase surgery sales and improve user satisfaction with the product.
+- The main obstacles were: complex surgical information, bureaucracy and information overload, a high price for the audience and an unfamiliar business model.
 
 ## Learning from those who know
 
-- I started with a workshop with the team, stakeholders and a market analysis to understand the product, align the team's knowledge and find blind spots. We left with new hypotheses and the team's open questions mapped.
-- We mapped the journey: using the website, searching for options, talking to sales, health analysis, pre-surgical consultation and surgery, and recovery.
+- I started with a workshop with the team and stakeholders, alongside a market analysis. The goal was to align what everyone knew and find blind spots. We left with new hypotheses and the team's open questions mapped.
+- Then we mapped the whole journey: using the website, searching for options, talking to sales, health analysis, pre-surgical consultation and surgery, and recovery.
 
 ## Research
 
-- I combined three sources: data analysis (sales funnel, user data, support center data and Hotjar), interviews with real users who abandoned the purchase, and assisted-navigation usability tests.
-- In the interviews we asked what made people give up, how satisfied they were at each step and what they used instead. I also shadowed the customer service team.
+- I combined three sources: data, such as the sales funnel, user profiles, support center records and Hotjar, interviews with real people who gave up on the purchase, and assisted-navigation usability tests.
+- In the interviews, I explored why people gave up, their satisfaction at each step and which alternative they chose. I also shadowed the customer service team.
 
 ## Validated hypotheses
 
-- Customer acquisition cost (CAC) was high because of a large number of unqualified leads.
-- A two-business-day response time was far too slow and caused many drop-offs.
-- Payment methods didn't fit an expensive service.
-- Users lacked the information they needed to decide to buy.
+- Customer acquisition cost (CAC) was high because too many unqualified leads came in.
+- A two-business-day response time was too slow and caused many drop-offs.
+- The payment methods were not suited to a high-cost service.
+- Patients didn't have the information they needed to decide.
 
 ## What we built
 
-- Product page: I reorganized the information to answer patients' questions and reduce insecurity (who can have it, contraindications, how the package purchase works, payment options). The page was validated with users before launch.
-- Chatbot and standardized service: we standardized replies, measured each step, found bottlenecks and automated what was repetitive.
-- New payment methods: Pix with a discount and paying with more than one card, plus bank slip and financing.
+- Product page. I reorganized everything around patients' questions: who can have the surgery, contraindications, how the package works and how to pay. I validated the page with users before launch.
+- Chatbot and standardized service. We standardized replies, measured each step, found the bottlenecks and automated what was repetitive.
+- New payment methods: Pix with a discount and paying with more than one card, on top of bank slip and financing.
+- Neuron design system: typography, colors and components that sped up the creation of new layouts.
 
 ## Results
 
 - +32% sales with the new product page.
-- Response time dropped from 2 business days to 3 hours, with 53% fewer drop-offs.
-- +37% delivery speed with the new payment methods.
+- Response time dropped from 2 business days to 3 hours, and drop-offs fell 53%.
+- +37% delivery speed for new layouts with the Neuron design system, measured by sprint throughput.
 
 ## Next steps I mapped
 

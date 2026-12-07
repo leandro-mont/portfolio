@@ -1,6 +1,8 @@
-# Selling more benefit cards with profile-based navigation
+# Increasing benefit card sales through deep stakeholder understanding
 
-> A new architecture based on who is visiting: organic traffic and customer acquisition up, and product rating from 3.1 to 4.4.
+_Ticket case study: profile-based information architecture for a benefits website_
+
+> Three distinct audiences shared the same navigation. I proposed a profile-based architecture that increased organic traffic and customer acquisition and raised the product rating from 3.1 to 4.4.
 
 - Author: Leandro Monteiro, Product Designer Specialist | UX Designer
 - Company: Ticket (Edenred), through OSBR
@@ -20,27 +22,27 @@
 
 ## Context
 
-Ticket sells benefit cards (meal, food, health and more) to three very different audiences: companies that buy them, merchants that accept them and employees who receive them. More than 7 million users.
+Ticket sells benefit cards, such as meal, food and health, to three very different audiences: companies that buy them, merchants that accept them and people who receive them. More than 7 million users.
 
 ## The challenge
 
-Lower customer acquisition cost (CAC) and increase product sales.
+Lower customer acquisition cost (CAC) and sell more.
 
 ## What we learned from stakeholders
 
 - A large product range that was hard to understand.
-- The same product spoke to several customer profiles at once, so nobody felt addressed.
+- The same product spoke to several profiles at once, so nobody felt addressed.
 - A high abandonment rate on the website.
 
 ## Decisions
 
-- Invest in organic conversion instead of relying on paid media.
-- Categorize and group products to reduce choice overload.
-- Create a profile-based navigation architecture: right at the start visitors pick company, merchant or employee, and from then on see their own menus, content and calls to action.
+- Bet on organic conversion instead of relying on paid media.
+- Group products into categories to make choosing easier.
+- Create profile-based navigation. Right at the start visitors say whether they're a company, a merchant or a cardholder, and from then on they see menus, content and calls to action made for them.
 
 ## From wireframe to prototype
 
-I designed the wireframes and a mobile interactive prototype with the profile selection, secondary menus and product pages for each audience.
+I designed the wireframes and a mobile interactive prototype with profile selection, secondary menus and product pages for each audience.
 
 ## Results
 
