@@ -2,7 +2,7 @@
 
 _Ticket case study: profile-based information architecture for a benefits website_
 
-> Three distinct audiences shared the same navigation. I proposed a profile-based architecture that increased organic traffic and customer acquisition and raised the product rating from 3.1 to 4.4.
+> Three distinct audiences shared a single portal. We created a home page that works as a gateway and a dedicated portal for each profile: +20% organic traffic, +27% new customers, 32% CAC savings and a rating from 3.1 to 4.4.
 
 - Author: Leandro Monteiro, Product Designer Specialist | UX Designer
 - Company: Ticket (Edenred), through OSBR
@@ -15,9 +15,9 @@ _Ticket case study: profile-based information architecture for a benefits websit
 
 ## Results in numbers
 
-- **+27%**: customer acquisition, 22% from organic traffic
+- **+27%**: new customer acquisition, 22% from organic traffic
 - **+20%**: organic traffic
-- **+32%**: CAC savings
+- **+32%**: savings on customer acquisition cost (CAC)
 - **3.1 → 4.4**: average product rating
 
 ## Context
@@ -26,7 +26,7 @@ Ticket sells benefit cards, such as meal, food and health, to three very differe
 
 ## The challenge
 
-Lower customer acquisition cost (CAC) and sell more.
+Lower customer acquisition cost (CAC) and sell more by growing organic traffic and new customers. Until then, every audience was mixed into a single portal.
 
 ## What we learned from stakeholders
 
@@ -38,7 +38,7 @@ Lower customer acquisition cost (CAC) and sell more.
 
 - Bet on organic conversion instead of relying on paid media.
 - Group products into categories to make choosing easier.
-- Create profile-based navigation. Right at the start visitors say whether they're a company, a merchant or a cardholder, and from then on they see menus, content and calls to action made for them.
+- Split the website by profile. The home page became a gateway: visitors say whether they're a company, a merchant or a cardholder and enter their own portal, with menus, content and a clearer tone of voice for their profile.
 
 ## From wireframe to prototype
 
@@ -46,8 +46,8 @@ I designed the wireframes and a mobile interactive prototype with profile select
 
 ## Results
 
-- Customer acquisition rose 27%, with 22% coming from organic traffic.
-- Organic traffic +20% and 32% savings on CAC.
+- New customer acquisition rose 27%, with 22% coming from organic traffic.
+- Organic traffic grew 20%, with 32% savings on CAC.
 - Average product rating rose from 3.1 to 4.4.
 
 Page: https://leandro-monteiro.com/en/cases/ticket.html
