@@ -5,6 +5,9 @@ import os, re, sys, json, base64, subprocess, tempfile, html
 from data import CV, CL, EMAIL, SITE, LINKEDIN, PHONE_PRIVATE
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
 def b64(p): return base64.b64encode(open(os.path.join(HERE, p), "rb").read()).decode()
+def qr_black(lang):  # QR preto (pedido do Leandro em 02/12)
+    svg = open(os.path.join(HERE, "qr-" + lang + ".svg"), encoding="utf-8").read().replace("#490e6c", "#000")
+    return base64.b64encode(svg.encode()).decode()
 def icon(k): return open(os.path.join(HERE, "icons", k + ".svg")).read()
 E = html.escape
 FONTS = "<link href='https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600&family=Roboto:wght@400;500;700&display=swap' rel='stylesheet'>"
@@ -49,6 +52,20 @@ aside section{margin-bottom:22px;break-inside:avoid} aside section:last-child{ma
 aside p,.name,.lang,.spec,.job h3,.job p,.job li,.edu b,.edu span{font-size:20px;line-height:32px}
 .job h3 a.case{font-size:18px;white-space:nowrap} .ct-r{font-size:18px} .chip{font-size:17px} .who p{font-size:20px}
 .top{margin-bottom:28px} .top h1{font-family:Quicksand,sans-serif;font-weight:500;font-size:44px;line-height:52px;color:#490e6c;margin:0} .top div{font-family:Quicksand,sans-serif;font-size:24px;line-height:34px;color:#5b5b5b;margin-top:4px}
+/* barra esquerda refeita (02/12): foto grande, mais respiro, contato enxuto */
+aside{padding:32px 34px 6px}
+.who{margin:0 0 4px;text-align:left} .who h1{font-size:40px;line-height:48px} .who p{margin:4px 0 0!important}
+.photo,.private .photo{width:264px;margin:30px auto 14px;position:relative;left:-19px} /* photo-site.webp = mesma colagem do About do site; left centraliza o blob, não os rabiscos */
+
+aside section,.private aside section{margin-bottom:28px}
+aside h2{font-size:28px;line-height:36px;margin:0 0 8px}
+.name.ico{display:flex;align-items:flex-start;gap:12px} .name.ico img{width:30px;height:30px;flex:none;margin-top:1px}
+.ct{gap:20px} .qr{width:112px} .qr img{width:112px;height:112px}
+.ct-rows{display:flex;flex-direction:column;gap:6px} .ct-r{gap:12px;font-size:19px!important}
+aside p,.name,.lang,.who p{line-height:30px}
+.spec{padding:8px 14px;margin-bottom:8px}
+/* 07/12: página sem faixa branca no fim: margem do PDF 0, respiro dentro do body e coluna até o pé da página */
+@page{size:A4;margin:0} body{padding:44px 0} .wrap{min-height:1944px}
 """
 def cv_html(d, private=False):
     h = d["h"]
@@ -68,12 +85,11 @@ def cv_html(d, private=False):
 <body class="dots{' private' if private else ''}"><div class="wrap">
 <aside>
  <div class="who"><h1>{E(d["name"])}</h1><p>{E(d["title"])}</p></div>
- <img class="photo" src="data:image/webp;base64,{b64('photo.webp')}" alt="">
+ <img class="photo" src="data:image/webp;base64,{b64('photo-site.webp')}" alt="">
  <section><h2>{h["info"]}</h2><p class="name">{E(d["fullname"])}</p><p class="name">{E(d["location"])}</p></section>
- <section><h2>{h["contact"]}</h2><div class="ct"><a class="qr" href="{d["contact_url"]}"><img src="data:image/svg+xml;base64,{b64('qr-' + d["lang"][:2] + '.svg')}" alt="QR code"></a><div class="ct-rows">
+ <section><h2>{h["contact"]}</h2><div class="ct"><a class="qr" href="{d["contact_url"]}"><img src="data:image/svg+xml;base64,{qr_black(d["lang"][:2])}" alt="QR code"></a><div class="ct-rows">
    <a class="ct-r" href="https://{SITE}">{SITE}</a>
-   <a class="ct-r" href="mailto:{EMAIL}">{EMAIL}</a>
-   {phone_row}<a class="ct-r" href="https://www.{LINKEDIN}/">{LINKEDIN.replace("linkedin.com/in/","in/")}</a>
+   {phone_row}
   </div></div></section>
  <section><h2>{h["about"]}</h2>{"".join(f"<p>{E(p)}</p>" for p in d["about"])}</section>
  <section><h2>{h["spec"]}</h2>{spec}</section>
@@ -131,13 +147,13 @@ def cl_html(d, fill=None):
 <p style="margin-bottom:0">{E(d["close"])}</p>{SIG}<p>Leandro Monteiro</p></div>
 </div></body></html>'''
 
-def pdf(doc, out):
+def pdf(doc, out, mm=12):
     os.makedirs(os.path.dirname(out), exist_ok=True)
     tmp = os.path.join(tempfile.gettempdir(), "cvdoc.html"); open(tmp, "w", encoding="utf-8").write(doc)
     lbl = os.path.join(tempfile.gettempdir(), "cvcase.png")
     js = f"""const {{chromium}}=require('playwright');(async()=>{{const b=await chromium.launch();const p=await b.newPage({{viewport:{{width:1440,height:2000}},deviceScaleFactor:4}});
 await p.goto('file://{tmp}',{{waitUntil:'networkidle'}});await p.evaluate(()=>document.fonts.ready);
-await p.pdf({{path:{json.dumps(out)},format:'A4',scale:{794/1440:.4f},printBackground:true,preferCSSPageSize:false,margin:{{top:'12mm',bottom:'12mm',left:0,right:0}}}});
+await p.pdf({{path:{json.dumps(out)},format:'A4',scale:{794/1440:.4f},printBackground:true,preferCSSPageSize:false,margin:{{top:'{mm}mm',bottom:'{mm}mm',left:0,right:0}}}});
 const a=await p.$('a.case');if(a){{await p.addStyleTag({{content:'a.case{{color:#6a3fa0!important}}'}});await a.screenshot({{path:{json.dumps(lbl)},omitBackground:true}});}}
 await b.close();}})();"""
     if os.path.exists(lbl): os.remove(lbl)
@@ -191,8 +207,8 @@ if __name__ == "__main__":
         lang = sys.argv[2]; fill = json.loads(sys.argv[3]); out = sys.argv[4]
         pdf(cl_html(CL[lang], fill), os.path.abspath(out)); sys.exit()
     for lang, d in CV.items():
-        pdf(cv_html(d), os.path.join(HERE, "out", d["file"]))  # build.py copia para site/
-        pdf(cv_html(d, private=True), os.path.join(ROOT, "cartas", d["private_file"]))  # com telefone: só project files
+        pdf(cv_html(d), os.path.join(HERE, "out", d["file"]), mm=0)  # build.py copia para site/
+        pdf(cv_html(d, private=True), os.path.join(ROOT, "cartas", d["private_file"]), mm=0)  # com telefone: só project files
         if d.get("old"):  # nome antigo continua existindo (links já enviados)
             import shutil; shutil.copyfile(os.path.join(HERE, "out", d["file"]), os.path.join(HERE, "out", d["old"]))
     for lang, d in CL.items():
