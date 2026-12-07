@@ -206,10 +206,13 @@ if __name__ == "__main__":
     if len(sys.argv) > 1 and sys.argv[1] == "carta":
         lang = sys.argv[2]; fill = json.loads(sys.argv[3]); out = sys.argv[4]
         pdf(cl_html(CL[lang], fill), os.path.abspath(out)); sys.exit()
+    public_only = "--public" in sys.argv  # GitHub Actions: só os PDFs públicos (telefone e assinatura não estão no repo)
     for lang, d in CV.items():
         pdf(cv_html(d), os.path.join(HERE, "out", d["file"]), mm=0)  # build.py copia para site/
-        pdf(cv_html(d, private=True), os.path.join(ROOT, "cartas", d["private_file"]), mm=0)  # com telefone: só project files
         if d.get("old"):  # nome antigo continua existindo (links já enviados)
             import shutil; shutil.copyfile(os.path.join(HERE, "out", d["file"]), os.path.join(HERE, "out", d["old"]))
+        if public_only: continue
+        pdf(cv_html(d, private=True), os.path.join(ROOT, "cartas", d["private_file"]), mm=0)  # com telefone: só project files
     for lang, d in CL.items():
+        if public_only: break
         pdf(cl_html(d), os.path.join(ROOT, "cartas", d["file"]))

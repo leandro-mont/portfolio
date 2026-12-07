@@ -1,10 +1,21 @@
-# Publica o site no HostGator a cada push no main (pull do repositório no cPanel + deploy via .cpanel.yml).
+# Gera e publica o site no HostGator a cada push no main.
+# 1. Gera os PDFs públicos do currículo (gen/cv/make.py --public) e o site (gen/build.py) a partir do repositório,
+#    que é a ÚNICA fonte. Se algo mudou, faz um commit "Site gerado" no main.
+# 2. Pull do repositório no cPanel + deploy via .cpanel.yml.
+# 3. Confere no ar que o currículo publicado é exatamente o que acabou de ser gerado.
 # Precisa do segredo CPANEL_TOKEN (cPanel > Gerenciar tokens de API) em Settings > Secrets and variables > Actions.
+# Em pull requests só roda a geração (sem commit e sem deploy), para pegar erro antes do merge.
 name: Deploy HostGator
 on:
   push:
     branches: [main]
+  pull_request:
   workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: deploy-${{ github.ref }}
+  cancel-in-progress: false
 jobs:
   deploy:
     runs-on: ubuntu-latest
@@ -12,20 +23,68 @@ jobs:
       CP: https://br420.hostgator.com.br:2083/execute
       AUTH: "cpanel lean4982:${{ secrets.CPANEL_TOKEN }}"
       REPO: "%2Fhome1%2Flean4982%2Frepositories%2Fportfolio"
+      NODE_PATH: ${{ github.workspace }}/node_modules
     steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Instalar Chromium (Playwright) para gerar os PDFs
+        run: |
+          npm install --no-save --no-package-lock playwright
+          npx playwright install --with-deps chromium
+      - name: Gerar currículo público e site
+        run: |
+          cd gen/cv && python3 make.py --public && cd ..
+          python3 build.py
+      - name: Conferir que cada currículo tem 1 página
+        run: |
+          sudo apt-get install -y poppler-utils >/dev/null
+          for f in site/curriculo-leandro-monteiro.pdf site/en/resume-leandro-monteiro.pdf; do
+            p=$(pdfinfo "$f" | awk '/^Pages:/{print $2}')
+            [ "$p" = "1" ] || { echo "$f tem $p páginas"; exit 1; }
+          done
+      - name: Salvar o que foi gerado no main
+        if: github.event_name != 'pull_request'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898+github-actions[bot]@users.noreply.github.com"
+          git add site gen/cv/out
+          if git diff --cached --quiet; then echo "Nada novo para salvar"; else
+            git commit -m "Site gerado a partir de ${GITHUB_SHA::7}" && git push origin HEAD:main
+          fi
+          echo "SHA=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
       - name: Atualizar repositório no cPanel
+        if: github.event_name != 'pull_request'
         run: |
           r=$(curl -sS -H "Authorization: $AUTH" "$CP/VersionControl/update?repository_root=$REPO&branch=main")
           echo "$r" | grep -q '"status":1' || { echo "$r"; exit 1; }
       - name: Esperar o pull terminar
+        if: github.event_name != 'pull_request'
         run: |
-          for i in $(seq 1 20); do
+          for i in $(seq 1 24); do
             head=$(curl -sS -H "Authorization: $AUTH" "$CP/VersionControl/retrieve" | grep -o '"identifier":"[0-9a-f]*"' | head -1 | cut -d'"' -f4)
-            [ "$head" = "$GITHUB_SHA" ] && exit 0
+            [ "$head" = "$SHA" ] && exit 0
             sleep 5
           done
-          echo "O cPanel ainda não tem o commit $GITHUB_SHA (tem $head)"; exit 1
+          echo "O cPanel ainda não tem o commit $SHA (tem $head)"; exit 1
       - name: Deploy (copia site/ para public_html)
+        if: github.event_name != 'pull_request'
         run: |
           r=$(curl -sS -H "Authorization: $AUTH" "$CP/VersionControlDeployment/create?repository_root=$REPO")
           echo "$r" | grep -q '"status":1' || { echo "$r"; exit 1; }
+      - name: Conferir no ar que o currículo publicado é o recém-gerado
+        if: github.event_name != 'pull_request'
+        run: |
+          for f in leandro-monteiro-curriculo.pdf en/leandro-monteiro-resume.pdf; do
+            want=$(sha256sum "site/$f" | cut -d' ' -f1); ok=
+            for i in $(seq 1 12); do
+              got=$(curl -sS "https://leandro-monteiro.com/$f?nocache=$GITHUB_RUN_ID-$i" | sha256sum | cut -d' ' -f1)
+              [ "$got" = "$want" ] && { ok=1; break; }
+              sleep 10
+            done
+            [ -n "$ok" ] || { echo "No ar, $f não é o que foi gerado agora"; exit 1; }
+          done
