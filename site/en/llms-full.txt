@@ -53,7 +53,9 @@ Figma, Miro, Maze, Hotjar, Google Analytics, Microsoft Clarity, Notion, Loom, Cl
 
 ---
 
-# AI in design: analyses from 2 days to 3 hours, and one design system for 3 brands
+# I taught AI to do the design team's boring work
+
+_Víssimo case study: AI applied to design, multi-brand design system and design to code_
 
 > I built 9 AI plugins, an AI-first design system for Víssimo, Grand Cru and Evino, and a workflow that takes Figma straight to React. Usage analyses alone saved about 60 hours in one month.
 
@@ -108,7 +110,9 @@ Page: https://leandro-monteiro.com/en/cases/vissimo.html
 
 ---
 
-# +32% surgery sales on a health marketplace
+# Nobody buys surgery on impulse
+
+_Saúde iD case study: UX research and +32% sales on a health marketplace_
 
 > I listened to people who gave up on buying, redesigned the product page and helped create the chatbot and new payment options. Sales grew 32% and patients got answers in 3 hours instead of 2 business days.
 
@@ -177,7 +181,9 @@ Page: https://leandro-monteiro.com/en/cases/saude-id.html
 
 ---
 
-# Leading a blockchain game team: MVP on schedule and +74% throughput
+# When everything is urgent, nothing is
+
+_Sp4ce Games case study: UX Lead, roadmap and prioritization for a blockchain game_
 
 > I joined as UX Lead on a team where everything was urgent. I organized the people, created the prioritization matrix that became the roadmap and helped the company hit its fundraising goal.
 
@@ -222,7 +228,9 @@ Page: https://leandro-monteiro.com/en/cases/sp4ce.html
 
 ---
 
-# Profile-based navigation to sell more benefit cards: rating from 3.1 to 4.4
+# One website, three audiences, and none of them felt at home
+
+_Ticket case study: profile-based information architecture for a benefits website_
 
 > Three audiences were fighting over the same website. I split the navigation by profile right at the entrance, organic traffic and customer acquisition went up, and the product rating went from 3.1 to 4.4.
 
@@ -276,7 +284,9 @@ Page: https://leandro-monteiro.com/en/cases/ticket.html
 
 ---
 
-# Telemedicine during the pandemic: from 23 to 32 consultations per doctor a day
+# Doctors should look at the patient, not the system
+
+_Duosystem case study: telemedicine and design system, +39% consultations per doctor_
 
 > I designed the care flows for doctors, nurses and managers and created Quíron, the design system that unified the platforms. Each doctor went on to do 39% more consultations a day.
 
@@ -326,7 +336,9 @@ Page: https://leandro-monteiro.com/en/cases/duosystem.html
 
 ---
 
-# A help center where customers solve things on their own, with every answer within 3 clicks
+# Redesigning a help center with zero data and a deadline for yesterday
+
+_Compra Certa case study: self-service help center and information architecture_
 
 > With no data from the old help center and a tight deadline, I dug into more than 30k chat and e-mail tickets to learn what customers were asking. The result was a help center that knows where the customer is in the purchase and answers within 3 clicks.
 

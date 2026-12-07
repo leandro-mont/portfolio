@@ -1,4 +1,6 @@
-# IA no design: análises de 2 dias em 3 horas e um design system para 3 marcas
+# Ensinei a IA a fazer o trabalho chato do time de design
+
+_Case Víssimo: IA aplicada a design, design system multimarca e design to code_
 
 > Criei 9 plugins de IA, um design system AI first para Víssimo, Grand Cru e Evino e um fluxo que leva o Figma direto para React. Só nas análises de uso, foram cerca de 60 horas economizadas em um mês.
 

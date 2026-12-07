@@ -1,4 +1,6 @@
-# Telemedicina na pandemia: de 23 para 32 consultas por médico por dia
+# O médico tem que olhar para o paciente, não para o sistema
+
+_Case Duosystem: telemedicina e design system, +39% de consultas por médico_
 
 > Desenhei os fluxos de atendimento de médicos, enfermeiros e gestores e criei o Quíron, design system que unificou as plataformas. Cada médico passou a fazer 39% mais consultas por dia.
 

@@ -1,4 +1,6 @@
-# AI in design: analyses from 2 days to 3 hours, and one design system for 3 brands
+# I taught AI to do the design team's boring work
+
+_Víssimo case study: AI applied to design, multi-brand design system and design to code_
 
 > I built 9 AI plugins, an AI-first design system for Víssimo, Grand Cru and Evino, and a workflow that takes Figma straight to React. Usage analyses alone saved about 60 hours in one month.
 

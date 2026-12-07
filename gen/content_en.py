@@ -55,7 +55,7 @@ T = {
  "vissimo": dict(
   period="May 2026 to Nov 2026", role="UX Designer Specialist (consultant)", team="[CONFIRM team size]", platform="Wine e-commerce sites and apps (web, iOS and Android) and internal systems",
   tags=["AI applied to design", "AI-first design system", "Design to code", "Automation"],
-  title="AI in design: analyses from 2 days to 3 hours, and one design system for 3 brands",
+  title="I taught AI to do the design team's boring work", seo_title="Víssimo case study: AI applied to design, multi-brand design system and design to code",
   one_liner="I built 9 AI plugins, an AI-first design system for Víssimo, Grand Cru and Evino, and a workflow that takes Figma straight to React. Usage analyses alone saved about 60 hours in one month.",
   results=[("1 design system", "for 3 brands (Víssimo, Grand Cru and Evino), with light and dark themes and WCAG AA accessibility built in"),
            ("9 plugins", "I built for the internal AI skills marketplace: design system, product analysis, benchmarking and product knowledge"),
@@ -80,7 +80,7 @@ T = {
  "saude-id": dict(
   period="Jun 2022 to Nov 2023", role="Senior Product Designer (UX/UI)", team="Product, sales, support and engineering [CONFIRM]", platform="Web marketplace (mobile and desktop) and customer service",
   tags=["Marketplace", "UX Research", "Conversion", "Chatbot"],
-  title="+32% surgery sales on a health marketplace",
+  title="Nobody buys surgery on impulse", seo_title="Saúde iD case study: UX research and +32% sales on a health marketplace",
   one_liner="I listened to people who gave up on buying, redesigned the product page and helped create the chatbot and new payment options. Sales grew 32% and patients got answers in 3 hours instead of 2 business days.",
   results=[("+32%", "sales with the new product page"), ("2 days → 3 h", "patient response time, with a chatbot and standardized service"), ("-53%", "purchase drop-offs"), ("+37%", "delivery speed with the new payment methods")],
   sections=[
@@ -102,7 +102,7 @@ T = {
  "ticket": dict(
   period="2020", role="Senior Product Designer (UX/UI)", team="[CONFIRM]", platform="Marketing and sales website (mobile first)",
   tags=["Employee benefits", "Information architecture", "Organic conversion", "Stakeholders"],
-  title="Profile-based navigation to sell more benefit cards: rating from 3.1 to 4.4",
+  title="One website, three audiences, and none of them felt at home", seo_title="Ticket case study: profile-based information architecture for a benefits website",
   one_liner="Three audiences were fighting over the same website. I split the navigation by profile right at the entrance, organic traffic and customer acquisition went up, and the product rating went from 3.1 to 4.4.",
   results=[("+27%", "customer acquisition, 22% from organic traffic [CONFIRM]"), ("+20%", "organic traffic [CONFIRM]"), ("+32%", "CAC savings [CONFIRM]"), ("3.1 → 4.4", "average product rating")],
   sections=[
@@ -116,7 +116,7 @@ T = {
  "duosystem": dict(
   period="Oct 2020 to Oct 2021", role="Senior Product Designer (UX/UI)", team="[CONFIRM]", platform="Telemedicine web platforms (TeleMed24h, TO Saúde, Alô Médico)",
   tags=["Telemedicine", "Design System", "Public health"],
-  title="Telemedicine during the pandemic: from 23 to 32 consultations per doctor a day",
+  title="Doctors should look at the patient, not the system", seo_title="Duosystem case study: telemedicine and design system, +39% consultations per doctor",
   one_liner="I designed the care flows for doctors, nurses and managers and created Quíron, the design system that unified the platforms. Each doctor went on to do 39% more consultations a day.",
   results=[("23 → 32", "daily consultations per doctor (+39%)"), ("+48%", "team throughput"), ("+37%", "lead time improvement [CONFIRM]"), ("7 → 9", "average product rating")],
   sections=[
@@ -132,7 +132,7 @@ T = {
  "sp4ce": dict(
   period="Oct 2021 to Sep 2022", role="UX Lead", team="Game product and engineering team", platform="Play-to-earn blockchain game (web)",
   tags=["Leadership", "Roadmap", "Prioritization", "Games"],
-  title="Leading a blockchain game team: MVP on schedule and +74% throughput",
+  title="When everything is urgent, nothing is", seo_title="Sp4ce Games case study: UX Lead, roadmap and prioritization for a blockchain game",
   one_liner="I joined as UX Lead on a team where everything was urgent. I organized the people, created the prioritization matrix that became the roadmap and helped the company hit its fundraising goal.",
   results=[("+74%", "team throughput"), ("MVP", "delivered on schedule"), ("Goal", "investment target reached")],
   sections=[
@@ -147,7 +147,7 @@ T = {
  "compra-certa": dict(
   period="Nov 2018 to 2019 [CONFIRM]", role="Senior Product Designer (UX/UI)", team="UX and engineering", platform="E-commerce help center (mobile and desktop)",
   tags=["E-commerce", "Self-service", "Information architecture", "Card sorting"],
-  title="A help center where customers solve things on their own, with every answer within 3 clicks",
+  title="Redesigning a help center with zero data and a deadline for yesterday", seo_title="Compra Certa case study: self-service help center and information architecture",
   one_liner="With no data from the old help center and a tight deadline, I dug into more than 30k chat and e-mail tickets to learn what customers were asking. The result was a help center that knows where the customer is in the purchase and answers within 3 clicks.",
   results=[("3 clicks", "maximum distance to any answer"), ("30k+", "chat and e-mail tickets analyzed to find the top 10 contact reasons")],
   sections=[

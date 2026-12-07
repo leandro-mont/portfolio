@@ -1,4 +1,6 @@
-# Leading a blockchain game team: MVP on schedule and +74% throughput
+# When everything is urgent, nothing is
+
+_Sp4ce Games case study: UX Lead, roadmap and prioritization for a blockchain game_
 
 > I joined as UX Lead on a team where everything was urgent. I organized the people, created the prioritization matrix that became the roadmap and helped the company hit its fundraising goal.
 

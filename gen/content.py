@@ -65,7 +65,8 @@ CASES = [
   "team": "[CONFIRMAR tamanho e composição do time]",
   "platform": "E-commerces e apps de vinho (web, iOS e Android) e sistemas internos",
   "tags": ["IA aplicada a design", "Design System AI first", "Design to code", "Automação"],
-  "title": "IA no design: análises de 2 dias em 3 horas e um design system para 3 marcas",
+  "title": "Ensinei a IA a fazer o trabalho chato do time de design",
+  "seo_title": "Case Víssimo: IA aplicada a design, design system multimarca e design to code",
   "one_liner": "Criei 9 plugins de IA, um design system AI first para Víssimo, Grand Cru e Evino e um fluxo que leva o Figma direto para React. Só nas análises de uso, foram cerca de 60 horas economizadas em um mês.",
   "proto": None,
   "results": [
@@ -113,7 +114,8 @@ CASES = [
   "team": "Produto, vendas, atendimento e desenvolvimento [CONFIRMAR]",
   "platform": "Marketplace web (mobile e desktop) e atendimento",
   "tags": ["Marketplace", "UX Research", "Conversão", "Chatbot"],
-  "title": "+32% em vendas de cirurgias num marketplace de saúde",
+  "title": "Ninguém compra uma cirurgia por impulso",
+  "seo_title": "Case Saúde iD: UX research e +32% em vendas num marketplace de saúde",
   "one_liner": "Ouvi quem desistiu da compra, redesenhei a página de produto e ajudei a criar o chatbot e os novos pagamentos. As vendas subiram 32% e o atendimento passou a responder em 3 horas, não em 2 dias úteis.",
   "proto": "https://www.figma.com/design/SpAaoEYLvPVuB4k8oqfmCq/",
   "results": [
@@ -172,7 +174,8 @@ CASES = [
   "team": "Time de produto e desenvolvimento do jogo",
   "platform": "Jogo blockchain play-to-earn (web)",
   "tags": ["Liderança", "Roadmap", "Priorização", "Games"],
-  "title": "Liderando o time de um jogo blockchain: MVP no prazo e +74% de throughput",
+  "title": "Quando tudo é urgente, nada é",
+  "seo_title": "Case Sp4ce Games: UX Lead, roadmap e priorização num jogo blockchain",
   "one_liner": "Entrei como UX Lead num time em que tudo era urgente. Organizei as pessoas, criei a matriz de priorização que virou o roadmap e ajudei a empresa a bater a meta de captação.",
   "proto": None,
   "results": [
@@ -212,7 +215,8 @@ CASES = [
   "team": "[CONFIRMAR]",
   "platform": "Site institucional e de vendas (mobile first)",
   "tags": ["Benefícios", "Arquitetura de informação", "Conversão orgânica", "Stakeholders"],
-  "title": "Navegação por perfil para vender mais cartões de benefício: nota de 3,1 para 4,4",
+  "title": "Um site para três públicos, e nenhum se sentia em casa",
+  "seo_title": "Case Ticket: arquitetura de informação por perfil num site de benefícios",
   "one_liner": "Três públicos disputavam o mesmo site. Separei a navegação por perfil logo na entrada, os acessos orgânicos e a aquisição de clientes subiram e a avaliação do produto foi de 3,1 para 4,4.",
   "proto": "https://www.figma.com/design/NQ5R116g1B1UaXXjT0fnhv/",
   "results": [
@@ -258,7 +262,8 @@ CASES = [
   "team": "[CONFIRMAR]",
   "platform": "Plataformas web de telemedicina (TeleMed24h, TO Saúde, Alô Médico)",
   "tags": ["Telemedicina", "Design System", "Saúde pública"],
-  "title": "Telemedicina na pandemia: de 23 para 32 consultas por médico por dia",
+  "title": "O médico tem que olhar para o paciente, não para o sistema",
+  "seo_title": "Case Duosystem: telemedicina e design system, +39% de consultas por médico",
   "one_liner": "Desenhei os fluxos de atendimento de médicos, enfermeiros e gestores e criei o Quíron, design system que unificou as plataformas. Cada médico passou a fazer 39% mais consultas por dia.",
   "proto": None,
   "results": [
@@ -302,7 +307,8 @@ CASES = [
   "team": "UX e desenvolvimento",
   "platform": "Central de ajuda do e-commerce (mobile e desktop)",
   "tags": ["E-commerce", "Self-service", "Arquitetura de informação", "Card sorting"],
-  "title": "Uma central de ajuda em que o cliente se resolve sozinho, com qualquer resposta a 3 cliques",
+  "title": "Redesenhar uma central de ajuda sem nenhum dado e com prazo para ontem",
+  "seo_title": "Case Compra Certa: central de ajuda self-service e arquitetura de informação",
   "one_liner": "Sem dados da central antiga e com prazo apertado, fui atrás de mais de 30 mil chamados de chat e e-mail para descobrir o que o cliente perguntava. Daí saiu uma central que entende o momento da compra e responde em até 3 cliques.",
   "proto": None,
   "results": [

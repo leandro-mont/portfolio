@@ -1,4 +1,6 @@
-# Telemedicine during the pandemic: from 23 to 32 consultations per doctor a day
+# Doctors should look at the patient, not the system
+
+_Duosystem case study: telemedicine and design system, +39% consultations per doctor_
 
 > I designed the care flows for doctors, nurses and managers and created Quíron, the design system that unified the platforms. Each doctor went on to do 39% more consultations a day.
 

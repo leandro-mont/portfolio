@@ -1,4 +1,6 @@
-# Navegação por perfil para vender mais cartões de benefício: nota de 3,1 para 4,4
+# Um site para três públicos, e nenhum se sentia em casa
+
+_Case Ticket: arquitetura de informação por perfil num site de benefícios_
 
 > Três públicos disputavam o mesmo site. Separei a navegação por perfil logo na entrada, os acessos orgânicos e a aquisição de clientes subiram e a avaliação do produto foi de 3,1 para 4,4.
 

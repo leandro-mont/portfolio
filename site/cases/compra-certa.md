@@ -1,4 +1,6 @@
-# Uma central de ajuda em que o cliente se resolve sozinho, com qualquer resposta a 3 cliques
+# Redesenhar uma central de ajuda sem nenhum dado e com prazo para ontem
+
+_Case Compra Certa: central de ajuda self-service e arquitetura de informação_
 
 > Sem dados da central antiga e com prazo apertado, fui atrás de mais de 30 mil chamados de chat e e-mail para descobrir o que o cliente perguntava. Daí saiu uma central que entende o momento da compra e responde em até 3 cliques.
 

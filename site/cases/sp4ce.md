@@ -1,4 +1,6 @@
-# Liderando o time de um jogo blockchain: MVP no prazo e +74% de throughput
+# Quando tudo é urgente, nada é
+
+_Case Sp4ce Games: UX Lead, roadmap e priorização num jogo blockchain_
 
 > Entrei como UX Lead num time em que tudo era urgente. Organizei as pessoas, criei a matriz de priorização que virou o roadmap e ajudei a empresa a bater a meta de captação.
 

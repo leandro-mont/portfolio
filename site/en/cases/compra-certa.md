@@ -1,4 +1,6 @@
-# A help center where customers solve things on their own, with every answer within 3 clicks
+# Redesigning a help center with zero data and a deadline for yesterday
+
+_Compra Certa case study: self-service help center and information architecture_
 
 > With no data from the old help center and a tight deadline, I dug into more than 30k chat and e-mail tickets to learn what customers were asking. The result was a help center that knows where the customer is in the purchase and answers within 3 clicks.
 

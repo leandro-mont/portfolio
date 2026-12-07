@@ -1,4 +1,6 @@
-# Profile-based navigation to sell more benefit cards: rating from 3.1 to 4.4
+# One website, three audiences, and none of them felt at home
+
+_Ticket case study: profile-based information architecture for a benefits website_
 
 > Three audiences were fighting over the same website. I split the navigation by profile right at the entrance, organic traffic and customer acquisition went up, and the product rating went from 3.1 to 4.4.
 

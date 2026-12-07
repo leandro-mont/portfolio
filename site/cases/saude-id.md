@@ -1,4 +1,6 @@
-# +32% em vendas de cirurgias num marketplace de saúde
+# Ninguém compra uma cirurgia por impulso
+
+_Case Saúde iD: UX research e +32% em vendas num marketplace de saúde_
 
 > Ouvi quem desistiu da compra, redesenhei a página de produto e ajudei a criar o chatbot e os novos pagamentos. As vendas subiram 32% e o atendimento passou a responder em 3 horas, não em 2 dias úteis.
 

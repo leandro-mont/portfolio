@@ -53,7 +53,9 @@ Figma, Miro, Maze, Hotjar, Google Analytics, Microsoft Clarity, Notion, Loom, Cl
 
 ---
 
-# IA no design: análises de 2 dias em 3 horas e um design system para 3 marcas
+# Ensinei a IA a fazer o trabalho chato do time de design
+
+_Case Víssimo: IA aplicada a design, design system multimarca e design to code_
 
 > Criei 9 plugins de IA, um design system AI first para Víssimo, Grand Cru e Evino e um fluxo que leva o Figma direto para React. Só nas análises de uso, foram cerca de 60 horas economizadas em um mês.
 
@@ -108,7 +110,9 @@ Página: https://leandro-monteiro.com/cases/vissimo.html
 
 ---
 
-# +32% em vendas de cirurgias num marketplace de saúde
+# Ninguém compra uma cirurgia por impulso
+
+_Case Saúde iD: UX research e +32% em vendas num marketplace de saúde_
 
 > Ouvi quem desistiu da compra, redesenhei a página de produto e ajudei a criar o chatbot e os novos pagamentos. As vendas subiram 32% e o atendimento passou a responder em 3 horas, não em 2 dias úteis.
 
@@ -177,7 +181,9 @@ Página: https://leandro-monteiro.com/cases/saude-id.html
 
 ---
 
-# Liderando o time de um jogo blockchain: MVP no prazo e +74% de throughput
+# Quando tudo é urgente, nada é
+
+_Case Sp4ce Games: UX Lead, roadmap e priorização num jogo blockchain_
 
 > Entrei como UX Lead num time em que tudo era urgente. Organizei as pessoas, criei a matriz de priorização que virou o roadmap e ajudei a empresa a bater a meta de captação.
 
@@ -222,7 +228,9 @@ Página: https://leandro-monteiro.com/cases/sp4ce.html
 
 ---
 
-# Navegação por perfil para vender mais cartões de benefício: nota de 3,1 para 4,4
+# Um site para três públicos, e nenhum se sentia em casa
+
+_Case Ticket: arquitetura de informação por perfil num site de benefícios_
 
 > Três públicos disputavam o mesmo site. Separei a navegação por perfil logo na entrada, os acessos orgânicos e a aquisição de clientes subiram e a avaliação do produto foi de 3,1 para 4,4.
 
@@ -276,7 +284,9 @@ Página: https://leandro-monteiro.com/cases/ticket.html
 
 ---
 
-# Telemedicina na pandemia: de 23 para 32 consultas por médico por dia
+# O médico tem que olhar para o paciente, não para o sistema
+
+_Case Duosystem: telemedicina e design system, +39% de consultas por médico_
 
 > Desenhei os fluxos de atendimento de médicos, enfermeiros e gestores e criei o Quíron, design system que unificou as plataformas. Cada médico passou a fazer 39% mais consultas por dia.
 
@@ -326,7 +336,9 @@ Página: https://leandro-monteiro.com/cases/duosystem.html
 
 ---
 
-# Uma central de ajuda em que o cliente se resolve sozinho, com qualquer resposta a 3 cliques
+# Redesenhar uma central de ajuda sem nenhum dado e com prazo para ontem
+
+_Case Compra Certa: central de ajuda self-service e arquitetura de informação_
 
 > Sem dados da central antiga e com prazo apertado, fui atrás de mais de 30 mil chamados de chat e e-mail para descobrir o que o cliente perguntava. Daí saiu uma central que entende o momento da compra e responde em até 3 cliques.
 

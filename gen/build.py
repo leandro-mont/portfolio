@@ -333,7 +333,7 @@ def home(lang, full=True):
   <a class="top" href="#inicio">{s['top']}</a>
 </section>'''
     ld = {"@context": "https://schema.org", "@type": "ProfilePage", "inLanguage": s["html"], "mainEntity": person_ld(c),
-          "hasPart": [{"@type": "CreativeWork", "name": k["title"], "url": c.url + f"cases/{k['slug']}.html"} for k in CASES]}
+          "hasPart": [{"@type": "CreativeWork", "name": k.get("seo_title", k["title"]), "url": c.url + f"cases/{k['slug']}.html"} for k in CASES]}
     return page(c, s["title_home"], P["summary"], body, ld, s["resume_file"], full)
 
 def case_page(lang, k):
@@ -390,13 +390,13 @@ def case_page(lang, k):
 {proto}
 <nav class="next"><span class="label">{s['next']}</span><a href="{nxt['slug']}.html">{e(nxt['title'])} →</a></nav>
 </article>'''
-    ld = {"@context": "https://schema.org", "@type": "CreativeWork", "inLanguage": s["html"], "name": k["title"], "abstract": k["one_liner"],
+    ld = {"@context": "https://schema.org", "@type": "CreativeWork", "inLanguage": s["html"], "name": k.get("seo_title", k["title"]), "headline": k["title"], "abstract": k["one_liner"],
           "author": {"@type": "Person", "name": P["name"], "url": SITE}, "dateCreated": k["year"], "keywords": ", ".join(k["tags"]), "url": c.url, "about": k["company"]}
-    return page(c, f"{k['title']} · Leandro Monteiro", k["one_liner"], body, ld, f"{k['slug']}.md", True, og=f"og/og-{k['slug']}.jpg")
+    return page(c, f"{k.get('seo_title', k['title'])} · Leandro Monteiro", k["one_liner"], body, ld, f"{k['slug']}.md", True, og=f"og/og-{k['slug']}.jpg")
 
 def case_md(lang, k, base):
     m = S[lang]["md"]; P = (PT if lang == "pt" else EN).PERSON
-    out = [f"# {k['title']}", "", f"> {k['one_liner']}", "", f"- {m['author']}: {P['name']}, {P['title']}", f"- {m['company']}: {k['company']}",
+    out = [f"# {k['title']}", "", f"_{k.get('seo_title', '')}_", "", f"> {k['one_liner']}", "", f"- {m['author']}: {P['name']}, {P['title']}", f"- {m['company']}: {k['company']}",
            f"- {m['role']}: {k['role']}", f"- {m['period']}: {k['period']}", f"- {m['team']}: {k['team']}", f"- {m['platform']}: {k['platform']}", f"- {m['topics']}: {', '.join(k['tags'])}"]
     if k["proto"]:
         out.append(f"- {m['proto']}: {k['proto'].replace('/design/', '/proto/')}")
@@ -421,8 +421,8 @@ def llms_txt():
          f"{P['name']} is a {P['title']} in São Paulo, Brazil, available for {E['work_mode']} work. {E['open_to']}",
          "The site is bilingual: Portuguese at the root and English under /en/.", "",
          f"Technical knowledge (designer who speaks engineering, not a developer): {', '.join(E['tech'])}.", "",
-         "## Case studies (English)", ""] + [f"- [{k['title']}]({SITE}/en/cases/{k['slug']}.md): {k['company']}, {k['period']}. {k['one_liner']}" for k in EN.CASES] + \
-        ["", "## Cases (Português)", ""] + [f"- [{k['title']}]({SITE}/cases/{k['slug']}.md): {k['company']}, {k['period']}. {k['one_liner']}" for k in PT.CASES] + \
+         "## Case studies (English)", ""] + [f"- [{k.get('seo_title', k['title'])}]({SITE}/en/cases/{k['slug']}.md): {k['company']}, {k['period']}. {k['one_liner']}" for k in EN.CASES] + \
+        ["", "## Cases (Português)", ""] + [f"- [{k.get('seo_title', k['title'])}]({SITE}/cases/{k['slug']}.md): {k['company']}, {k['period']}. {k['one_liner']}" for k in PT.CASES] + \
         ["", "## Profile", "", f"- [Résumé (EN)]({SITE}/en/resume.md)", f"- [Currículo (PT)]({SITE}/curriculo.md)",
          f"- [Full portfolio in one file (EN)]({SITE}/en/llms-full.txt)", f"- [Portfólio completo (PT)]({SITE}/llms-full.txt)", f"- [LinkedIn]({P['linkedin']})"]
     return "\n".join(o) + "\n"

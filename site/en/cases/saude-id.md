@@ -1,4 +1,6 @@
-# +32% surgery sales on a health marketplace
+# Nobody buys surgery on impulse
+
+_Saúde iD case study: UX research and +32% sales on a health marketplace_
 
 > I listened to people who gave up on buying, redesigned the product page and helped create the chatbot and new payment options. Sales grew 32% and patients got answers in 3 hours instead of 2 business days.
 
