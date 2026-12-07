@@ -57,11 +57,11 @@ aside{padding:32px 34px 6px}
 .who{margin:0 0 4px;text-align:left} .who h1{font-size:40px;line-height:48px} .who p{margin:4px 0 0!important}
 .photo,.private .photo{width:264px;margin:30px auto 14px;position:relative;left:-19px} /* photo-site.webp = mesma colagem do About do site; left centraliza o blob, não os rabiscos */
 
-aside section,.private aside section{margin-bottom:28px}
+aside section,.private aside section{margin-bottom:22px}
 aside h2{font-size:28px;line-height:36px;margin:0 0 8px}
 .name.ico{display:flex;align-items:flex-start;gap:12px} .name.ico img{width:30px;height:30px;flex:none;margin-top:1px}
 .ct{gap:20px} .qr{width:112px} .qr img{width:112px;height:112px}
-.ct-rows{display:flex;flex-direction:column;gap:6px} .ct-r{gap:12px;font-size:19px!important}
+.ct-rows{display:flex;flex-direction:column;gap:2px} .ct-r{gap:12px;font-size:19px!important}
 aside p,.name,.lang,.who p{line-height:30px}
 .spec{padding:8px 14px;margin-bottom:8px}
 /* 07/12: página sem faixa branca no fim: margem do PDF 0, respiro dentro do body e coluna até o pé da página */
@@ -89,6 +89,8 @@ def cv_html(d, private=False):
  <section><h2>{h["info"]}</h2><p class="name">{E(d["fullname"])}</p><p class="name">{E(d["location"])}</p></section>
  <section><h2>{h["contact"]}</h2><div class="ct"><a class="qr" href="{d["contact_url"]}"><img src="data:image/svg+xml;base64,{qr_black(d["lang"][:2])}" alt="QR code"></a><div class="ct-rows">
    <a class="ct-r" href="https://{SITE}">{SITE}</a>
+   <a class="ct-r" href="mailto:{EMAIL}">{EMAIL}</a>
+   <a class="ct-r" href="https://www.{LINKEDIN}">{LINKEDIN.replace("linkedin.com/in/", "in/")}</a>
    {phone_row}
   </div></div></section>
  <section><h2>{h["about"]}</h2>{"".join(f"<p>{E(p)}</p>" for p in d["about"])}</section>
