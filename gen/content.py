@@ -218,12 +218,12 @@ CASES = [
   "tags": ["Benefícios", "Arquitetura de informação", "Conversão orgânica", "Stakeholders"],
   "title": "Aumentando a venda de cartões de benefício com um entendimento profundo dos stakeholders",
   "seo_title": "Case Ticket: arquitetura de informação por perfil num site de benefícios",
-  "one_liner": "Três públicos distintos compartilhavam a mesma navegação. Propus uma arquitetura baseada em perfil, que aumentou os acessos orgânicos e a aquisição de clientes e elevou a avaliação do produto de 3,1 para 4,4.",
+  "one_liner": "Três públicos distintos dividiam um único portal. Criamos uma página inicial que funciona como porteira e um portal para cada perfil: +20% em acessos orgânicos, +27% em novos clientes, 32% de economia com CAC e avaliação de 3,1 para 4,4.",
   "proto": "https://www.figma.com/design/NQ5R116g1B1UaXXjT0fnhv/",
   "results": [
-    ("+27%", "na aquisição de clientes, 22% vinda de acesso orgânico [CONFIRMAR]"),
-    ("+20%", "em acessos orgânicos [CONFIRMAR]"),
-    ("+32%", "de economia com CAC [CONFIRMAR]"),
+    ("+27%", "na aquisição de novos clientes, 22% vinda de acessos orgânicos"),
+    ("+20%", "em acessos orgânicos"),
+    ("+32%", "de economia no custo de aquisição de clientes (CAC)"),
     ("3,1 → 4,4", "na avaliação média do produto"),
   ],
   "sections": [
@@ -231,7 +231,7 @@ CASES = [
       "A Ticket vende cartões de benefício, como alimentação, refeição e saúde, para três públicos bem diferentes: empresas que contratam, estabelecimentos que aceitam e pessoas que recebem o benefício. São mais de 7 milhões de usuários.",
     ]),
     ("O desafio", [
-      "Reduzir o custo de aquisição de clientes (CAC) e vender mais.",
+      "Reduzir o custo de aquisição de clientes (CAC) e vender mais, aumentando os acessos orgânicos e o número de novos clientes. Até então, todos os públicos se misturavam em um único portal.",
     ]),
     ("O que descobrimos com os stakeholders", [
       "Um portfólio de produtos extenso e difícil de entender.",
@@ -241,14 +241,14 @@ CASES = [
     ("Decisões", [
       "Apostar em conversão orgânica em vez de depender de mídia paga.",
       "Agrupar os produtos em categorias para facilitar a escolha.",
-      "Criar uma navegação baseada em perfil. Logo na entrada, o visitante indica se é empresa, estabelecimento ou usuário e passa a ver menus, conteúdos e chamadas específicos para o seu perfil.",
+      "Separar o site por perfil. A página inicial passou a funcionar como uma porteira: o visitante indica se é empresa, estabelecimento ou usuário e entra em um portal próprio, com menus, conteúdos e um tom de comunicação mais claro para o seu perfil.",
     ]),
     ("Do wireframe ao protótipo", [
       "Desenhei os wireframes e um protótipo navegável mobile com a escolha de perfil, os menus secundários e as páginas de produto de cada público.",
     ]),
     ("Resultados", [
-      "A aquisição de clientes subiu 27%, e 22% veio de acessos orgânicos. [CONFIRMAR]",
-      "Acessos orgânicos +20% e economia de 32% com CAC. [CONFIRMAR]",
+      "A aquisição de novos clientes subiu 27%, e 22% veio de acessos orgânicos.",
+      "Os acessos orgânicos cresceram 20%, com economia de 32% no CAC.",
       "A avaliação média do produto subiu de 3,1 para 4,4.",
     ]),
   ],
