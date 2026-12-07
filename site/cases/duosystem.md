@@ -1,6 +1,6 @@
-# Tornando a telemedicina acessível e fácil durante a pandemia
+# Telemedicina na pandemia: de 23 para 32 consultas por médico por dia
 
-> Fluxos de atendimento para médicos, enfermeiros e gestores, e o design system Quíron: consultas por médico de 23 para 32 por dia.
+> Desenhei os fluxos de atendimento de médicos, enfermeiros e gestores e criei o Quíron, design system que unificou as plataformas. Cada médico passou a fazer 39% mais consultas por dia.
 
 - Autor: Leandro Monteiro, Product Designer Specialist | UX Designer
 - Empresa: Duosystem
@@ -13,9 +13,9 @@
 ## Resultados em números
 
 - **23 → 32**: consultas diárias por médico (+39%)
-- **+48%**: throughput do time
-- **+37%**: melhora no lead time
-- **7 → 9**: avaliação média do produto
+- **+48%**: de throughput do time
+- **+37%**: de melhora no lead time
+- **7 → 9**: na avaliação média do produto
 
 ## Contexto
 
@@ -23,25 +23,25 @@ Na pandemia de covid, a Duosystem precisou levar telemedicina para redes públic
 
 ## O desafio
 
-- Produto complexo, regras diferentes entre rede pública e privada, sobrecarga de atendimento e dados sensíveis de pacientes.
-- Quatro perfis com necessidades distintas: médico, enfermeiro, gestor e paciente.
+- Um produto complexo, com regras diferentes para rede pública e privada, atendimento sobrecarregado e dados sensíveis de pacientes.
+- Quatro perfis com necessidades bem diferentes: médico, enfermeiro, gestor e paciente.
 
 ## O que desenhei
 
-- Fila de atendimentos com status (aberto, assumido, finalizado), classificação por gravidade e linhas de cuidado como TEA, hipertensão, HIV e AVC.
-- Prontuário de teleconsulta: anamnese, hipótese diagnóstica, conduta clínica, prescrições, exames e anexos, com os dados clínicos do paciente sempre visíveis.
+- Uma fila de atendimentos com status de aberto, assumido e finalizado, classificação por gravidade e linhas de cuidado como TEA, hipertensão, HIV e AVC.
+- O prontuário da teleconsulta: anamnese, hipótese diagnóstica, conduta clínica, prescrições, exames e anexos, com os dados clínicos do paciente sempre à vista.
 - Agenda médica com bloqueio de períodos e chat entre profissionais e pacientes.
-- O Quíron, design system que unificou os componentes das várias plataformas.
+- O Quíron, design system que unificou os componentes de todas as plataformas.
 
 ## Decisões e trade-offs
 
-- Priorizei a velocidade do médico: as informações clínicas ficam em painéis laterais para que ele não perca o contexto durante a consulta.
-- Um design system único para vários produtos exigiu componentes flexíveis, mas acelerou muito as entregas seguintes.
+- A velocidade do médico veio primeiro. As informações clínicas ficam em painéis laterais para ele não perder o contexto no meio da consulta.
+- Um design system para vários produtos pediu componentes mais flexíveis, mas deixou todas as entregas seguintes muito mais rápidas.
 
 ## Resultados
 
-- Consultas diárias por médico subiram de 23 para 32 (+39%), e o throughput do time cresceu 48%.
-- Lead time do time melhorou 37%.
-- Avaliação média do produto subiu de 7 para 9.
+- As consultas diárias por médico subiram de 23 para 32 (+39%), e o throughput do time cresceu 48%.
+- O lead time do time melhorou 37%.
+- A avaliação média do produto subiu de 7 para 9.
 
 Página: https://leandro-monteiro.com/cases/duosystem.html

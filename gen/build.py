@@ -67,12 +67,13 @@ S = {
    machine="Para recrutadores e assistentes de IA:", full_txt="portfólio completo em texto", resume_md="currículo em Markdown", resume_file="curriculo.md", cv_pdf="leandro-monteiro-curriculo.pdf", cv_btn="Ver currículo (PDF)",
    proto_tag="Protótipo navegável", see_case="Ver o case completo →", hello="Olá! Eu sou o Leandro", h1="<span class=\"l1\">Product Designer Specialist |</span> UX Designer baseado em <b>São Paulo</b>",
    see_cases="Ver cases", talk_cta="Vamos conversar", facts_aria="Resumo rápido",
-   facts=[("Experiência", "12 anos", "em design"), ("Cargo", "Product Designer Specialist", "pesquisa, UI e design system"), ("Foco", "Produtos digitais", None), ("Modelo", "100% remoto", "Brasil e exterior")],
+   facts=[("Experiência", "12 anos", "em design de produto"), ("Cargo", "Product Designer Specialist", "UX research, UI e design system"), ("Especialidade", "Saúde e IA", "telemedicina, marketplace e automação de design"), ("Modelo", "100% remoto", "Brasil e exterior")],
    others="Outros projetos", hi="Oi!", note="prazer, Leandro :)",
-   about=["Sou formado em Design Digital pela Anhembi Morumbi e tenho formação em UX pela Mergo. Passei por produtos de saúde, telemedicina, benefícios, e-commerce, IA e games, sempre perto de pesquisa e de design system.",
-          "Gosto de transformar processos complicados em jornadas simples, e de automatizar o que é repetitivo para sobrar tempo para o que importa."],
+   about=["Comecei como estagiário de UX/UI em 2014 e, desde então, passei por saúde, telemedicina, benefícios, e-commerce, games e IA. Sou formado em Design Digital pela Anhembi Morumbi e fiz a formação em UX da Mergo.",
+          "Meu jeito de trabalhar é simples: entender o problema com quem vive ele, desenhar a solução junto com o time e medir o que mudou. Já fiz shadowing em central de atendimento, entrevistei paciente que desistiu da compra e mergulhei em mais de 30 mil chamados de clientes para achar o que ninguém tinha visto.",
+          "Também gosto de automatizar o que é repetitivo. Na Víssimo criei 9 plugins de IA que tiraram horas de trabalho manual do time, e isso deixa mais tempo para o que importa: conversar com gente e tomar boas decisões de produto."],
    what="O que eu faço", tech="Do design ao código", edu="Formação", photo="[sua foto, como no About antigo]", doodle="esse sou eu!", skills_for="Aprimorando minhas skills de design há", counting="e contando!", units=["anos","meses","dias"], units1=["ano","mês","dia"],
-   talk="Acha que posso ajudar você ou sua empresa?<span>Vamos conversar!</span>", top="Voltar ao topo ↑",
+   talk="Tem um produto que precisa vender mais ou dar menos trabalho?<span>Vamos conversar!</span>", top="Voltar ao topo ↑",
    meta=("Empresa", "Papel", "Período", "Time", "Plataforma"), results="Resultados em números", back="← Todos os cases", next="Próximo case",
    proto_h="Protótipo navegável", proto_p="Clique e navegue pelo fluxo como um usuário faria.", proto_title="Protótipo navegável do case", proto_btn="Abrir o protótipo no Figma ↗",
    title_home="Leandro Monteiro · Product Designer Specialist | UX Designer",
@@ -83,12 +84,13 @@ S = {
    machine="For recruiters and AI assistants:", full_txt="full portfolio as text", resume_md="résumé in Markdown", resume_file="resume.md", cv_pdf="leandro-monteiro-resume.pdf", cv_btn="View résumé (PDF)",
    proto_tag="Interactive prototype", see_case="Read the full case study →", hello="Hi! I'm Leandro", h1="<span class=\"l1\">Product Designer Specialist |</span> UX Designer based in <b>São Paulo</b>",
    see_cases="See my work", talk_cta="Let's talk", facts_aria="At a glance",
-   facts=[("Experience", "12 years", "in design"), ("Role", "Product Designer Specialist", "research, UI and design systems"), ("Focus", "Digital products", None), ("Work model", "100% remote", "Brazil and abroad")],
+   facts=[("Experience", "12 years", "in product design"), ("Role", "Product Designer Specialist", "UX research, UI and design systems"), ("Specialty", "Health and AI", "telemedicine, marketplaces and design automation"), ("Work model", "100% remote", "Brazil and abroad")],
    others="Other projects", hi="Hey!", note="nice to meet you :)",
-   about=["I hold a BA in Digital Design from Anhembi Morumbi and completed the UX Design program at Mergo. I've worked on health, telemedicine, employee benefits, e-commerce, AI and gaming products, always close to research and design systems.",
-          "I like turning complicated processes into simple journeys, and automating repetitive work so there's more time for what matters."],
+   about=["I started as a UX/UI intern in 2014 and have since worked on health, telemedicine, employee benefits, e-commerce, gaming and AI products. I hold a BA in Digital Design from Anhembi Morumbi and completed the UX Design program at Mergo.",
+          "My way of working is simple: understand the problem with the people who live it, design the solution with the team and measure what changed. I've shadowed support centers, interviewed patients who gave up on a purchase and dug into more than 30k customer tickets to find what nobody had noticed.",
+          "I also like automating repetitive work. At Víssimo I built 9 AI plugins that took hours of manual work off the team, which leaves more time for what matters: talking to people and making good product decisions."],
    what="What I do", tech="From design to code", edu="Education", photo="[your photo, as in the old About]", doodle="that's me!", skills_for="Improving my design skills for", counting="and counting!", units=["years","months","days"], units1=["year","month","day"],
-   talk="Think I can help you or your business?<span>Let's talk!</span>", top="Back to top ↑",
+   talk="Got a product that needs to sell more or be easier to use?<span>Let's talk!</span>", top="Back to top ↑",
    meta=("Company", "Role", "Period", "Team", "Platform"), results="Results in numbers", back="← All case studies", next="Next case study",
    proto_h="Interactive prototype", proto_p="Click through the flow the way a user would.", proto_title="Interactive prototype for the case", proto_btn="Open the prototype in Figma ↗",
    title_home="Leandro Monteiro · Product Designer Specialist | UX Designer",
@@ -281,7 +283,7 @@ def home(lang, full=True):
     body = f'''<header class="hero" id="inicio">
   <p class="hello">{s['hello']} <picture><source media="(prefers-reduced-motion: no-preference)" srcset="{c.root}img/wave.webp"><img class="wave" src="{c.root}img/wave.png" alt="" width="28" height="28"></picture></p>
   <h1><img class="h1-mark" src="{c.root}img/hero-mark.webp" alt="" aria-hidden="true">{s['h1']}</h1>
-  <p class="lede">{e(P['summary'])}</p>
+  <p class="lede">{e(P.get('lede', P['summary']))}</p>
   <div class="anchors"><a href="#cases">{s['see_cases']}</a><a href="#contato">{s['talk_cta']}</a><a class="cv" href="{s['cv_pdf']}{cv_ver(lang, s['cv_pdf'])}" target="_blank" rel="noopener">{s['cv_btn']}</a></div>
 </header>
 

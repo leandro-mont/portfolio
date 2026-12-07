@@ -1,6 +1,6 @@
-# Making telemedicine accessible and easy during the pandemic
+# Telemedicine during the pandemic: from 23 to 32 consultations per doctor a day
 
-> Care flows for doctors, nurses and managers, and the Quíron design system: consultations per doctor up from 23 to 32 a day.
+> I designed the care flows for doctors, nurses and managers and created Quíron, the design system that unified the platforms. Each doctor went on to do 39% more consultations a day.
 
 - Author: Leandro Monteiro, Product Designer Specialist | UX Designer
 - Company: Duosystem
@@ -23,20 +23,20 @@ During the covid pandemic, Duosystem had to bring telemedicine to public and pri
 
 ## The challenge
 
-- A complex product, different rules for public and private networks, care overload and sensitive patient data.
-- Four profiles with different needs: doctor, nurse, manager and patient.
+- A complex product, with different rules for public and private networks, overloaded care teams and sensitive patient data.
+- Four profiles with very different needs: doctor, nurse, manager and patient.
 
 ## What I designed
 
-- A care queue with statuses (open, assigned, finished), severity triage and care lines such as autism, hypertension, HIV and stroke.
-- A teleconsultation record: anamnesis, diagnostic hypothesis, clinical conduct, prescriptions, exams and attachments, with the patient's clinical data always visible.
+- A care queue with open, assigned and finished statuses, severity triage and care lines such as autism, hypertension, HIV and stroke.
+- The teleconsultation record: anamnesis, diagnostic hypothesis, clinical conduct, prescriptions, exams and attachments, with the patient's clinical data always in view.
 - A medical calendar with blocked periods and chat between professionals and patients.
-- Quíron, the design system that unified components across the platforms.
+- Quíron, the design system that unified the components of every platform.
 
 ## Decisions and trade-offs
 
-- I prioritized the doctor's speed: clinical information lives in side panels so they never lose context during the consultation.
-- One design system for several products required flexible components, but it sped up every delivery after it.
+- The doctor's speed came first. Clinical information lives in side panels so they never lose context mid-consultation.
+- One design system for several products called for more flexible components, but it made every delivery after it much faster.
 
 ## Results
 

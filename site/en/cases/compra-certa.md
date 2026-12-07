@@ -1,6 +1,6 @@
-# Redesigning the help center to reduce support tickets
+# A help center where customers solve things on their own, with every answer within 3 clicks
 
-> A new help center inside the e-commerce, aware of the customer's moment, with every answer within 3 clicks.
+> With no data from the old help center and a tight deadline, I dug into more than 30k chat and e-mail tickets to learn what customers were asking. The result was a help center that knows where the customer is in the purchase and answers within 3 clicks.
 
 - Author: Leandro Monteiro, Product Designer Specialist | UX Designer
 - Company: Compra Certa (Whirlpool), through Jussi
@@ -13,39 +13,40 @@
 ## Results in numbers
 
 - **3 clicks**: maximum distance to any answer
-- **Top 10**: contact reasons mapped across 30k chat and e-mail tickets
+- **30k+**: chat and e-mail tickets analyzed to find the top 10 contact reasons
 
 ## Context
 
-Compra Certa's help center lived on a separate platform: customers had to log in twice to ask a question, and the tool was expensive. Moving platforms opened room to redesign it and reduce phone, chat and e-mail tickets.
+Compra Certa's help center lived on a separate platform. Customers had to log in twice just to ask a question, and the tool was expensive. Moving platforms became the chance to redesign it and reduce phone, chat and e-mail tickets.
 
 ## Constraints
 
 - A short, non-negotiable deadline, because the old platform's contract was ending.
-- No data from the old help center (no Analytics or Hotjar).
-- No personas and no budget for testing with real users.
+- No data from the old help center, no Analytics and no Hotjar.
+- No personas and no budget to test with real users.
 
 ## Discovery
 
-- With no help-center metrics, I used support data instead: chat and e-mail tickets from November 2018 to January 2019, the Black Friday peak, and the top 10 contact reasons (delivery time, cancellation, delivery issues, exchanges, order status and more).
+- With no help-center metrics, I went after support data instead: more than 30k chat and e-mail tickets from November 2018 to January 2019, the Black Friday peak, and the top 10 contact reasons, such as delivery time, cancellation, exchanges and order status.
 - We shadowed the customer service team, listening to questions and complaints next to the agents.
-- Benchmark with Saraiva and eBay (clear architecture, answers within 3 clicks) and Google Play and Rede (smart search with answers in the autocomplete).
+- I benchmarked Saraiva and eBay, which have clear architecture and answers within 3 clicks, and Google Play and Rede, which answer right in the search autocomplete.
 
 ## Information architecture
 
-- I recategorized every existing question and tested the taxonomy with card sorting. Without access to real users I used people close to us: not ideal, but better than guessing.
-- Since the help center now lived inside the e-commerce, it could know the customer's moment: logged out, browsing or buying, or waiting for an order. Quick help shows the right answers for each moment.
+- I recategorized every question and tested the new taxonomy with card sorting. Without access to real users, I tested with people close to us. Not ideal, but better than guessing.
+- Since the help center now lived inside the e-commerce, it knows the customer's moment: logged out, browsing or buying, or waiting for an order. Quick help shows the right answers for each moment.
 
 ## Decisions
 
 - Mid-fidelity wireframes so engineering could start the front end early, given the deadline.
 - Validation with engineering as a process milestone, to avoid rework.
 - Fail-safe search: when nothing is found, it shows the most frequent questions for the customer's moment and the contact channels.
-- Each answer rated 1 to 5, shown as feelings from hated it to loved it, to measure content quality, which was out of scope.
+- Each answer can be rated 1 to 5, shown as feelings from hated it to loved it, to measure content quality, which was out of scope.
 
 ## Results and learnings
 
-- Help center delivered on time, using the e-commerce design system and an interactive prototype tested with users.
+- Help center delivered on time, using the e-commerce design system, with an interactive prototype tested with users.
 - The research surfaced bigger logistics and product-information problems, which became recommendations for the business.
+- One of those findings became a quick win: many people didn't know they could pay with more than one card. We added “pay with more than one card” next to the Mercado Pago option and conversion in that payment method went up, without taking sales from the others.
 
 Page: https://leandro-monteiro.com/en/cases/compra-certa.html

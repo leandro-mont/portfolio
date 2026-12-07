@@ -1,6 +1,6 @@
-# Aumentando a venda de cartões de benefício com uma navegação por perfil
+# Navegação por perfil para vender mais cartões de benefício: nota de 3,1 para 4,4
 
-> Nova arquitetura baseada no perfil do visitante: acessos orgânicos e aquisição de clientes em alta, e nota do produto de 3,1 para 4,4.
+> Três públicos disputavam o mesmo site. Separei a navegação por perfil logo na entrada, os acessos orgânicos e a aquisição de clientes subiram e a avaliação do produto foi de 3,1 para 4,4.
 
 - Autor: Leandro Monteiro, Product Designer Specialist | UX Designer
 - Empresa: Ticket (Edenred), via OSBR
@@ -13,39 +13,39 @@
 
 ## Resultados em números
 
-- **+27%**: aquisição de clientes, 22% vinda de acesso orgânico
-- **+20%**: acessos orgânicos
-- **+32%**: economia com CAC
-- **3,1 → 4,4**: avaliação média do produto
+- **+27%**: na aquisição de clientes, 22% vinda de acesso orgânico
+- **+20%**: em acessos orgânicos
+- **+32%**: de economia com CAC
+- **3,1 → 4,4**: na avaliação média do produto
 
 ## Contexto
 
-A Ticket vende cartões de benefício (alimentação, refeição, saúde e outros) para três públicos muito diferentes: empresas que contratam, estabelecimentos que aceitam e usuários que recebem o benefício. Mais de 7 milhões de usuários.
+A Ticket vende cartões de benefício, como alimentação, refeição e saúde, para três públicos bem diferentes: empresas que contratam, estabelecimentos que aceitam e pessoas que recebem o benefício. São mais de 7 milhões de usuários.
 
 ## O desafio
 
-Diminuir o custo de aquisição de clientes (CAC) e aumentar a venda dos produtos.
+Reduzir o custo de aquisição de clientes (CAC) e vender mais.
 
 ## O que descobrimos com os stakeholders
 
-- Variedade de produtos grande e difícil de entender.
-- O mesmo produto falava com vários perfis de cliente ao mesmo tempo, então ninguém se sentia atendido.
-- Alta taxa de abandono no site.
+- Muitos produtos, e difíceis de entender.
+- O mesmo produto falava com vários perfis ao mesmo tempo, então ninguém se sentia atendido.
+- Muita gente abandonava o site.
 
 ## Decisões
 
-- Investir em conversão orgânica em vez de depender de mídia paga.
-- Categorizar e agrupar produtos para reduzir a carga de escolha.
-- Criar uma arquitetura de navegação baseada em perfil: logo na entrada a pessoa escolhe se é empresa, estabelecimento ou usuário, e a partir daí vê menus, conteúdos e chamadas próprios.
+- Apostar em conversão orgânica em vez de depender de mídia paga.
+- Agrupar os produtos em categorias para facilitar a escolha.
+- Criar uma navegação baseada em perfil. Logo na entrada a pessoa diz se é empresa, estabelecimento ou usuário, e a partir daí vê menus, conteúdos e chamadas feitos para ela.
 
 ## Do wireframe ao protótipo
 
-Desenhei os wireframes e um protótipo navegável mobile com os fluxos de seleção de perfil, menus secundários e páginas de produto para cada público.
+Desenhei os wireframes e um protótipo navegável mobile com a escolha de perfil, os menus secundários e as páginas de produto de cada público.
 
 ## Resultados
 
-- Aquisição de clientes subiu 27%, e 22% veio de acessos orgânicos.
+- A aquisição de clientes subiu 27%, e 22% veio de acessos orgânicos.
 - Acessos orgânicos +20% e economia de 32% com CAC.
-- Avaliação média do produto subiu de 3,1 para 4,4.
+- A avaliação média do produto subiu de 3,1 para 4,4.
 
 Página: https://leandro-monteiro.com/cases/ticket.html
