@@ -32,8 +32,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
-      - name: Instalar Chromium (Playwright) para gerar os PDFs
+      - name: Instalar Pillow, pypdf e Chromium (Playwright) para gerar os PDFs
         run: |
+          pip install pillow pypdf
           npm install --no-save --no-package-lock playwright
           npx playwright install --with-deps chromium
       - name: Gerar currículo público e site
