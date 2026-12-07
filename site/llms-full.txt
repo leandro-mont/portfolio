@@ -102,7 +102,8 @@ Grande parte do tempo do time era consumida por tarefas repetitivas: consolidar 
 ## Resultados
 
 - Um design system para 3 marcas e 2 temas, com 46 componentes React prontos para produção, gerados direto do Figma.
-- 9 plugins de IA criados para o marketplace interno de skills.
+- 9 plugins de IA criados para o marketplace interno de skills. Eles entraram no dia a dia do design para acelerar novos layouts e testar ideias num momento de redefinir a cara do produto.
+- O site foi totalmente redesenhado e a nova versão está no ar. Muitas das ideias vieram das explorações rápidas de layout e dos benchmarks feitos com os plugins.
 - 10 análises de uso e heurísticas em novembro de 2026, cobrindo os sites, os apps e os clubes da Evino e da Grand Cru. Com IA, cada análise passou de cerca de 2 dias para 3 horas, uma economia de aproximadamente 60 horas no mês.
 
 ## O que eu faria diferente
