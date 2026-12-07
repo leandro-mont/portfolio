@@ -8,7 +8,7 @@ _Saúde iD case study: UX research and +28% sales on a health marketplace_
 - Company: Saúde iD
 - Role: Senior Product Designer (UX/UI)
 - Period: Jun 2022 to Nov 2023
-- Team: Product, sales, support and engineering
+- Team: Sole designer, with product, sales, support and engineering
 - Platform: Web marketplace (mobile and desktop) and customer service
 - Topics: Marketplace, UX Research, Conversion, Chatbot
 - Interactive prototype: https://www.figma.com/proto/SpAaoEYLvPVuB4k8oqfmCq/
@@ -54,11 +54,21 @@ _Saúde iD case study: UX research and +28% sales on a health marketplace_
 - New payment methods: Pix with a discount and paying with more than one card, on top of bank slip and financing.
 - Neuron design system: typography, colors and components that sped up the creation of new layouts.
 
+## Decisions and trade-offs
+
+- Fix customer service together with the page. Drop-offs happened after the click, while people waited for an answer, so improving the interface alone would not solve it.
+- A product page with more content instead of a lean one. There was a risk of overwhelming patients, so I organized everything around the real questions that came up in the interviews.
+
 ## Results
 
 - +28% sales with the new product page.
 - Response time dropped from 2 business days to 3 hours, and drop-offs fell 36%.
 - +37% delivery speed for new layouts with the Neuron design system, measured by sprint throughput.
+
+## What I would do differently
+
+- I would look at lead quality from the start. The high CAC came from unqualified leads, and that ended up being left for later.
+- I would measure patient satisfaction at each step of the journey from the beginning, for a fuller before and after.
 
 ## Next steps I mapped
 

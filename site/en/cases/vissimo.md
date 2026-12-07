@@ -8,7 +8,7 @@ _Víssimo case study: AI applied to design, multi-brand design system and design
 - Company: Víssimo
 - Role: UX Designer Specialist (consultant)
 - Period: May 2026 to Nov 2026
-- Team: 
+- Team: Sole designer, with product and engineering
 - Platform: Wine e-commerce sites and apps (web, iOS and Android) and internal systems
 - Topics: AI applied to design, AI-first design system, Design to code, Automation
 
@@ -38,6 +38,9 @@ Much of the team's time was consumed by repetitive tasks: consolidating test fin
 
 ## Decisions and trade-offs
 
+- I started with the design system, not the plugins. Without well-named tokens, AI produced inconsistent screens, so the foundation had to come first.
+- One design system for all three brands instead of one library per brand. Four-layer tokens took more work up front, but any change now applies to all three at once.
+- I used shadcn/ui as the base instead of building components from scratch. I gave up a little visual identity and gained speed and code that AI already knows well.
 - AI speeds up synthesis, but decisions stay human. I remained responsible for validating findings before any recommendation.
 - Documenting the design system for agents required stricter naming than a traditional one, and that rigor benefited the people on the team as well.
 
@@ -46,6 +49,10 @@ Much of the team's time was consumed by repetitive tasks: consolidating test fin
 - One design system for 3 brands and 2 themes, with 46 production-ready React components generated straight from Figma.
 - 9 AI plugins built for the internal skills marketplace.
 - 10 usage and heuristic analyses in November 2026, covering Evino and Grand Cru sites, apps and wine clubs. With AI, each one went from about 2 days to 3 hours, around 60 hours saved that month.
+
+## What I would do differently
+
+I would involve engineers earlier in token naming, so the package exported from Figma would already match the format the code uses.
 
 ## What I bring to the next team
 

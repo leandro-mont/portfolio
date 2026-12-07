@@ -8,7 +8,7 @@ _Duosystem case study: telemedicine and design system, +39% consultations per do
 - Company: Duosystem
 - Role: Senior Product Designer (UX/UI)
 - Period: Oct 2020 to Oct 2021
-- Team: 
+- Team: Sole designer, with product and engineering
 - Platform: Telemedicine web platforms (TeleMed24h, TO Saúde, Alô Médico)
 - Topics: Telemedicine, Design System, Public health
 
@@ -16,7 +16,6 @@ _Duosystem case study: telemedicine and design system, +39% consultations per do
 
 - **23 → 32**: daily consultations per doctor (+39%)
 - **+48%**: team throughput
-- **+37%**: lead time improvement
 - **7 → 9**: average product rating
 
 ## Context
@@ -33,17 +32,22 @@ During the covid pandemic, Duosystem had to bring telemedicine to public and pri
 - A care queue with open, assigned and finished statuses, severity triage and care lines such as autism, hypertension, HIV and stroke.
 - The teleconsultation record: anamnesis, diagnostic hypothesis, clinical conduct, prescriptions, exams and attachments, with the patient's clinical data always in view.
 - A medical calendar with blocked periods and chat between professionals and patients.
-- Quíron, the design system that unified the components of every platform.
+- Quíron, the design system that unified the components of every platform, documented from the very first component.
 
 ## Decisions and trade-offs
 
 - I prioritized the doctor's speed: clinical information sits in side panels so they never lose context during the consultation.
 - One design system for several products required more flexible components, but significantly sped up every delivery that followed.
+- One interface per profile, doctor, nurse, manager and patient, instead of a single screen with permissions. More screens to maintain, but each person sees only what they need.
+- A queue sorted by severity instead of arrival order, because during the pandemic urgency mattered more than time of arrival.
 
 ## Results
 
 - Daily consultations per doctor rose from 23 to 32 (+39%), and team throughput grew 48%.
-- Team lead time improved 37%.
 - Average product rating rose from 7 to 9.
+
+## What I would do differently
+
+I would run more observation sessions with doctors in real consultations, even remotely.
 
 Page: https://leandro-monteiro.com/en/cases/duosystem.html

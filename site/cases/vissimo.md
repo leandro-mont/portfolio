@@ -8,7 +8,7 @@ _Case Víssimo: IA aplicada a design, design system multimarca e design to code_
 - Empresa: Víssimo
 - Papel: UX Designer Specialist (consultor)
 - Período: mai/2026 a nov/2026
-- Time: 
+- Time: Único designer, com produto e desenvolvimento
 - Plataforma: E-commerces e apps de vinho (web, iOS e Android) e sistemas internos
 - Temas: IA aplicada a design, Design System AI first, Design to code, Automação
 
@@ -38,6 +38,9 @@ Grande parte do tempo do time era consumida por tarefas repetitivas: consolidar 
 
 ## Decisões e trade-offs
 
+- Comecei pelo design system e não pelos plugins. Sem tokens bem nomeados, a IA gerava telas inconsistentes, então a base precisava vir primeiro.
+- Um design system único para as três marcas em vez de uma biblioteca por marca. Os tokens em quatro camadas deram mais trabalho no começo, mas qualquer ajuste passou a valer para as três de uma vez.
+- Usei o shadcn/ui como base em vez de criar componentes do zero. Abri mão de um pouco de identidade própria e ganhei velocidade e um código que a IA já conhece bem.
 - A IA acelera a síntese, mas a decisão continua humana. Mantive sob minha responsabilidade a validação dos achados antes de qualquer recomendação.
 - Documentar o design system para agentes exigiu uma nomenclatura mais rigorosa do que a de um design system tradicional, e esse rigor também beneficiou as pessoas do time.
 
@@ -46,6 +49,10 @@ Grande parte do tempo do time era consumida por tarefas repetitivas: consolidar 
 - Um design system para 3 marcas e 2 temas, com 46 componentes React prontos para produção, gerados direto do Figma.
 - 9 plugins de IA criados para o marketplace interno de skills.
 - 10 análises de uso e heurísticas em novembro de 2026, cobrindo os sites, os apps e os clubes da Evino e da Grand Cru. Com IA, cada análise passou de cerca de 2 dias para 3 horas, uma economia de aproximadamente 60 horas no mês.
+
+## O que eu faria diferente
+
+Envolveria os devs mais cedo na nomenclatura dos tokens, para o pacote exportado do Figma já nascer no formato que o código usa.
 
 ## O que levo para o próximo time
 

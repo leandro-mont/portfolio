@@ -8,7 +8,7 @@ _Sp4ce Games case study: UX Lead, roadmap and prioritization for a blockchain ga
 - Company: Sp4ce Games (Boom Boogers)
 - Role: UX Lead
 - Period: Oct 2021 to Sep 2022
-- Team: Game product and engineering team
+- Team: Leading the game's product and engineering team
 - Platform: Play-to-earn blockchain game (web)
 - Topics: Leadership, Roadmap, Prioritization, Games
 

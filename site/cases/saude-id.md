@@ -8,7 +8,7 @@ _Case Saúde iD: UX research e +28% em vendas num marketplace de saúde_
 - Empresa: Saúde iD
 - Papel: Product Designer Sênior (UX/UI)
 - Período: jun/2022 a nov/2023
-- Time: Produto, vendas, atendimento e desenvolvimento
+- Time: Único designer, com produto, vendas, atendimento e desenvolvimento
 - Plataforma: Marketplace web (mobile e desktop) e atendimento
 - Temas: Marketplace, UX Research, Conversão, Chatbot
 - Protótipo navegável: https://www.figma.com/proto/SpAaoEYLvPVuB4k8oqfmCq/
@@ -54,11 +54,21 @@ _Case Saúde iD: UX research e +28% em vendas num marketplace de saúde_
 - Novos meios de pagamento: Pix com desconto e pagamento com mais de um cartão, além de boleto e financiamento.
 - Design system Neuron: tipografia, cores e componentes que aceleraram a criação de novos layouts.
 
+## Decisões e trade-offs
+
+- Atacar o atendimento junto com a página. A desistência acontecia depois do clique, na espera pela resposta, então melhorar só a interface não resolveria.
+- Uma página de produto com mais conteúdo em vez de uma página enxuta. Havia o risco de sobrecarregar o paciente, então organizei tudo pelas dúvidas reais que apareceram nas entrevistas.
+
 ## Resultados
 
 - +28% em vendas com a nova página de produto.
 - O tempo de resposta caiu de 2 dias úteis para 3 horas, e a desistência foi reduzida em 36%.
 - +37% na velocidade de entrega de novos layouts com o design system Neuron, medida pelo throughput das sprints.
+
+## O que eu faria diferente
+
+- Olharia a qualidade dos leads desde o começo. O CAC alto vinha de leads não qualificados, e esse ponto acabou ficando para depois.
+- Mediria a satisfação do paciente em cada etapa da jornada desde o início, para ter um antes e depois mais completo.
 
 ## Próximos passos que deixei mapeados
 
