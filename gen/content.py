@@ -167,6 +167,7 @@ CASES = [
  },
  {
   "slug": "sp4ce",
+  "featured": False,
   "img": "sp4ce.png",
   "company": "Sp4ce Games (Boom Boogers)",
   "year": "2022",
@@ -300,6 +301,7 @@ CASES = [
  },
  {
   "slug": "compra-certa",
+  "featured": False,
   "img": "compra.png",
   "company": "Compra Certa (Whirlpool), via Jussi",
   "year": "2019",

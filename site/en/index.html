@@ -120,7 +120,9 @@ nav ul a:hover{color:var(--accent-strong)}
 
 .sec-title{font-weight:500;font-size:clamp(24px,2.6vw,32px);margin:0 0 20px;text-align:center}
 .others{display:grid;grid-template-columns:1fr;gap:20px;padding-bottom:72px;max-width:820px;margin:0 auto}
-.mini{background:var(--card);border-radius:16px;padding:24px;display:flex;gap:18px;align-items:center}
+.mini{position:relative;background:var(--card);border-radius:16px;padding:24px;display:flex;gap:18px;align-items:center}
+.mini h3 a{color:var(--head);text-decoration:none}
+.mini .more{display:inline-block;margin-top:8px;font-size:15px}
 .mini img{width:72px;flex:none}
 .mini div{min-width:0}
 .mini h3{margin:0;font-weight:600;font-size:19px}
@@ -342,6 +344,7 @@ nav.open .nav-right{opacity:1;visibility:visible;transition:opacity .25s ease}
 .card .art .cv-wrap{transition:transform .5s cubic-bezier(.2,.7,.2,1)}
 .card:hover .art .cv-wrap img{transform:none}
 @media (prefers-reduced-motion:no-preference){.card:hover .art .cv-wrap{transform:scale(1.03) rotate(-.6deg)}}
+@media (max-width:600px){.mini{flex-direction:column;align-items:flex-start}.mini img{width:56px}}
 </style>
 </head>
 <body>
@@ -395,15 +398,6 @@ nav.open .nav-right{opacity:1;visibility:visible;transition:opacity .25s ease}
       <span class="more" aria-hidden="true">Read the full case study →</span>
     </div>
   </article><article class="card">
-    <div class="art cover small"><img src="../img/cases/cover-sp4ce.webp?v=99d2ee4e" alt="" width="700" height="480" loading="lazy" decoding="async"></div>
-    <div class="txt">
-      <span class="label">2022 · Sp4ce Games (Boom Boogers)</span>
-      <h2><a class="stretch" href="cases/sp4ce.html">Structuring and managing a team to develop a blockchain game</a></h2>
-      <p>As UX Lead, I structured the team, created the prioritization matrix that shaped the roadmap and supported the company in reaching its fundraising goal.</p>
-      <div class="tags"><span class="tag">Leadership</span><span class="tag">Roadmap</span><span class="tag">Prioritization</span></div>
-      <span class="more" aria-hidden="true">Read the full case study →</span>
-    </div>
-  </article><article class="card">
     <div class="art cover"><img src="../img/cases/cover-ticket.webp?v=b1940ecf" alt="" width="1010" height="703" loading="lazy" decoding="async"></div>
     <div class="txt">
       <span class="label">2020 · Ticket (Edenred), through OSBR</span>
@@ -421,19 +415,10 @@ nav.open .nav-right{opacity:1;visibility:visible;transition:opacity .25s ease}
       <div class="tags"><span class="tag">Telemedicine</span><span class="tag">Design System</span><span class="tag">Public health</span></div>
       <span class="more" aria-hidden="true">Read the full case study →</span>
     </div>
-  </article><article class="card">
-    <div class="art cover"><div class="cv-wrap" style="aspect-ratio:1010/807"><picture class="emo" style="left:60.84%;top:0.0%;width:39.16%;height:50.33%"><source media="(prefers-reduced-motion: no-preference)" srcset="../img/emo/compra-anim.webp"><img src="../img/emo/compra-static.webp?v=151f3bc8" alt="" loading="lazy" decoding="async"></picture><img class="ly" src="../img/cases/card-compra.webp?v=60f6bb7f" alt="" loading="lazy" decoding="async"></div></div>
-    <div class="txt">
-      <span class="label">2019 · Compra Certa (Whirlpool), through Jussi</span>
-      <h2><a class="stretch" href="cases/compra-certa.html">Reducing costs and improving the customer experience through a Self-Service Help Center</a></h2>
-      <p>With no data from the previous help center and a tight deadline, I analyzed more than 30k chat and e-mail tickets to understand customer questions. The result was a help center tailored to each stage of the purchase, with every answer within 3 clicks.</p>
-      <div class="tags"><span class="tag">E-commerce</span><span class="tag">Self-service</span><span class="tag">Information architecture</span></div>
-      <span class="more" aria-hidden="true">Read the full case study →</span>
-    </div>
   </article>
 </main>
 
-
+<section><h2 class="sec-title">Other projects</h2><div class="others"><article class="mini"><img src="../img/sp4ce.png?v=d04b7123" alt="" width="72" height="72" loading="lazy"><div><span class="label">2022 · Sp4ce Games (Boom Boogers)</span><h3><a class="stretch" href="cases/sp4ce.html">Structuring and managing a team to develop a blockchain game</a></h3><p>As UX Lead, I structured the team, created the prioritization matrix that shaped the roadmap and supported the company in reaching its fundraising goal.</p><span class="more" aria-hidden="true">Read the full case study →</span></div></article><article class="mini"><img src="../img/compra.png?v=7d706fe0" alt="" width="72" height="72" loading="lazy"><div><span class="label">2019 · Compra Certa (Whirlpool), through Jussi</span><h3><a class="stretch" href="cases/compra-certa.html">Reducing costs and improving the customer experience through a Self-Service Help Center</a></h3><p>With no data from the previous help center and a tight deadline, I analyzed more than 30k chat and e-mail tickets to understand customer questions. The result was a help center tailored to each stage of the purchase, with every answer within 3 clicks.</p><span class="more" aria-hidden="true">Read the full case study →</span></div></article></div></section>
 
 <section class="about" id="sobre">
   <div>
