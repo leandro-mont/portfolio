@@ -256,7 +256,7 @@ def home(lang, full=True):
     path = "index.html" if lang == "pt" else "en/index.html"
     c = Ctx(lang, path); s = c.s; P, CASES, OTHER = c.mod.PERSON, c.mod.CASES, c.mod.OTHER
     cards = []
-    for k in [x for x in CASES if x.get("featured", True)]:
+    for k in sorted([x for x in CASES if x.get("featured", True)], key=lambda x: -int(str(x["year"])[:4])):
         tags = "".join(f'<span class="tag">{e(t)}</span>' for t in k["tags"][:3])
         if k["proto"]:
             tags = f'<span class="tag proto">{s["proto_tag"]}</span>' + tags
@@ -280,7 +280,7 @@ def home(lang, full=True):
       <span class="more" aria-hidden="true">{s['see_case']}</span>
     </div>
   </article>''')
-    others = "".join(f'''<article class="mini"><img src="{c.root}img/{k['img']}" alt="" width="72" height="72" loading="lazy"><div><span class="label">{e(k['year'])} · {e(k['company'])}</span><h3><a class="stretch" href="cases/{k['slug']}.html">{e(k['title'])}</a></h3><p>{e(k['one_liner'])}</p><span class="more" aria-hidden="true">{s['see_case']}</span></div></article>''' for k in CASES if not k.get("featured", True))
+    others = "".join(f'''<article class="mini"><img src="{c.root}img/{k['img']}" alt="" width="72" height="72" loading="lazy"><div><span class="label">{e(k['year'])} · {e(k['company'])}</span><h3><a class="stretch" href="cases/{k['slug']}.html">{e(k['title'])}</a></h3><p>{e(k['one_liner'])}</p><span class="more" aria-hidden="true">{s['see_case']}</span></div></article>''' for k in sorted([x for x in CASES if not x.get("featured", True)], key=lambda x: -int(str(x["year"])[:4])))
     others += "".join(f'''<div class="mini"><img src="{c.root}img/{o['img']}" alt="" width="72" height="72" loading="lazy"><div><h3>{e(o['company'])}</h3><p><strong>{e(o['role'])}, {e(o['year'])}.</strong> {e(o['text'])}</p></div></div>''' for o in OTHER)
     facts = "".join(f'<div class="fact"><dt>{a}</dt><dd><strong>{b}</strong><span>{e(d if d else ", ".join(P["domains"][1:]))}</span></dd></div>' for a, b, d in s["facts"])
     body = f'''<header class="hero" id="inicio">
